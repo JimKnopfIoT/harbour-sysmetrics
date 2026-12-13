@@ -60,6 +60,7 @@ void BtInfo::refresh()
                 ad.insert(QStringLiteral("discoverable"), a.value(QStringLiteral("Discoverable")).toBool());
                 ad.insert(QStringLiteral("pairable"), a.value(QStringLiteral("Pairable")).toBool());
                 ad.insert(QStringLiteral("discovering"), a.value(QStringLiteral("Discovering")).toBool());
+                ad.insert(QStringLiteral("uuids"), a.value(QStringLiteral("UUIDs")).toStringList());
                 m_adapter = ad;
             }
             if (ifaces.contains(QStringLiteral("org.bluez.Device1"))) {

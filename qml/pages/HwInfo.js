@@ -1652,6 +1652,36 @@ function bluetooth() {
             row(qsTr("Pairable"), mode(a.pairable), { active: a.powered === true && a.pairable === true }),
             row(qsTr("Scanning"), a.discovering ? qsTr("on") : qsTr("off"), { active: a.discovering === true })
         ]})
+    // What the phone offers other devices: the adapter's UUID list, where
+    // bluetoothd, obexd and PulseAudio register their profiles.
+    var profNames = {
+        "00001105": qsTr("Receive files (OPP)"),
+        "0000112f": qsTr("Phone book for a car (PBAP)"),
+        "0000112e": qsTr("Phone book client (PBAP)"),
+        "00001132": qsTr("Messages for a car (MAP)"),
+        "00001106": qsTr("File access (FTP)"),
+        "00001104": qsTr("Synchronisation (IrMC)"),
+        "0000110a": qsTr("Music to car or headphones (A2DP)"),
+        "0000110b": qsTr("Music from another device (A2DP sink)"),
+        "0000111f": qsTr("Hands-free, phone side (HFP)"),
+        "00001112": qsTr("Headset, phone side (HSP)"),
+        "0000110c": qsTr("Remote control target (AVRCP)"),
+        "0000110e": qsTr("Remote control (AVRCP)"),
+        "00001200": qsTr("Device identification (PnP)"),
+        "00001800": "GAP", "00001801": "GATT",
+        "0000180a": qsTr("Device information (BLE)")
+    }
+    var au = (a.uuids || []).map(function(u) { return String(u).toLowerCase() }).sort()
+    if (au.length) {
+        var prows = []
+        for (var pi = 0; pi < au.length; ++pi) {
+            var k = au[pi].substr(0, 8)
+            prows.push(row(profNames[k] || qsTr("Other"), au[pi].substr(4, 4), { mono: true }))
+        }
+        s.push({ title: qsTr("Profiles offered"),
+                 note: qsTr("What this phone offers other devices, from the adapter's UUID list; the code on the right is the profile's short UUID. A profile missing here cannot be used by a car or headset, whatever they ask for."),
+                 rows: prows })
+    }
     var devs = bt.devices || []
     var drows = []
     for (var i = 0; i < devs.length; ++i)
@@ -1711,7 +1741,7 @@ function bluetooth() {
     }
 
     s.push(diagnosisHere())
-    return { title: qsTr("Bluetooth"), helpTopics: ["raw","firmware"], sections: s.concat(fwModules(["bluetooth","btmtk","bt_drv","hci","rfkill"])).concat(dtSections("bluetooth btif consys connfem", qsTr("Device tree — Bluetooth"))).concat(rawSections("bt")), diagTopic: "bluetooth" }
+    return { title: qsTr("Bluetooth"), helpTopics: ["bluetooth","btaudio","raw","firmware"], sections: s.concat(fwModules(["bluetooth","btmtk","bt_drv","hci","rfkill"])).concat(dtSections("bluetooth btif consys connfem", qsTr("Device tree — Bluetooth"))).concat(rawSections("bt")), diagTopic: "bluetooth" }
 }
 
 // Role and route names as the audio policy spells them, with what they carry.
@@ -2264,7 +2294,7 @@ function audio() {
                      rows: flRows })
     }
 
-    return { title: qsTr("Audio"), helpTopics: ["raw","firmware"], sections: s.concat(tail2).concat(catSections("audio")).concat(fwModules(["snd","spk","amp","audio","accdet"])).concat(dtSections("audio codec amp speaker snd accdet", qsTr("Device tree — audio"))).concat(rawSections("audio")), diagTopic: "audio" }
+    return { title: qsTr("Audio"), helpTopics: ["btaudio","raw","firmware"], sections: s.concat(tail2).concat(catSections("audio")).concat(fwModules(["snd","spk","amp","audio","accdet"])).concat(dtSections("audio codec amp speaker snd accdet", qsTr("Device tree — audio"))).concat(rawSections("audio")), diagTopic: "audio" }
 }
 
 function camera() {

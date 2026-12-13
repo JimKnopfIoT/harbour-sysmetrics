@@ -2,6 +2,8 @@
 // reports a verdict plus the measured details behind it; fixes are linked, not
 // applied. A check that does not apply to this device adds nothing.
 #include "diagnostics.h"
+#include "diagfinding.h"
+#include "btobexcheck.h"
 #include "rootclient.h"
 
 #include <QDir>
@@ -20,36 +22,6 @@ QString readTrim(const QString &path)
     if (!f.open(QIODevice::ReadOnly | QIODevice::Text))
         return QString();
     return QString::fromUtf8(f.readAll()).trimmed();
-}
-
-// color: "" (neutral), "ok" (green — the system already has a fix/mitigation),
-// "bad" (red — actually vulnerable/broken)
-QVariantMap detail(const QString &label, const QString &value,
-                   const QString &color = QString())
-{
-    QVariantMap d;
-    d.insert(QStringLiteral("label"), label);
-    d.insert(QStringLiteral("value"), value);
-    d.insert(QStringLiteral("color"), color);
-    return d;
-}
-
-QVariantMap finding(const QString &id, const QString &title, int level,
-                    const QString &verdict, const QVariantList &details,
-                    const QString &note = QString(),
-                    const QString &fixLabel = QString(),
-                    const QString &fixUrl = QString())
-{
-    QVariantMap m;
-    m.insert(QStringLiteral("id"), id);
-    m.insert(QStringLiteral("title"), title);
-    m.insert(QStringLiteral("level"), level);
-    m.insert(QStringLiteral("verdict"), verdict);
-    m.insert(QStringLiteral("details"), details);
-    m.insert(QStringLiteral("note"), note);
-    m.insert(QStringLiteral("fixLabel"), fixLabel);
-    m.insert(QStringLiteral("fixUrl"), fixUrl);
-    return m;
 }
 
 const QString kAdvCamUrl    = QStringLiteral("https://github.com/JimKnopfIoT/harbour-advanced-camera");
@@ -114,7 +86,7 @@ static QString topicFor(const QString &id)
 // the finding's home; the rest are the pages that also show it.
 static QStringList topicsFor(const QString &id)
 {
-    if (id == QLatin1String("audio-bt-volume"))
+    if (id == QLatin1String("audio-bt-volume") || id == QLatin1String("bt-audio-route"))
         return QStringList() << QStringLiteral("bluetooth") << QStringLiteral("audio");
     // A home screen that redraws every frame is a display fault that shows up
     // as CPU load; readers look for it under both.
@@ -137,6 +109,7 @@ QVariantList Diagnostics::run(double cpuPct, double load1) const
     checkMicGain(out);
     checkBtAbsoluteVolume(out);
     checkBtAdapters(out);
+    BtObexCheck::run(out);
     checkWlanRadio(out);
     checkGpuDriverRelease(out);
     checkChargerNodePermissions(out);

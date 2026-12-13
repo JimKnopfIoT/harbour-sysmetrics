@@ -44,6 +44,8 @@ HEADERS += \
     src/deviceinfo.h \
     src/detailmon.h \
     src/diagnostics.h \
+    src/diagfinding.h \
+    src/btobexcheck.h \
     src/redrawcheck.h \
     src/keymon.h \
     src/readtest.h \
@@ -72,6 +74,7 @@ SOURCES += \
     src/deviceinfo.cpp \
     src/detailmon.cpp \
     src/diagnostics.cpp \
+    src/btobexcheck.cpp \
     src/redrawcheck.cpp \
     src/keymon.cpp \
     src/fpmon.cpp \

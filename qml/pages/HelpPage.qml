@@ -290,6 +290,24 @@ Page {
             ]
         },
         {
+            title: qsTr("Bluetooth"), key: "bluetooth",
+            items: [
+                { t: "bluez5-tools", d: qsTr("Command-line tools for Bluetooth from Jolla's repositories, about 3.5 MB. The phone does not need them; they make a deeper look possible: bluetoothctl pairs, connects, trusts and removes devices and reads every property, btmon records the whole traffic to the Bluetooth chip (root), sdptool lists the services another device announces, l2ping checks whether a device answers, bluetooth-player controls playback on a connected device (AVRCP); hciconfig and hcitool are older adapter tools, deprecated in BlueZ.") },
+                { t: qsTr("Install"), d: qsTr("In the terminal, as root (devel-su):") + "\npkcon install bluez5-tools" },
+                { t: qsTr("Remove"), d: qsTr("In the terminal, as root (devel-su):") + "\npkcon remove bluez5-tools" },
+                { t: qsTr("Who may change settings"), d: qsTr("Reading works as the normal user. Changing anything over BlueZ, from switching Bluetooth on to removing a device, is allowed only to the groups in /etc/bluetooth/jolla.conf (DBusAuthorizedGroups), in practice root.") },
+                { t: "obexd", d: qsTr("obexd serves file receiving (OPP), the phone book for a car (PBAP) and, where enabled, messages (MAP). Since BlueZ 5.79 it registers its Bluetooth transport only while the user's logind session is active (obexd/src/logind.c); if it starts while the session is not, it exits with status 1. Sailfish's obex.service has no Restart=, so it then stays down until something calls it over D-Bus: sending a file does, receiving one does not.\n\nMeasured on the Jolla Phone with Sailfish OS 5.2.0.22: every suspend attempt switches the kernel to console 63 for a moment (pm_prepare_console), and logind counts the session as not active while it does, about every 2 seconds when idle.\n\nA restart without root: create ~/.config/systemd/user/obex.service.d/restart.conf containing\n[Unit]\nStartLimitIntervalSec=0\n[Service]\nRestart=on-failure\nRestartSec=15\nand run systemctl --user daemon-reload. When the active console differs from the session's, a restart cannot help; a reboot of the phone does.") },
+                { t: qsTr("Services offered to other devices"), d: qsTr("A service counts as offered when it is in the adapter's UUID list, where obexd registers it with BlueZ. The system starts obexd without the plugins named in /etc/obexd/noplugins; these are not faults of this phone but a choice of the system, read here from the running obexd.") },
+                { t: qsTr("Jolla's guides"), d: qsTr("Pairing, and clearing a device list the settings cannot clear, with bluetoothctl:") + "\ndocs.sailfishos.org/Support/Help_Articles/Bluetooth_Pairing/\n" + qsTr("A full capture for Jolla Care; it needs further packages (bluez5-hcidump, bluez5-tracing):") + "\ndocs.sailfishos.org/Support/Help_Articles/Collecting_Logs/Collect_Bluetooth_Logs/" }
+            ]
+        },
+        {
+            title: qsTr("Bluetooth audio"), key: "btaudio",
+            items: [
+                { t: qsTr("Where Bluetooth audio goes"), d: qsTr("Sailfish attaches each stream to an output by policy; PulseAudio's default output is the null output and says nothing about where sound goes. What counts is the output each running stream is attached to (pactl list sink-inputs). The null output (module-null-sink) discards whatever it gets.\n\nWhen music goes out over Bluetooth and nothing is heard, the receiver decides: a car plays it only while Bluetooth audio is its selected source.\n\nCalls do not appear here: PulseAudio's Bluetooth module runs with headset=droid, and hands-free audio goes through oFono and the Android audio HAL.") }
+            ]
+        },
+        {
             title: qsTr("LEDs"), key: "leds",
             items: [
                 { t: qsTr("Indicator LED"), d: qsTr("A node in /sys/class/leds whose name names a colour or a status light. The same class also holds the display backlight, the camera flash and, on some phones, the vibration motor; the test leaves those alone.") },

@@ -797,6 +797,235 @@ github.com/JimKnopfIoT/harbour-sysmetrics</translation>
     </message>
 </context>
 <context>
+    <name>BtObexCheck</name>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="200"/>
+        <source>installed</source>
+        <translation>installiert</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="200"/>
+        <source>not installed</source>
+        <translation>nicht installiert</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="203"/>
+        <source>Bluetooth command-line tools</source>
+        <translation>Bluetooth-Kommandozeilenwerkzeuge</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="204"/>
+        <source>bluez5-tools is installed.</source>
+        <translation>bluez5-tools ist installiert.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="205"/>
+        <source>bluez5-tools is not installed. The phone does not need it; with it, devices can be paired and removed in the terminal, every property read, and the traffic to the Bluetooth chip recorded.</source>
+        <translation>bluez5-tools ist nicht installiert. Das Telefon braucht es nicht; damit lassen sich im Terminal Geräte koppeln und entfernen, alle Eigenschaften lesen und der Verkehr zum Bluetooth-Chip aufzeichnen.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="238"/>
+        <source>obex.service</source>
+        <translation>obex.service</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="240"/>
+        <source>Restarts since boot</source>
+        <translation>Neustarts seit dem Systemstart</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="241"/>
+        <source>Restart after a failure</source>
+        <translation>Neustart nach einem Abbruch</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="244"/>
+        <source>Session in logind</source>
+        <translation>Sitzung bei logind</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="245"/>
+        <source>active</source>
+        <translation>aktiv</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="245"/>
+        <source>not active (%1)</source>
+        <translation>nicht aktiv (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="248"/>
+        <source>Console of the session</source>
+        <translation>Konsole der Sitzung</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="250"/>
+        <source>Active console</source>
+        <translation>Aktive Konsole</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="259"/>
+        <source>logind does not count the session as active: the screen is on %1, the session lives on %2. obexd cannot offer anything while that lasts, and restarting it does not help.</source>
+        <translation>logind zählt die Sitzung nicht als aktiv: Der Bildschirm steht auf %1, die Sitzung liegt auf %2. Solange das so bleibt, kann obexd nichts anbieten, und ein Neustart von obexd hilft nicht.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="260"/>
+        <source>logind does not count the session as active. obexd cannot offer anything while that lasts, and restarting it does not help.</source>
+        <translation>logind zählt die Sitzung nicht als aktiv. Solange das so bleibt, kann obexd nichts anbieten, und ein Neustart von obexd hilft nicht.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="263"/>
+        <source>obexd is being started again after it exited.</source>
+        <translation>obexd wird nach einem Abbruch gerade neu gestartet.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="266"/>
+        <source>obexd is not running (%1). The phone receives no files and offers no phone book until something starts it again.</source>
+        <translation>obexd läuft nicht (%1). Das Telefon empfängt keine Dateien und bietet kein Telefonbuch an, bis ihn etwas wieder startet.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/btobexcheck.cpp" line="269"/>
+        <source>obexd is running; systemd has restarted it %n time(s) since boot.</source>
+        <translation>
+            <numerusform>obexd läuft; systemd hat ihn seit dem Systemstart %n-mal neu gestartet.</numerusform>
+            <numerusform>obexd läuft; systemd hat ihn seit dem Systemstart %n-mal neu gestartet.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="271"/>
+        <source>obexd is running.</source>
+        <translation>obexd läuft.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="275"/>
+        <source>Bluetooth object exchange (obexd)</source>
+        <translation>Bluetooth-Objektaustausch (obexd)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="281"/>
+        <source>Receive files (OPP)</source>
+        <translation>Dateien empfangen (OPP)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="282"/>
+        <source>Phone book for a car (PBAP)</source>
+        <translation>Telefonbuch für ein Auto (PBAP)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="283"/>
+        <source>Messages for a car (MAP)</source>
+        <translation>Nachrichten für ein Auto (MAP)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="284"/>
+        <source>File access (FTP)</source>
+        <translation>Dateizugriff (FTP)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="285"/>
+        <source>Synchronisation (IrMC)</source>
+        <translation>Synchronisation (IrMC)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="294"/>
+        <source>switched off by the system (%1)</source>
+        <translation>vom System abgeschaltet (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="300"/>
+        <source>offered</source>
+        <translation>angeboten</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="303"/>
+        <source>not offered</source>
+        <translation>nicht angeboten</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="309"/>
+        <source>asks for messages (MAP), which are switched off</source>
+        <translation>will Nachrichten (MAP), die abgeschaltet sind</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="310"/>
+        <source>asks for messages (MAP)</source>
+        <translation>will Nachrichten (MAP)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="312"/>
+        <source>Services offered to other devices</source>
+        <translation>Dienste für andere Geräte</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/btobexcheck.cpp" line="314"/>
+        <source>All %n service(s) obexd runs with are offered.</source>
+        <translation>
+            <numerusform>Der %n Dienst, mit dem obexd läuft, wird angeboten.</numerusform>
+            <numerusform>Alle %n Dienste, mit denen obexd läuft, werden angeboten.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="315"/>
+        <source>Not offered although obexd runs with them: %1.</source>
+        <translation>Nicht angeboten, obwohl obexd mit ihnen läuft: %1.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="349"/>
+        <source>null output</source>
+        <translation>Null-Ausgabe</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="359"/>
+        <source>phone (%1)</source>
+        <translation>Telefon (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="398"/>
+        <source>music profile (A2DP) active</source>
+        <translation>Musikprofil (A2DP) aktiv</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="400"/>
+        <source>%1 is connected for music (A2DP).</source>
+        <translation>%1 ist für Musik verbunden (A2DP).</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="402"/>
+        <source>connected, no music profile</source>
+        <translation>verbunden, kein Musikprofil</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="403"/>
+        <source>music profile off (%1)</source>
+        <translation>Musikprofil aus (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="407"/>
+        <source>%1 is connected, but not for music: playback stays on the phone.</source>
+        <translation>%1 ist verbunden, aber nicht für Musik: Die Wiedergabe bleibt auf dem Telefon.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="414"/>
+        <source>Playing: %1</source>
+        <translation>Spielt: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="419"/>
+        <source>%1 plays into the null output, which discards the sound: it is heard neither on the phone nor on a Bluetooth device.</source>
+        <translation>%1 spielt in die Null-Ausgabe, die den Ton verwirft: Er ist weder auf dem Telefon noch auf einem Bluetooth-Gerät zu hören.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="422"/>
+        <source>%1 goes out over Bluetooth to %2.</source>
+        <translation>%1 geht per Bluetooth an %2.</translation>
+    </message>
+    <message>
+        <location filename="../src/btobexcheck.cpp" line="428"/>
+        <source>Where Bluetooth audio goes</source>
+        <translation>Wohin der Bluetooth-Ton geht</translation>
+    </message>
+</context>
+<context>
     <name>BugReportPage</name>
     <message>
         <location filename="../qml/pages/BugReportPage.qml" line="32"/>
@@ -1377,315 +1606,315 @@ github.com/JimKnopfIoT/harbour-sysmetrics</translation>
 <context>
     <name>Diagnostics</name>
     <message>
-        <location filename="../src/diagnostics.cpp" line="346"/>
-        <location filename="../src/diagnostics.cpp" line="353"/>
+        <location filename="../src/diagnostics.cpp" line="319"/>
+        <location filename="../src/diagnostics.cpp" line="326"/>
         <source>CPU hardware vulnerabilities</source>
         <translation>CPU-Hardware-Schwachstellen</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="318"/>
+        <location filename="../src/diagnostics.cpp" line="291"/>
         <source>Kernel</source>
         <translation>Kernel</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="320"/>
+        <location filename="../src/diagnostics.cpp" line="293"/>
         <source>CPU vulnerability status unknown</source>
         <translation>CPU-Schwachstellen-Status unbekannt</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="321"/>
+        <location filename="../src/diagnostics.cpp" line="294"/>
         <source>This kernel predates the reporting interface (4.15) — it cannot say whether Spectre-class issues are mitigated.</source>
         <translation>Dieser Kernel ist älter als die Melde-Schnittstelle (4.15) — er kann nicht sagen, ob Spectre-Klasse-Schwachstellen abgesichert sind.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="323"/>
+        <location filename="../src/diagnostics.cpp" line="296"/>
         <source>Kernels this old were released before the fixes existed; out-of-order cores (e.g. Cortex-A72) are affected by Spectre v1/v2 and almost certainly run unmitigated.</source>
         <translation>So alte Kernel erschienen, bevor es die Fixes gab; Out-of-Order-Kerne (z. B. Cortex-A72) sind von Spectre v1/v2 betroffen und laufen mit an Sicherheit grenzender Wahrscheinlichkeit ungeschützt.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="347"/>
+        <location filename="../src/diagnostics.cpp" line="320"/>
         <source>This CPU is affected by %1 known issues — %2 unmitigated (red), %3 mitigated.</source>
         <translation>Diese CPU ist von %1 bekannten Schwachstellen betroffen — %2 ungeschützt (rot), %3 abgesichert.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="350"/>
+        <location filename="../src/diagnostics.cpp" line="323"/>
         <source>Spectre/Meltdown-class issues. An unmitigated entry means this kernel build ships no fix for it — only a kernel update can change that. Issue classes that cannot affect this architecture are not listed; the glossary explains them.</source>
         <translation>Schwachstellen der Spectre/Meltdown-Klasse. Ein ungeschützter Eintrag heißt: dieser Kernel bringt keinen Fix mit — das kann nur ein Kernel-Update ändern. Klassen, die diese Architektur nicht treffen können, werden nicht gelistet; das Glossar erklärt sie.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="354"/>
+        <location filename="../src/diagnostics.cpp" line="327"/>
         <source>This CPU is affected by %1 known issues — all carry a kernel mitigation (green).</source>
         <translation>Diese CPU ist von %1 bekannten Schwachstellen betroffen — alle vom Kernel abgesichert (grün).</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="373"/>
-        <location filename="../src/diagnostics.cpp" line="445"/>
+        <location filename="../src/diagnostics.cpp" line="346"/>
+        <location filename="../src/diagnostics.cpp" line="418"/>
         <source>CPUs %1</source>
         <translation>CPUs %1</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="386"/>
+        <location filename="../src/diagnostics.cpp" line="359"/>
         <source>ramp-up limit %1 µs · ramp-down %2 µs</source>
         <translation>Hochtakt-Limit %1 µs · Runtertakt %2 µs</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="388"/>
+        <location filename="../src/diagnostics.cpp" line="361"/>
         <source> · from %1% load jump to %2</source>
         <translation> · ab %1 % Last Sprung auf %2</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="390"/>
+        <location filename="../src/diagnostics.cpp" line="363"/>
         <source> · predictive load on</source>
         <translation> · Predictive Load an</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="391"/>
+        <location filename="../src/diagnostics.cpp" line="364"/>
         <source>Tuning CPUs %1</source>
         <translation>Tuning CPUs %1</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="398"/>
+        <location filename="../src/diagnostics.cpp" line="371"/>
         <source>CPU governor stuck in powersave</source>
         <translation>CPU-Governor hängt in powersave</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="399"/>
+        <location filename="../src/diagnostics.cpp" line="372"/>
         <source>A cluster is pinned to its lowest frequency — known vendor-init bug on Qualcomm ports.</source>
         <translation>Ein Cluster ist auf seiner niedrigsten Frequenz festgenagelt — bekannter Vendor-Init-Bug auf Qualcomm-Ports.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="404"/>
-        <location filename="../src/diagnostics.cpp" line="410"/>
+        <location filename="../src/diagnostics.cpp" line="377"/>
+        <location filename="../src/diagnostics.cpp" line="383"/>
         <source>CPU frequency governor</source>
         <translation>CPU-Frequenz-Governor</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="411"/>
+        <location filename="../src/diagnostics.cpp" line="384"/>
         <source>Governors are healthy — no known misconfiguration.</source>
         <translation>Governor in Ordnung — keine bekannte Fehlkonfiguration.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="446"/>
+        <location filename="../src/diagnostics.cpp" line="419"/>
         <source>%1% at %2 (max) · %3% at floor</source>
         <translation>%1 % bei %2 (max) · %3 % am Minimum</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="454"/>
+        <location filename="../src/diagnostics.cpp" line="427"/>
         <source>CPU rarely leaves its minimum frequency</source>
         <translation>CPU verlässt ihre Minimalfrequenz kaum</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="455"/>
+        <location filename="../src/diagnostics.cpp" line="428"/>
         <source>A cluster spends &gt;90% of its time at the floor — matches the dead-governor bug if the device also feels slow.</source>
         <translation>Ein Cluster verbringt &gt;90 % seiner Zeit am Minimum — passt zum Toter-Governor-Bug, falls sich das Gerät auch langsam anfühlt.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="460"/>
+        <location filename="../src/diagnostics.cpp" line="433"/>
         <source>CPU frequency skews high</source>
         <translation>CPU-Frequenz tendiert nach oben</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="461"/>
+        <location filename="../src/diagnostics.cpp" line="434"/>
         <source>Performance: fine — energy: headroom. A cluster spends %1% of its accounted time at maximum frequency.</source>
         <translation>Performance: in Ordnung — Energie: Potenzial. Ein Cluster verbringt %1 % seiner erfassten Zeit auf Maximalfrequenz.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="463"/>
+        <location filename="../src/diagnostics.cpp" line="436"/>
         <source>Aggressive schedutil tuning (instant ramp-up) keeps clocks high. Costs battery, not speed; no known fix packaged yet.</source>
         <translation>Aggressives schedutil-Tuning (sofortiges Hochtakten) hält die Taktraten hoch. Kostet Akku, nicht Geschwindigkeit; noch kein paketierter Fix bekannt.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="466"/>
+        <location filename="../src/diagnostics.cpp" line="439"/>
         <source>CPU frequency residency</source>
         <translation>CPU-Frequenzverteilung</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="467"/>
+        <location filename="../src/diagnostics.cpp" line="440"/>
         <source>Time-at-frequency distribution looks balanced.</source>
         <translation>Die Zeit-pro-Frequenz-Verteilung wirkt ausgewogen.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="488"/>
+        <location filename="../src/diagnostics.cpp" line="461"/>
         <source>Interface</source>
         <translation>Schnittstelle</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="493"/>
+        <location filename="../src/diagnostics.cpp" line="466"/>
         <source>Per-touch CPU boost</source>
         <translation>CPU-Boost pro Touch</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="494"/>
+        <location filename="../src/diagnostics.cpp" line="467"/>
         <source>Active — touches raise the CPU floor as on Android.</source>
         <translation>Aktiv — Berührungen heben die CPU-Mindestfrequenz wie unter Android.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="497"/>
+        <location filename="../src/diagnostics.cpp" line="470"/>
         <source>Per-touch CPU boost disabled</source>
         <translation>CPU-Boost pro Touch deaktiviert</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="498"/>
+        <location filename="../src/diagnostics.cpp" line="471"/>
         <source>The kernel&apos;s touch boost exists but is zeroed — Android uses it, Sailfish leaves it off.</source>
         <translation>Der Touch-Boost des Kernels existiert, ist aber genullt — Android nutzt ihn, Sailfish lässt ihn aus.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="525"/>
+        <location filename="../src/diagnostics.cpp" line="498"/>
         <source>Frequency bins</source>
         <translation>Frequenzstufen</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="526"/>
+        <location filename="../src/diagnostics.cpp" line="499"/>
         <source>Power level floor</source>
         <translation>Powerlevel-Untergrenze</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="526"/>
+        <location filename="../src/diagnostics.cpp" line="499"/>
         <source>%1 of %2 (0 = fastest)</source>
         <translation>%1 von %2 (0 = am schnellsten)</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="357"/>
+        <location filename="../src/diagnostics.cpp" line="330"/>
         <source>Spectre/Meltdown-class issues, self-reported by the kernel. Green = the fix is already in place. Issue classes that cannot affect this architecture are not listed; the glossary explains them.</source>
         <translation>Schwachstellen der Spectre/Meltdown-Klasse, vom Kernel selbst gemeldet. Grün = der Fix ist bereits aktiv. Klassen, die diese Architektur nicht treffen können, werden nicht gelistet; das Glossar erklärt sie.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="401"/>
+        <location filename="../src/diagnostics.cpp" line="374"/>
         <source>Fix, technically: rewriting the governor (echo schedutil &gt; scaling_governor) re-creates its instance and clears the stuck state. The write does not survive a reboot, so a persistent repair needs a small boot-time service — that is the whole job of a Qualcomm tuning patch, and with this information it can just as well be written oneself.</source>
         <translation>Fix, technisch: Das Neuschreiben des Governors (echo schedutil &gt; scaling_governor) erzeugt seine Instanz neu und löst den festgefahrenen Zustand. Der Schreibzugriff überlebt keinen Neustart — eine dauerhafte Reparatur braucht einen kleinen Boot-Dienst. Genau das ist die ganze Aufgabe eines Qualcomm-Tuning-Patches, und mit diesen Informationen lässt er sich ebenso gut selbst schreiben.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="405"/>
+        <location filename="../src/diagnostics.cpp" line="378"/>
         <source>Healthy, tuned for responsiveness: a 0 µs ramp-up limit lets any load spike raise the clock immediately; predictive load holds it high.</source>
         <translation>Gesund, auf Reaktionsschnelligkeit getrimmt: Ein Hochtakt-Limit von 0 µs lässt jede Lastspitze sofort den Takt heben; Predictive Load hält ihn oben.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="407"/>
+        <location filename="../src/diagnostics.cpp" line="380"/>
         <source>Optimizable? Toward energy, not speed: raising up_rate_limit_us (hundreds to thousands of µs) smooths out micro-spikes, a higher hispeed_load or pl=0 reduces overshoot — each step trades touch latency for battery. The knobs live under cpufreq/policyN/schedutil/ and reset at boot. Whether the vendor&apos;s trade is balanced depends on use: for a snappy UI it is; for standby-heavy use there is headroom. A Qualcomm tuning patch would not help here — its governor repair targets a broken state this device does not have.</source>
         <translation>Optimierbar? In Richtung Energie, nicht Geschwindigkeit: Ein höheres up_rate_limit_us (Hunderte bis Tausende µs) glättet Mikro-Lastspitzen, ein höherer hispeed_load oder pl=0 reduziert das Überschießen — jeder Schritt tauscht Touch-Latenz gegen Akku. Die Stellschrauben liegen unter cpufreq/policyN/schedutil/ und setzen sich beim Boot zurück. Ob der Hersteller-Kompromiss ausgewogen ist, hängt vom Nutzungsprofil ab: für eine flotte Oberfläche ja, bei viel Standby gibt es Spielraum. Ein Qualcomm-Tuning-Patch würde hier nicht helfen — seine Governor-Reparatur zielt auf einen kaputten Zustand, den dieses Gerät nicht hat.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="457"/>
+        <location filename="../src/diagnostics.cpp" line="430"/>
         <source>Rewriting the governor re-creates its instance and usually clears this — see the governor finding for the mechanism.</source>
         <translation>Das Neuschreiben des Governors erzeugt seine Instanz neu und löst das meist — der Mechanismus steht im Governor-Befund.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="500"/>
+        <location filename="../src/diagnostics.cpp" line="473"/>
         <source>Enabled by writing one cpu:kHz pair per CPU to input_boost_freq and a hold time (40–100 ms is the useful range) to input_boost_ms. The values reset at boot, so persistence needs a boot-time service — typical territory of a Qualcomm tuning patch, and just as writable by hand. Caveat: the interface moved between kernel generations (module parameters on 4.14, a cpu-subsystem kobject on 4.19), so any such service must probe both paths.</source>
         <translation>Aktivierung: pro CPU ein cpu:kHz-Paar nach input_boost_freq schreiben und eine Haltezeit (sinnvoll sind 40–100 ms) nach input_boost_ms. Die Werte setzen sich beim Boot zurück — Dauerhaftigkeit braucht einen Boot-Dienst; typisches Terrain eines Qualcomm-Tuning-Patches und ebenso von Hand machbar. Achtung: Die Schnittstelle ist zwischen Kernel-Generationen umgezogen (module parameters bei 4.14, cpu-Subsystem-kobject bei 4.19) — ein solcher Dienst muss beide Pfade probieren.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="529"/>
+        <location filename="../src/diagnostics.cpp" line="502"/>
         <source>GPU idles at its slowest bin</source>
         <translation>GPU idlet auf ihrer langsamsten Stufe</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="530"/>
+        <location filename="../src/diagnostics.cpp" line="503"/>
         <source>The GPU parks at %1 and must ramp on every repaint — costs responsiveness, not correctness.</source>
         <translation>Die GPU parkt bei %1 und muss bei jedem Neuzeichnen hochtakten — kostet Reaktionsgefühl, keine Funktion.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="533"/>
+        <location filename="../src/diagnostics.cpp" line="506"/>
         <source>min_pwrlevel is an index into the frequency table above (0 = fastest) and is writable at runtime, but resets at boot. Raising the floor removes the ramp latency at a battery cost — on a coarse table the next-faster bin is a big step, so pick the level from the actual table, not a percentage. Persistence again means a boot service plus a udev rule for device re-adds; the kind of thing a Qualcomm tuning patch bundles.</source>
         <translation>min_pwrlevel ist ein Index in die obige Frequenztabelle (0 = am schnellsten), zur Laufzeit schreibbar, setzt sich aber beim Boot zurück. Ein höherer Floor beseitigt die Hochtakt-Latenz auf Kosten des Akkus — bei einer groben Tabelle ist die nächstschnellere Stufe ein großer Sprung, den Level also aus der tatsächlichen Tabelle wählen, nicht über einen Prozentsatz. Dauerhaftigkeit heißt wieder Boot-Dienst plus udev-Regel für Device-Re-Adds; das ist es, was ein Qualcomm-Tuning-Patch bündelt.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="536"/>
+        <location filename="../src/diagnostics.cpp" line="509"/>
         <source>GPU power floor</source>
         <translation>GPU-Frequenzuntergrenze</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="537"/>
+        <location filename="../src/diagnostics.cpp" line="510"/>
         <source>The minimum power level is already raised.</source>
         <translation>Das minimale Powerlevel ist bereits angehoben.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="566"/>
+        <location filename="../src/diagnostics.cpp" line="539"/>
         <source>Load average (1 min)</source>
         <translation>Load Average (1 min)</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="567"/>
+        <location filename="../src/diagnostics.cpp" line="540"/>
         <source>CPU usage</source>
         <translation>CPU-Auslastung</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="569"/>
+        <location filename="../src/diagnostics.cpp" line="542"/>
         <source>D-state tasks</source>
         <translation>D-State-Tasks</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="571"/>
+        <location filename="../src/diagnostics.cpp" line="544"/>
         <source>High load, idle CPU</source>
         <translation>Hohe Load, CPU untätig</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="573"/>
+        <location filename="../src/diagnostics.cpp" line="546"/>
         <source>Load average is high while the CPU is idle — usually tasks in uninterruptible sleep, common on hybris ports.</source>
         <translation>Der Load Average ist hoch, obwohl die CPU untätig ist — meist Tasks in uninterruptible sleep, auf hybris-Ports üblich.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="574"/>
+        <location filename="../src/diagnostics.cpp" line="547"/>
         <source>The load average comes from tasks in uninterruptible sleep (D state), not from CPU work.</source>
         <translation>Der Load Average stammt von Tasks in uninterruptible sleep (D-State), nicht von CPU-Arbeit.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="576"/>
+        <location filename="../src/diagnostics.cpp" line="549"/>
         <source>Not a performance problem: D-state tasks inflate the load number without using the CPU. Typical hybris/vendor-driver artifact.</source>
         <translation>Kein Performance-Problem: D-State-Tasks blähen die Load-Zahl auf, ohne die CPU zu nutzen. Typisches hybris-/Vendor-Treiber-Artefakt.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="597"/>
+        <location filename="../src/diagnostics.cpp" line="570"/>
         <source>CamX component</source>
         <translation>CamX-Komponente</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="599"/>
+        <location filename="../src/diagnostics.cpp" line="572"/>
         <source>present</source>
         <translation>vorhanden</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="599"/>
+        <location filename="../src/diagnostics.cpp" line="572"/>
         <source>missing</source>
         <translation>fehlt</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="602"/>
+        <location filename="../src/diagnostics.cpp" line="575"/>
         <source>Camera provider crash</source>
         <translation>Kamera-Provider-Absturz</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="603"/>
+        <location filename="../src/diagnostics.cpp" line="576"/>
         <source>The known fix is in place — libswregistrationalgo.so is available to the camera HAL.</source>
         <translation>Der bekannte Fix ist eingerichtet — libswregistrationalgo.so ist für die Kamera-HAL verfügbar.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="608"/>
+        <location filename="../src/diagnostics.cpp" line="581"/>
         <source>Camera provider will crash after video recording</source>
         <translation>Kamera-Provider stürzt nach Videoaufnahme ab</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="609"/>
+        <location filename="../src/diagnostics.cpp" line="582"/>
         <source>The camera HAL dlopens libswregistrationalgo.so, which this port does not ship — stopping a recording kills the Android camera service.</source>
         <translation>Die Kamera-HAL lädt libswregistrationalgo.so per dlopen, das dieser Port nicht mitliefert — das Stoppen einer Aufnahme beendet den Android-Kameradienst.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="604"/>
+        <location filename="../src/diagnostics.cpp" line="577"/>
         <source>The fix documentation lives in the AdvancedCam fork&apos;s README — published on GitHub only, not on OpenRepos.</source>
         <translation>Die Fix-Dokumentation steht im README des AdvancedCam-Forks — nur auf GitHub veröffentlicht, nicht auf OpenRepos.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="196"/>
+        <location filename="../src/diagnostics.cpp" line="169"/>
         <source>Patch level</source>
         <translation>Patchstand</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="199"/>
+        <location filename="../src/diagnostics.cpp" line="172"/>
         <source>Age</source>
         <translation>Alter</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/diagnostics.cpp" line="199"/>
+        <location filename="../src/diagnostics.cpp" line="172"/>
         <source>%n month(s)</source>
         <translation>
             <numerusform>%n Monat</numerusform>
@@ -1693,17 +1922,17 @@ github.com/JimKnopfIoT/harbour-sysmetrics</translation>
         </translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="200"/>
+        <location filename="../src/diagnostics.cpp" line="173"/>
         <source>Source</source>
         <translation>Quelle</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="200"/>
+        <location filename="../src/diagnostics.cpp" line="173"/>
         <source>the Android base this port is built on</source>
         <translation>die Android-Basis, auf der diese Portierung aufsetzt</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/diagnostics.cpp" line="206"/>
+        <location filename="../src/diagnostics.cpp" line="179"/>
         <source>The hardware layer&apos;s security patch level is %n month(s) old</source>
         <translation>
             <numerusform>Der Sicherheitspatchstand der Hardwareschicht ist %n Monat alt</numerusform>
@@ -1711,491 +1940,491 @@ github.com/JimKnopfIoT/harbour-sysmetrics</translation>
         </translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="208"/>
+        <location filename="../src/diagnostics.cpp" line="181"/>
         <source>The drivers and firmware under this system come from an Android base with a stated patch month. Chipset advisories — the baseband and driver fixes a phone gets — land in that base, not in the system on top of it, and nothing on the device reports them individually.</source>
         <translation>Die Treiber und die Firmware unter diesem System stammen aus einer Android-Basis mit angegebenem Patchmonat. Chipsatz-Meldungen — die Basisband- und Treiberkorrekturen, die ein Telefon bekommt — landen in dieser Basis, nicht im System darüber, und nichts auf dem Gerät meldet sie einzeln.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="210"/>
+        <location filename="../src/diagnostics.cpp" line="183"/>
         <source>Age is not a verdict. A port is frozen at the base its maker built against, and a fix can be backported without moving this date. What the figure does say is how long ago the vendor last stated a month, which is the only handle an unprivileged reader has on the question at all.</source>
         <translation>Alter ist kein Urteil. Eine Portierung friert auf der Basis ein, gegen die ihr Ersteller gebaut hat, und eine Korrektur kann übernommen werden, ohne dieses Datum zu bewegen. Was die Zahl sagt: wie lange es her ist, dass der Hersteller zuletzt einen Monat genannt hat — der einzige Ansatzpunkt, den ein Leser ohne Rechte hier überhaupt hat.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="244"/>
+        <location filename="../src/diagnostics.cpp" line="217"/>
         <source>Module</source>
         <translation>Modul</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="245"/>
+        <location filename="../src/diagnostics.cpp" line="218"/>
         <source>Driver release</source>
         <translation>Treiberstand</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="247"/>
+        <location filename="../src/diagnostics.cpp" line="220"/>
         <source>Advisory range</source>
         <translation>Bereich der Meldung</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="249"/>
+        <location filename="../src/diagnostics.cpp" line="222"/>
         <source>GPU driver release not parsable</source>
         <translation>Treiberstand der GPU nicht lesbar</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="250"/>
+        <location filename="../src/diagnostics.cpp" line="223"/>
         <source>The Mali kernel driver reports a version this app cannot place against Arm&apos;s advisory range.</source>
         <translation>Der Mali-Kerneltreiber meldet eine Version, die diese App nicht gegen den Bereich der Arm-Meldung einordnen kann.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="258"/>
+        <location filename="../src/diagnostics.cpp" line="231"/>
         <source>Affected range</source>
         <translation>Betroffener Bereich</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="260"/>
+        <location filename="../src/diagnostics.cpp" line="233"/>
         <source>Fixed in</source>
         <translation>Behoben in</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="261"/>
-        <location filename="../src/diagnostics.cpp" line="262"/>
+        <location filename="../src/diagnostics.cpp" line="234"/>
+        <location filename="../src/diagnostics.cpp" line="235"/>
         <source>use after free, local, no privileges needed</source>
         <translation>Use-after-free, lokal, ohne Rechte erreichbar</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="264"/>
+        <location filename="../src/diagnostics.cpp" line="237"/>
         <source>GPU driver release is inside a published advisory range</source>
         <translation>Der GPU-Treiberstand liegt im Bereich einer veröffentlichten Meldung</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="265"/>
+        <location filename="../src/diagnostics.cpp" line="238"/>
         <source>GPU driver release is past the published advisory range</source>
         <translation>Der GPU-Treiberstand liegt hinter dem Bereich der Meldung</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="268"/>
+        <location filename="../src/diagnostics.cpp" line="241"/>
         <source>Arm lists r53p0 through r54p1 as affected by two use-after-free issues in the Mali kernel driver, both reachable from an ordinary process without privileges, and names r54p2 as the release that fixed them. This driver reports a release inside that range.</source>
         <translation>Arm führt r53p0 bis r54p1 als betroffen von zwei Use-after-free-Fehlern im Mali-Kerneltreiber, beide aus einem gewöhnlichen Prozess ohne Rechte erreichbar, und nennt r54p2 als den Stand, der sie behoben hat. Dieser Treiber meldet einen Stand aus diesem Bereich.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="269"/>
+        <location filename="../src/diagnostics.cpp" line="242"/>
         <source>Arm&apos;s two use-after-free advisories for the Mali kernel driver cover r53p0 through r54p1. This driver reports a later release.</source>
         <translation>Die beiden Use-after-free-Meldungen von Arm zum Mali-Kerneltreiber umfassen r53p0 bis r54p1. Dieser Treiber meldet einen späteren Stand.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="271"/>
+        <location filename="../src/diagnostics.cpp" line="244"/>
         <source>A release name is not a verdict. Vendors fork this driver and backport fixes without renaming the release, and this module is a vendor fork — its name says so. The name places it in the range; only the vendor&apos;s own changelog can say whether the fix is in. Nothing here was tested against the running driver.</source>
         <translation>Ein Versionsname ist kein Urteil. Hersteller zweigen diesen Treiber ab und übernehmen Korrekturen, ohne den Stand umzubenennen — und dieses Modul ist eine solche Abzweigung, sein Name sagt es. Der Name ordnet ihn in den Bereich ein; ob die Korrektur drin ist, sagt nur das Änderungsprotokoll des Herstellers. Am laufenden Treiber wurde hier nichts geprüft.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="272"/>
+        <location filename="../src/diagnostics.cpp" line="245"/>
         <source>Arm advisory</source>
         <translation>Arm-Meldung</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="292"/>
+        <location filename="../src/diagnostics.cpp" line="265"/>
         <source>writable by any process  ·  %1</source>
         <translation>von jedem Prozess beschreibbar  ·  %1</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="298"/>
+        <location filename="../src/diagnostics.cpp" line="271"/>
         <source>Charge control is world-writable</source>
         <translation>Die Ladesteuerung ist für alle beschreibbar</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="299"/>
+        <location filename="../src/diagnostics.cpp" line="272"/>
         <source>The charger driver exports control nodes that every process on this device may write, while the rest of the same directory is root-owned. Anything running here can raise or lower the charging current.</source>
         <translation>Der Ladetreiber exportiert Stellknoten, die jeder Prozess auf diesem Gerät beschreiben darf, während der Rest desselben Verzeichnisses root gehört. Alles, was hier läuft, kann den Ladestrom anheben oder senken.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="301"/>
+        <location filename="../src/diagnostics.cpp" line="274"/>
         <source>Read from the file permissions, not from behaviour: nothing was written and nothing was observed doing so. The value beside each name is what the node reads right now; -1 means the driver holds no override. This app only ever reads these files.</source>
         <translation>Aus den Dateirechten gelesen, nicht aus dem Verhalten: Es wurde nichts geschrieben und niemand dabei beobachtet. Der Wert neben jedem Namen ist das, was der Knoten gerade meldet; -1 heißt, der Treiber hält keine Vorgabe. Diese App liest diese Dateien ausschließlich.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="605"/>
-        <location filename="../src/diagnostics.cpp" line="612"/>
+        <location filename="../src/diagnostics.cpp" line="578"/>
+        <location filename="../src/diagnostics.cpp" line="585"/>
         <source>AdvancedCam (GitHub only)</source>
         <translation>AdvancedCam (nur GitHub)</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="611"/>
+        <location filename="../src/diagnostics.cpp" line="584"/>
         <source>Known since 2022 (sonyxperiadev bug #761). The library must be extracted from the device&apos;s own Android firmware — it is proprietary and cannot be redistributed. The AdvancedCam fork&apos;s README documents the extraction and a persistent bind-mount; the fork is published on GitHub only, not on OpenRepos.</source>
         <translation>Bekannt seit 2022 (sonyxperiadev Bug #761). Die Bibliothek muss aus der Android-Firmware des eigenen Geräts extrahiert werden — sie ist proprietär und darf nicht weiterverteilt werden. Das README des AdvancedCam-Forks dokumentiert Extraktion und dauerhaften Bind-Mount; der Fork ist nur auf GitHub veröffentlicht, nicht auf OpenRepos.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="633"/>
+        <location filename="../src/diagnostics.cpp" line="606"/>
         <source>enabled</source>
         <translation>aktiviert</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="633"/>
+        <location filename="../src/diagnostics.cpp" line="606"/>
         <source>disabled</source>
         <translation>deaktiviert</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="635"/>
+        <location filename="../src/diagnostics.cpp" line="608"/>
         <source>Cores</source>
         <translation>Kerne</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="635"/>
+        <location filename="../src/diagnostics.cpp" line="608"/>
         <source>%1 of %2 online</source>
         <translation>%1 von %2 online</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="638"/>
+        <location filename="../src/diagnostics.cpp" line="611"/>
         <source>MediaTek core hotplug</source>
         <translation>MediaTek-Kern-Hotplug</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="640"/>
+        <location filename="../src/diagnostics.cpp" line="613"/>
         <source>Active — %1 cores are parked at idle and come online under load.</source>
         <translation>Aktiv — %1 Kerne sind im Leerlauf geparkt und kommen unter Last online.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="641"/>
+        <location filename="../src/diagnostics.cpp" line="614"/>
         <source>Active — all cores currently online.</source>
         <translation>Aktiv — derzeit alle Kerne online.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="643"/>
+        <location filename="../src/diagnostics.cpp" line="616"/>
         <source>MTK parks whole cores instead of only lowering frequencies. Offline cores at idle are normal here, not a defect.</source>
         <translation>MTK parkt ganze Kerne, statt nur Frequenzen zu senken. Offline-Kerne im Leerlauf sind hier normal, kein Defekt.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="646"/>
+        <location filename="../src/diagnostics.cpp" line="619"/>
         <source>CPU cores stuck offline</source>
         <translation>CPU-Kerne hängen offline</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="647"/>
+        <location filename="../src/diagnostics.cpp" line="620"/>
         <source>Hotplug is disabled and %1 of %2 cores are offline — they will not come back under load.</source>
         <translation>Hotplug ist deaktiviert und %1 von %2 Kernen sind offline — sie kommen unter Last nicht zurück.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="650"/>
+        <location filename="../src/diagnostics.cpp" line="623"/>
         <source>Re-enabling HPS (or a reboot) brings the cores back; without it the device runs on a fraction of its CPU.</source>
         <translation>HPS wieder aktivieren (oder neu starten) bringt die Kerne zurück; ohne läuft das Gerät auf einem Bruchteil seiner CPU.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="736"/>
+        <location filename="../src/diagnostics.cpp" line="709"/>
         <source>Output</source>
         <translation>Ausgang</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="737"/>
+        <location filename="../src/diagnostics.cpp" line="710"/>
         <source>Its volume</source>
         <translation>Seine Lautstärke</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="739"/>
+        <location filename="../src/diagnostics.cpp" line="712"/>
         <source>Applied by</source>
         <translation>Angewandt von</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="739"/>
+        <location filename="../src/diagnostics.cpp" line="712"/>
         <source>the headphones, over AVRCP</source>
         <translation>dem Kopfhörer, über AVRCP</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="740"/>
+        <location filename="../src/diagnostics.cpp" line="713"/>
         <source>Module argument</source>
         <translation>Modul-Argument</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="742"/>
+        <location filename="../src/diagnostics.cpp" line="715"/>
         <source>First-use level, media</source>
         <translation>Startwert bei Erstbenutzung, Medien</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="744"/>
+        <location filename="../src/diagnostics.cpp" line="717"/>
         <source>First-use level, calls</source>
         <translation>Startwert bei Erstbenutzung, Telefonie</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="747"/>
+        <location filename="../src/diagnostics.cpp" line="720"/>
         <source>The headphones are held at full volume</source>
         <translation>Der Kopfhörer wird auf voller Lautstärke gehalten</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="748"/>
+        <location filename="../src/diagnostics.cpp" line="721"/>
         <source>PulseAudio does not apply this output&apos;s volume itself: it hands the figure to the headphones over AVRCP, and the figure is %1 %. Their own volume control is therefore wide open, and only the per-stream level below it makes anything quieter.</source>
         <translation>PulseAudio wendet die Lautstärke dieses Ausgangs nicht selbst an: Es reicht die Zahl über AVRCP an den Kopfhörer weiter, und die Zahl lautet %1 %. Dessen eigener Regler steht damit voll offen, und leiser macht nur noch der Streamwert darunter.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="750"/>
+        <location filename="../src/diagnostics.cpp" line="723"/>
         <source>A route that has never played before starts from the platform&apos;s own table (/etc/pulse/x-maemo-route.table), not from anything measured for these headphones — and calls start ten decibels louder than music. What can be lowered is the stored volume for this route, sink-input-by-media-role:&lt;kind&gt;:bta2dp, which lives in your own home directory and survives a system update. The volume keys write the same value; Speaker Gain sets it directly and shows what is stored.</source>
         <translation>Ein Weg, über den noch nie etwas lief, beginnt bei den Werten aus der Tabelle der Plattform (/etc/pulse/x-maemo-route.table) — nicht bei etwas, das für diesen Kopfhörer gemessen wurde. Telefonie beginnt dabei zehn Dezibel lauter als Musik. Absenken lässt sich die gespeicherte Lautstärke dieses Weges, sink-input-by-media-role:&lt;Art&gt;:bta2dp; sie liegt in deinem Benutzerverzeichnis und übersteht ein Systemupdate. Die Lautstärketasten schreiben denselben Wert; Speaker Gain setzt ihn direkt und zeigt, was gespeichert ist.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="751"/>
+        <location filename="../src/diagnostics.cpp" line="724"/>
         <source>Speaker Gain (GitHub)</source>
         <translation>Speaker Gain (GitHub)</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="765"/>
+        <location filename="../src/diagnostics.cpp" line="738"/>
         <source>Adapters</source>
         <translation>Adapter</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="774"/>
+        <location filename="../src/diagnostics.cpp" line="747"/>
         <source>blocked</source>
         <translation>blockiert</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="774"/>
+        <location filename="../src/diagnostics.cpp" line="747"/>
         <source>unblocked</source>
         <translation>freigegeben</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="780"/>
+        <location filename="../src/diagnostics.cpp" line="753"/>
         <source>Duplicate Bluetooth adapter</source>
         <translation>Doppelter Bluetooth-Adapter</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="781"/>
+        <location filename="../src/diagnostics.cpp" line="754"/>
         <source>%1 hci adapters and %2 of %3 BT rfkill switches blocked — known bluebinder artifact on hybris ports.</source>
         <translation>%1 hci-Adapter und %2 von %3 BT-rfkill-Schaltern blockiert — bekanntes bluebinder-Artefakt auf hybris-Ports.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="787"/>
+        <location filename="../src/diagnostics.cpp" line="760"/>
         <source>Bluetooth blocked</source>
         <translation>Bluetooth blockiert</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="788"/>
+        <location filename="../src/diagnostics.cpp" line="761"/>
         <source>All Bluetooth rfkill switches are blocked.</source>
         <translation>Alle Bluetooth-rfkill-Schalter sind blockiert.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="791"/>
+        <location filename="../src/diagnostics.cpp" line="764"/>
         <source>Bluetooth adapter</source>
         <translation>Bluetooth-Adapter</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="792"/>
+        <location filename="../src/diagnostics.cpp" line="765"/>
         <source>One live adapter, rfkill unblocked.</source>
         <translation>Ein aktiver Adapter, rfkill freigegeben.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="808"/>
+        <location filename="../src/diagnostics.cpp" line="781"/>
         <source>Driver</source>
         <translation>Treiber</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="831"/>
+        <location filename="../src/diagnostics.cpp" line="804"/>
         <source>Regulatory domain</source>
         <translation>Regulatory Domain</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="832"/>
+        <location filename="../src/diagnostics.cpp" line="805"/>
         <source>(global, the radio names none)</source>
         <translation>(global, das Funkmodul nennt keine)</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="836"/>
+        <location filename="../src/diagnostics.cpp" line="809"/>
         <source>World regulatory domain — 5 GHz channels are restricted until a country is set.</source>
         <translation>World-Regulatory-Domain — 5-GHz-Kanäle sind eingeschränkt, bis ein Land gesetzt ist.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="859"/>
-        <location filename="../src/diagnostics.cpp" line="869"/>
+        <location filename="../src/diagnostics.cpp" line="832"/>
+        <location filename="../src/diagnostics.cpp" line="842"/>
         <source>Firmware crashes</source>
         <translation>Firmware-Abstürze</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="864"/>
+        <location filename="../src/diagnostics.cpp" line="837"/>
         <source>The WLAN firmware has crashed %1 time(s) since boot.</source>
         <translation>Die WLAN-Firmware ist seit dem Boot %1-mal abgestürzt.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="871"/>
+        <location filename="../src/diagnostics.cpp" line="844"/>
         <source>root mode shows the counter here</source>
         <translation>Der Root-Modus zeigt hier den Zähler</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="872"/>
+        <location filename="../src/diagnostics.cpp" line="845"/>
         <source>this driver keeps no counter this app can read</source>
         <translation>dieser Treiber führt keinen Zähler, den diese App lesen kann</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="877"/>
+        <location filename="../src/diagnostics.cpp" line="850"/>
         <source>Regulatory domain set, no firmware crashes recorded.</source>
         <translation>Regulatory Domain gesetzt, keine Firmware-Abstürze verzeichnet.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="878"/>
+        <location filename="../src/diagnostics.cpp" line="851"/>
         <source>Regulatory domain set. No firmware crash counter on this driver.</source>
         <translation>Regulierungsdomäne gesetzt. Dieser Treiber führt keinen Firmware-Absturzzähler.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="880"/>
+        <location filename="../src/diagnostics.cpp" line="853"/>
         <source>WLAN radio</source>
         <translation>WLAN-Funk</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="882"/>
+        <location filename="../src/diagnostics.cpp" line="855"/>
         <source>The domain comes from ConnMan/wpa_supplicant; connecting to a local AP usually sets it. A permanently unset domain keeps DFS and upper 5 GHz channels unusable.</source>
         <translation>Die Domain kommt von ConnMan/wpa_supplicant; die Verbindung mit einem lokalen AP setzt sie meist. Eine dauerhaft ungesetzte Domain lässt DFS- und obere 5-GHz-Kanäle unbenutzbar.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="923"/>
+        <location filename="../src/diagnostics.cpp" line="896"/>
         <source>Audio HAL</source>
         <translation>Audio-HAL</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="925"/>
+        <location filename="../src/diagnostics.cpp" line="898"/>
         <source>Device</source>
         <translation>Gerät</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="928"/>
+        <location filename="../src/diagnostics.cpp" line="901"/>
         <source>Video recordings far too quiet</source>
         <translation>Videoaufnahmen viel zu leise</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="929"/>
+        <location filename="../src/diagnostics.cpp" line="902"/>
         <source>Confirmed on this device model (Xperia 10 III): the audio HAL&apos;s camcorder input path applies too little capture gain.</source>
         <translation>Auf diesem Gerätemodell bestätigt (Xperia 10 III): Der Camcorder-Eingangspfad der Audio-HAL setzt einen zu geringen Aufnahmepegel.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="939"/>
+        <location filename="../src/diagnostics.cpp" line="912"/>
         <source>harbour-micgain (OpenRepos &amp; GitHub)</source>
         <translation>harbour-micgain (OpenRepos &amp; GitHub)</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="988"/>
+        <location filename="../src/diagnostics.cpp" line="961"/>
         <source>File</source>
         <translation>Datei</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="989"/>
+        <location filename="../src/diagnostics.cpp" line="962"/>
         <source>Line %1</source>
         <translation>Zeile %1</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="991"/>
+        <location filename="../src/diagnostics.cpp" line="964"/>
         <source>Trigger</source>
         <translation>Auslöser</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="991"/>
+        <location filename="../src/diagnostics.cpp" line="964"/>
         <source>a notification preview with action buttons (screenshot, e-mail, …)</source>
         <translation>eine Benachrichtigungsvorschau mit Aktionsschaltflächen (Screenshot, E-Mail, …)</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="992"/>
+        <location filename="../src/diagnostics.cpp" line="965"/>
         <source>Effect</source>
         <translation>Wirkung</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="992"/>
+        <location filename="../src/diagnostics.cpp" line="965"/>
         <source>lipstick redraws every display frame until it is restarted: needless CPU load and battery drain</source>
         <translation>lipstick zeichnet jeden Bildtakt neu, bis es neu gestartet wird: unnötige CPU-Last und Akkuverbrauch</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="993"/>
+        <location filename="../src/diagnostics.cpp" line="966"/>
         <source>Measured</source>
         <translation>Gemessen</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="993"/>
+        <location filename="../src/diagnostics.cpp" line="966"/>
         <source>Jolla JP2601, Sailfish OS 5.2.0.18: 92 frames/s, about 20 % of one core</source>
         <translation>Jolla JP2601, Sailfish OS 5.2.0.18: 92 Bilder/s, etwa 20 % eines Kerns</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="998"/>
+        <location filename="../src/diagnostics.cpp" line="971"/>
         <source>If the home screen is in that state, restarting it ends it: Settings → Utilities → Home Screen → Restart. This closes all running apps.</source>
         <translation>Steckt der Startbildschirm in diesem Zustand, beendet ihn ein Neustart: Einstellungen → Hilfsprogramme → Startbildschirm → Neustart. Dabei werden alle laufenden Apps geschlossen.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="999"/>
+        <location filename="../src/diagnostics.cpp" line="972"/>
         <source>If the home screen is in that state, restarting the device ends it.</source>
         <translation>Steckt der Startbildschirm in diesem Zustand, beendet ihn ein Neustart des Geräts.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1003"/>
+        <location filename="../src/diagnostics.cpp" line="976"/>
         <source>Notification preview fix is in place</source>
         <translation>Korrektur der Benachrichtigungsvorschau ist eingespielt</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1004"/>
+        <location filename="../src/diagnostics.cpp" line="977"/>
         <source>The button row of the notification preview fades with a FadeAnimation. The known defect that kept the home screen redrawing after every notification with action buttons is corrected in this file.</source>
         <translation>Die Schaltflächenzeile der Benachrichtigungsvorschau blendet mit einer FadeAnimation aus. Der bekannte Fehler, durch den der Startbildschirm nach jeder Benachrichtigung mit Aktionsschaltflächen dauerhaft neu zeichnete, ist in dieser Datei behoben.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1006"/>
+        <location filename="../src/diagnostics.cpp" line="979"/>
         <source>A package update of lipstick-jolla-home-qt5 replaces this file; if the update does not carry the fix, the defect returns.</source>
         <translation>Ein Update von lipstick-jolla-home-qt5 ersetzt diese Datei; enthält das Update die Korrektur nicht, kehrt der Fehler zurück.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1008"/>
-        <location filename="../src/diagnostics.cpp" line="1027"/>
+        <location filename="../src/diagnostics.cpp" line="981"/>
+        <location filename="../src/diagnostics.cpp" line="1000"/>
         <source>Check home screen redraw</source>
         <translation>Startbildschirm-Neuzeichnen prüfen</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1013"/>
+        <location filename="../src/diagnostics.cpp" line="986"/>
         <source>File: %1</source>
         <translation>Datei: %1</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1014"/>
+        <location filename="../src/diagnostics.cpp" line="987"/>
         <source>Line %1:</source>
         <translation>Zeile %1:</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1015"/>
+        <location filename="../src/diagnostics.cpp" line="988"/>
         <source>change to:</source>
         <translation>ändern in:</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1017"/>
+        <location filename="../src/diagnostics.cpp" line="990"/>
         <source>The same file already uses FadeAnimation at line %1.</source>
         <translation>Dieselbe Datei verwendet FadeAnimation bereits in Zeile %1.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1020"/>
+        <location filename="../src/diagnostics.cpp" line="993"/>
         <source>Notifications keep the home screen redrawing</source>
         <translation>Benachrichtigungen lassen den Startbildschirm dauerhaft neu zeichnen</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1021"/>
+        <location filename="../src/diagnostics.cpp" line="994"/>
         <source>The notification preview fades its action buttons with a FadeAnimator. It starts while the preview disappears and never finishes; from then on lipstick redraws every display frame although nothing on screen changes. One notification with action buttons is enough. For as long as it lasts, this costs CPU time for nothing, and with it battery.</source>
         <translation>Die Benachrichtigungsvorschau blendet ihre Aktionsschaltflächen mit einem FadeAnimator aus. Er startet, während die Vorschau verschwindet, und wird nie fertig; ab dann zeichnet lipstick jeden Bildtakt neu, obwohl sich auf dem Bildschirm nichts ändert. Eine einzige Benachrichtigung mit Aktionsschaltflächen genügt. Solange der Zustand anhält, kostet das unnötig CPU-Zeit und damit Akku.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="1024"/>
+        <location filename="../src/diagnostics.cpp" line="997"/>
         <source>Changing the file needs root, and a package update replaces it. This app only reads it.</source>
         <translation>Die Datei zu ändern erfordert Root, und ein Paket-Update ersetzt sie. Diese App liest sie nur.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="938"/>
+        <location filename="../src/diagnostics.cpp" line="911"/>
         <source>Confirmed too low only on the Xperia 10 III so far. For this device the only test is listening to a video recording; if it is too quiet, raising the PulseAudio record-stream volume compensates — harbour-micgain does this system-wide (available on OpenRepos and GitHub).</source>
         <translation>Als zu niedrig bestätigt bisher nur auf dem Xperia 10 III. Für dieses Gerät ist der einzige Test das Anhören einer Videoaufnahme; ist sie zu leise, gleicht das Anheben der PulseAudio-Aufnahmelautstärke das aus — harbour-micgain macht das systemweit (verfügbar auf OpenRepos und GitHub).</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="784"/>
+        <location filename="../src/diagnostics.cpp" line="757"/>
         <source>A second adapter is typical of the Android BT HAL bridge (bluebinder) on hybris ports. Which of the two the Bluetooth stack manages is not visible from the rfkill switches -- a blocked switch on the managed adapter simply means Bluetooth is turned off. Apps that enumerate adapters themselves may pick the other one.</source>
         <translation>Ein zweiter Adapter ist auf hybris-Portierungen typisch für die Android-BT-HAL-Brücke (bluebinder). Welchen der beiden der Bluetooth-Stack verwaltet, ist an den rfkill-Schaltern nicht abzulesen — ein blockierter Schalter am verwalteten Adapter heißt schlicht, dass Bluetooth ausgeschaltet ist. Programme, die Adapter selbst aufzählen, greifen womöglich zum anderen.</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="931"/>
+        <location filename="../src/diagnostics.cpp" line="904"/>
         <source>Verified on the Xperia 10 III up to Sailfish OS 5.1.0.11. The gain value lives inside the vendor blob and is not adjustable there; raising the PulseAudio record-stream volume during recording compensates — the AdvancedCam fork does this per recording (GitHub only), harbour-micgain system-wide (OpenRepos and GitHub).</source>
         <translation>Verifiziert auf dem Xperia 10 III bis Sailfish OS 5.1.0.11. Der Pegelwert steckt im Vendor-Blob und ist dort nicht einstellbar; das Anheben der PulseAudio-Aufnahmelautstärke während der Aufnahme gleicht ihn aus — der AdvancedCam-Fork macht das pro Aufnahme (nur GitHub), harbour-micgain systemweit (OpenRepos und GitHub).</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="932"/>
+        <location filename="../src/diagnostics.cpp" line="905"/>
         <source>References</source>
         <translation>Referenzen</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="935"/>
+        <location filename="../src/diagnostics.cpp" line="908"/>
         <source>Camcorder input gain unknown</source>
         <translation>Camcorder-Eingangspegel unbekannt</translation>
     </message>
     <message>
-        <location filename="../src/diagnostics.cpp" line="936"/>
+        <location filename="../src/diagnostics.cpp" line="909"/>
         <source>This port records through an Android audio HAL; whether its camcorder input gain is adequate cannot be read from software.</source>
         <translation>Dieser Port nimmt über eine Android-Audio-HAL auf; ob deren Camcorder-Eingangspegel angemessen ist, lässt sich aus Software nicht ablesen.</translation>
     </message>
@@ -3384,7 +3613,7 @@ Auf dem Jolla Phone nicht. Dessen MediaTek-Treiber battery-manager gibt 3760 mAh
     </message>
     <message>
         <location filename="../qml/pages/HelpPage.qml" line="174"/>
-        <location filename="../qml/pages/HelpPage.qml" line="350"/>
+        <location filename="../qml/pages/HelpPage.qml" line="368"/>
         <source>USB Power Delivery (PD)</source>
         <translation>USB Power Delivery (PD)</translation>
     </message>
@@ -4060,538 +4289,642 @@ Auf dem Jolla Phone nicht. Dessen MediaTek-Treiber battery-manager gibt 3760 mAh
     </message>
     <message>
         <location filename="../qml/pages/HelpPage.qml" line="293"/>
+        <source>Bluetooth</source>
+        <translation>Bluetooth</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="296"/>
+        <source>Install</source>
+        <translation>Installieren</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="296"/>
+        <location filename="../qml/pages/HelpPage.qml" line="297"/>
+        <source>In the terminal, as root (devel-su):</source>
+        <translation>Im Terminal, als root (devel-su):</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="297"/>
+        <source>Remove</source>
+        <translation>Entfernen</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="298"/>
+        <source>Who may change settings</source>
+        <translation>Wer Einstellungen ändern darf</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="298"/>
+        <source>Reading works as the normal user. Changing anything over BlueZ, from switching Bluetooth on to removing a device, is allowed only to the groups in /etc/bluetooth/jolla.conf (DBusAuthorizedGroups), in practice root.</source>
+        <translation>Lesen geht als normaler Benutzer. Etwas über BlueZ ändern, vom Einschalten von Bluetooth bis zum Entfernen eines Geräts, dürfen nur die Gruppen in /etc/bluetooth/jolla.conf (DBusAuthorizedGroups), praktisch also root.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="299"/>
+        <source>obexd serves file receiving (OPP), the phone book for a car (PBAP) and, where enabled, messages (MAP). Since BlueZ 5.79 it registers its Bluetooth transport only while the user&apos;s logind session is active (obexd/src/logind.c); if it starts while the session is not, it exits with status 1. Sailfish&apos;s obex.service has no Restart=, so it then stays down until something calls it over D-Bus: sending a file does, receiving one does not.
+
+Measured on the Jolla Phone with Sailfish OS 5.2.0.22: every suspend attempt switches the kernel to console 63 for a moment (pm_prepare_console), and logind counts the session as not active while it does, about every 2 seconds when idle.
+
+A restart without root: create ~/.config/systemd/user/obex.service.d/restart.conf containing
+[Unit]
+StartLimitIntervalSec=0
+[Service]
+Restart=on-failure
+RestartSec=15
+and run systemctl --user daemon-reload. When the active console differs from the session&apos;s, a restart cannot help; a reboot of the phone does.</source>
+        <translation>obexd bedient den Dateiempfang (OPP), das Telefonbuch für ein Auto (PBAP) und, wo eingeschaltet, Nachrichten (MAP). Ab BlueZ 5.79 meldet er seinen Bluetooth-Transport nur an, solange die logind-Sitzung des Benutzers aktiv ist (obexd/src/logind.c); startet er, während sie es nicht ist, beendet er sich mit Status 1. Die obex.service von Sailfish hat kein Restart=, also bleibt er dann aus, bis ihn etwas über D-Bus aufruft: Eine Datei zu senden tut das, eine zu empfangen nicht.
+
+Gemessen am Jolla Phone mit Sailfish OS 5.2.0.22: Jeder Suspend-Versuch schaltet den Kernel kurz auf Konsole 63 (pm_prepare_console), und logind zählt die Sitzung währenddessen als nicht aktiv, im Leerlauf etwa alle 2 Sekunden.
+
+Ein Neustart ohne root: ~/.config/systemd/user/obex.service.d/restart.conf anlegen mit
+[Unit]
+StartLimitIntervalSec=0
+[Service]
+Restart=on-failure
+RestartSec=15
+und systemctl --user daemon-reload ausführen. Weicht die aktive Konsole von der der Sitzung ab, kann ein Neustart nicht helfen; ein Neustart des Telefons schon.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="300"/>
+        <source>Services offered to other devices</source>
+        <translation>Dienste für andere Geräte</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="300"/>
+        <source>A service counts as offered when it is in the adapter&apos;s UUID list, where obexd registers it with BlueZ. The system starts obexd without the plugins named in /etc/obexd/noplugins; these are not faults of this phone but a choice of the system, read here from the running obexd.</source>
+        <translation>Ein Dienst gilt als angeboten, wenn er in der UUID-Liste des Adapters steht, wo obexd ihn bei BlueZ anmeldet. Das System startet obexd ohne die Plugins, die in /etc/obexd/noplugins stehen; das ist kein Fehler dieses Telefons, sondern eine Entscheidung des Systems, hier aus dem laufenden obexd gelesen.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="301"/>
+        <source>Jolla&apos;s guides</source>
+        <translation>Anleitungen von Jolla</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="301"/>
+        <source>Pairing, and clearing a device list the settings cannot clear, with bluetoothctl:</source>
+        <translation>Koppeln und Leeren einer Geräteliste, die die Einstellungen nicht leeren können, mit bluetoothctl:</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="301"/>
+        <source>A full capture for Jolla Care; it needs further packages (bluez5-hcidump, bluez5-tracing):</source>
+        <translation>Vollständiger Mitschnitt für Jolla Care; braucht weitere Pakete (bluez5-hcidump, bluez5-tracing):</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="305"/>
+        <source>Bluetooth audio</source>
+        <translation>Bluetooth-Ton</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="307"/>
+        <source>Where Bluetooth audio goes</source>
+        <translation>Wohin der Bluetooth-Ton geht</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="307"/>
+        <source>Sailfish attaches each stream to an output by policy; PulseAudio&apos;s default output is the null output and says nothing about where sound goes. What counts is the output each running stream is attached to (pactl list sink-inputs). The null output (module-null-sink) discards whatever it gets.
+
+When music goes out over Bluetooth and nothing is heard, the receiver decides: a car plays it only while Bluetooth audio is its selected source.
+
+Calls do not appear here: PulseAudio&apos;s Bluetooth module runs with headset=droid, and hands-free audio goes through oFono and the Android audio HAL.</source>
+        <translation>Sailfish hängt jeden Stream per Policy an eine Ausgabe; die Standardausgabe von PulseAudio ist die Null-Ausgabe und sagt nichts darüber, wohin Ton geht. Entscheidend ist die Ausgabe, an der jeder laufende Stream hängt (pactl list sink-inputs). Die Null-Ausgabe (module-null-sink) verwirft alles, was sie bekommt.
+
+Geht Musik per Bluetooth hinaus und ist trotzdem nichts zu hören, entscheidet der Empfänger: Ein Auto spielt sie nur, solange Bluetooth-Audio als Quelle gewählt ist.
+
+Telefonate erscheinen hier nicht: Das Bluetooth-Modul von PulseAudio läuft mit headset=droid, Freisprech-Ton geht über oFono und die Android-Audio-HAL.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="311"/>
         <source>LEDs</source>
         <translation>LEDs</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="295"/>
+        <location filename="../qml/pages/HelpPage.qml" line="313"/>
         <source>Indicator LED</source>
         <translation>Anzeige-LED</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="295"/>
+        <location filename="../qml/pages/HelpPage.qml" line="313"/>
         <source>A node in /sys/class/leds whose name names a colour or a status light. The same class also holds the display backlight, the camera flash and, on some phones, the vibration motor; the test leaves those alone.</source>
         <translation>Ein Knoten in /sys/class/leds, dessen Name eine Farbe oder eine Statusleuchte nennt. Dieselbe Klasse enthält auch die Display-Hintergrundbeleuchtung, den Kamerablitz und auf manchen Telefonen den Vibrationsmotor; die lässt der Test in Ruhe.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="296"/>
+        <location filename="../qml/pages/HelpPage.qml" line="314"/>
         <source>Trigger</source>
         <translation>Auslöser</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="296"/>
+        <location filename="../qml/pages/HelpPage.qml" line="314"/>
         <source>A kernel source that drives the LED by itself, e.g. charging or storage activity. Writing brightness detaches it, and putting it back takes rights this app does not have — so the test skips a channel a trigger drives.</source>
         <translation>Eine Quelle im Kernel, die die LED selbst steuert, z. B. Laden oder Speicherzugriffe. Ein Schreiben auf brightness löst sie ab, und sie wieder einzusetzen erfordert Rechte, die diese App nicht hat — deshalb überspringt der Test einen Kanal, an dem ein Auslöser hängt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="297"/>
+        <location filename="../qml/pages/HelpPage.qml" line="315"/>
         <source>Test</source>
         <translation>Test</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="297"/>
+        <location filename="../qml/pages/HelpPage.qml" line="315"/>
         <source>Each channel lights alone at full brightness, then all together. Whether it lit is for the eye to judge. Afterwards the previous value is written back — unless another program, such as the notification service, wrote the channel during the test; then its newer value stays and the result says so.</source>
         <translation>Jeder Kanal leuchtet einzeln mit voller Helligkeit, danach alle zusammen. Ob er geleuchtet hat, beurteilt das Auge. Anschließend wird der vorherige Wert zurückgeschrieben — außer, ein anderes Programm wie der Benachrichtigungsdienst hat den Kanal während des Tests beschrieben; dann bleibt dessen neuerer Wert stehen, und das Ergebnis sagt es.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="298"/>
+        <location filename="../qml/pages/HelpPage.qml" line="316"/>
         <source>Who may switch it</source>
         <translation>Wer schalten darf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="298"/>
+        <location filename="../qml/pages/HelpPage.qml" line="316"/>
         <source>On the Jolla Phone (2026) brightness of red, green and blue is writable by every program, no root needed. On the Xperia 10 III it belongs to system and only the root helper can switch it.</source>
         <translation>Auf dem Jolla Phone (2026) ist brightness von red, green und blue für jedes Programm beschreibbar, Root ist nicht nötig. Auf dem Xperia 10 III gehört es system, und nur der Root-Helfer kann schalten.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="299"/>
+        <location filename="../qml/pages/HelpPage.qml" line="317"/>
         <source>Chip pattern</source>
         <translation>Chipmuster</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="299"/>
+        <location filename="../qml/pages/HelpPage.qml" line="317"/>
         <source>Some LED controllers run a pattern of their own once told to, in the chip and without the processor — the Awinic chip of the Jolla Phone (2026) through blink, the Qualcomm tri-led through breath. The switch belongs to root; with the root helper the test turns it on for 6 s and off again.</source>
         <translation>Manche LED-Controller spielen auf Anweisung ein eigenes Muster ab, im Chip und ohne den Prozessor — der Awinic-Chip des Jolla Phone (2026) über blink, die Qualcomm-tri-led über breath. Der Schalter dafür gehört root; mit dem Root-Helfer schaltet der Test es für 6 s ein und wieder aus.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="300"/>
+        <location filename="../qml/pages/HelpPage.qml" line="318"/>
         <source>Vibration</source>
         <translation>Vibration</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="300"/>
+        <location filename="../qml/pages/HelpPage.qml" line="318"/>
         <source>Some phones list the vibration motor as an LED. The test sets duration to 150 ms and writes activate, three times, then puts duration back. Under the kernel&apos;s transient trigger, as on the Jolla Phone (2026), state must be 1 as well, or the pulse runs with the motor off; the test sets it and restores it afterwards. No root is needed where the files belong to the input group, of which the device user is a member.</source>
         <translation>Manche Telefone führen den Vibrationsmotor als LED. Der Test setzt duration auf 150 ms und schreibt activate, dreimal, und stellt duration danach zurück. Unter dem transient-Auslöser des Kernels, wie auf dem Jolla Phone (2026), muss zusätzlich state auf 1 stehen, sonst läuft der Puls mit ausgeschaltetem Motor; der Test setzt es und stellt es danach zurück. Root ist nicht nötig, wo die Dateien der Gruppe input gehören, in der der Gerätenutzer Mitglied ist.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="301"/>
+        <location filename="../qml/pages/HelpPage.qml" line="319"/>
         <source>What is not read</source>
         <translation>Was nicht gelesen wird</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="301"/>
+        <location filename="../qml/pages/HelpPage.qml" line="319"/>
         <source>Attribute values beyond the maximum, the trigger and the brightness of indicator and backlight nodes. On some drivers reading is a register access, and a flash controller clears its fault latch when read. Owner and mode are shown instead.</source>
         <translation>Attributwerte außer dem Höchstwert, dem Auslöser und der Helligkeit von Anzeige- und Hintergrundbeleuchtungsknoten. Bei manchen Treibern ist ein Lesen ein Registerzugriff, und ein Blitz-Controller löscht beim Lesen seinen Fehlerspeicher. Gezeigt werden stattdessen Eigentümer und Rechte.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="305"/>
+        <location filename="../qml/pages/HelpPage.qml" line="323"/>
         <source>Sensors</source>
         <translation>Sensoren</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="307"/>
+        <location filename="../qml/pages/HelpPage.qml" line="325"/>
         <source>Accelerometer</source>
         <translation>Beschleunigungssensor</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="307"/>
+        <location filename="../qml/pages/HelpPage.qml" line="325"/>
         <source>Measures linear acceleration on three axes (m/s²), including gravity — how the device is tilted and moved.</source>
         <translation>Misst lineare Beschleunigung auf drei Achsen (m/s²), inklusive Schwerkraft — wie das Gerät geneigt und bewegt wird.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="308"/>
+        <location filename="../qml/pages/HelpPage.qml" line="326"/>
         <source>Gyroscope</source>
         <translation>Gyroskop</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="308"/>
+        <location filename="../qml/pages/HelpPage.qml" line="326"/>
         <source>Measures angular velocity (°/s) — how fast the device is rotating around each axis.</source>
         <translation>Misst die Winkelgeschwindigkeit (°/s) — wie schnell sich das Gerät um jede Achse dreht.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="309"/>
+        <location filename="../qml/pages/HelpPage.qml" line="327"/>
         <source>Magnetometer / Compass</source>
         <translation>Magnetometer / Kompass</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="309"/>
+        <location filename="../qml/pages/HelpPage.qml" line="327"/>
         <source>Measures the magnetic field (µT); combined with the accelerometer it yields the compass heading (azimuth).</source>
         <translation>Misst das Magnetfeld (µT); zusammen mit dem Beschleunigungssensor ergibt sich die Kompassrichtung (Azimut).</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="310"/>
+        <location filename="../qml/pages/HelpPage.qml" line="328"/>
         <source>Proximity</source>
         <translation>Näherung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="310"/>
+        <location filename="../qml/pages/HelpPage.qml" line="328"/>
         <source>A short-range sensor near the earpiece; reports near/far, used to blank the screen during calls.</source>
         <translation>Ein Nahbereichssensor am Hörer; meldet nah/fern, schaltet den Bildschirm bei Anrufen ab.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="311"/>
+        <location filename="../qml/pages/HelpPage.qml" line="329"/>
         <source>Ambient light</source>
         <translation>Umgebungslicht</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="311"/>
+        <location filename="../qml/pages/HelpPage.qml" line="329"/>
         <source>Measures surrounding brightness; drives automatic display brightness.</source>
         <translation>Misst die Umgebungshelligkeit; steuert die automatische Display-Helligkeit.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="312"/>
+        <location filename="../qml/pages/HelpPage.qml" line="330"/>
         <source>GPS fix / TTFF</source>
         <translation>GPS-Fix / TTFF</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="312"/>
+        <location filename="../qml/pages/HelpPage.qml" line="330"/>
         <source>A fix is a computed position from enough satellites. TTFF (time to first fix) is how long the receiver needed from cold start — seconds with a clear sky, longer indoors.</source>
         <translation>Ein Fix ist eine aus genügend Satelliten berechnete Position. TTFF (Zeit bis erstem Fix) ist die Dauer vom Kaltstart — Sekunden bei freiem Himmel, länger drinnen.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="313"/>
+        <location filename="../qml/pages/HelpPage.qml" line="331"/>
         <source>Accuracy</source>
         <translation>Genauigkeit</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="313"/>
+        <location filename="../qml/pages/HelpPage.qml" line="331"/>
         <source>The estimated horizontal error radius of the position, in metres — smaller is better.</source>
         <translation>Der geschätzte horizontale Fehlerradius der Position in Metern — kleiner ist besser.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="317"/>
+        <location filename="../qml/pages/HelpPage.qml" line="335"/>
         <source>Camera</source>
         <translation>Kamera</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="319"/>
+        <location filename="../qml/pages/HelpPage.qml" line="337"/>
         <source>Image sensor</source>
         <translation>Bildsensor</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="319"/>
+        <location filename="../qml/pages/HelpPage.qml" line="337"/>
         <source>The photodiode array that converts light to charge. Identified here by part number (e.g. Sony IMX486) read from the vendor camera modules.</source>
         <translation>Die Fotodioden-Matrix, die Licht in Ladung wandelt. Hier über die Teilenummer (z. B. Sony IMX486) aus den Vendor-Kameramodulen identifiziert.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="320"/>
+        <location filename="../qml/pages/HelpPage.qml" line="338"/>
         <source>Bayer CFA (RGGB)</source>
         <translation>Bayer-CFA (RGGB)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="320"/>
+        <location filename="../qml/pages/HelpPage.qml" line="338"/>
         <source>Colour-filter array over the pixels: a repeating 2×2 of red, two greens, one blue. Each pixel captures one primary; the ISP interpolates the rest (demosaicing). Three primaries → full RGB.</source>
         <translation>Farbfilter-Matrix über den Pixeln: ein sich wiederholendes 2×2 aus Rot, zweimal Grün, einmal Blau. Jedes Pixel erfasst eine Grundfarbe; der ISP interpoliert den Rest (Demosaicing). Drei Grundfarben → volles RGB.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="321"/>
+        <location filename="../qml/pages/HelpPage.qml" line="339"/>
         <source>Bit depth</source>
         <translation>Bittiefe</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="321"/>
+        <location filename="../qml/pages/HelpPage.qml" line="339"/>
         <source>Bits per pixel in the raw readout, typically 10-bit (1024 levels per channel) on mobile sensors, before tone-mapping to 8-bit output.</source>
         <translation>Bits pro Pixel im Rohauslesen, bei Mobilsensoren typisch 10 Bit (1024 Stufen je Kanal), vor dem Tone-Mapping auf 8-Bit-Ausgabe.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="322"/>
+        <location filename="../qml/pages/HelpPage.qml" line="340"/>
         <source>Optical format</source>
         <translation>Optisches Format</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="322"/>
+        <location filename="../qml/pages/HelpPage.qml" line="340"/>
         <source>The sensor&apos;s diagonal size as a fraction of an inch (e.g. 1/2.9&quot;). With the pixel count it gives the pixel pitch. A datasheet spec of the part — not queryable from the device.</source>
         <translation>Die Diagonale des Sensors als Zollbruch (z. B. 1/2.9&quot;). Zusammen mit der Pixelzahl ergibt sich der Pixelabstand. Eine Datenblatt-Angabe des Bauteils — nicht vom Gerät abfragbar.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="323"/>
+        <location filename="../qml/pages/HelpPage.qml" line="341"/>
         <source>ISP</source>
         <translation>ISP</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="323"/>
+        <location filename="../qml/pages/HelpPage.qml" line="341"/>
         <source>Image Signal Processor — the SoC block that demosaics, denoises, white-balances and encodes the sensor stream.</source>
         <translation>Image Signal Processor — der SoC-Block, der den Sensorstrom demosaict, entrauscht, weißabgleicht und kodiert.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="324"/>
+        <location filename="../qml/pages/HelpPage.qml" line="342"/>
         <source>CAMSS / cam-req-mgr</source>
         <translation>CAMSS / cam-req-mgr</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="325"/>
+        <location filename="../qml/pages/HelpPage.qml" line="343"/>
         <source>EEPROM (calibration)</source>
         <translation>EEPROM (Kalibrierung)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="325"/>
+        <location filename="../qml/pages/HelpPage.qml" line="343"/>
         <source>A small memory beside each module holding per-unit factory calibration: lens shading, autofocus range, colour.</source>
         <translation>Ein kleiner Speicher neben jedem Modul mit der werkseitigen Einzelkalibrierung: Lens-Shading, Autofokus-Bereich, Farbe.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="326"/>
+        <location filename="../qml/pages/HelpPage.qml" line="344"/>
         <source>Capture mode</source>
         <translation>Aufnahmemodus</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="326"/>
+        <location filename="../qml/pages/HelpPage.qml" line="344"/>
         <source>A sensor output configuration (resolution + frame rate + binning). Modes live in the HAL and are enumerable only on a running camera, not via V4L2.</source>
         <translation>Eine Sensor-Ausgabekonfiguration (Auflösung + Bildrate + Binning). Modi liegen im HAL und sind nur an einer laufenden Kamera aufzählbar, nicht über V4L2.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="327"/>
+        <location filename="../qml/pages/HelpPage.qml" line="345"/>
         <source>Camera provider crash (Xperia 10 III)</source>
         <translation>Kamera-Provider-Absturz (Xperia 10 III)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="327"/>
+        <location filename="../qml/pages/HelpPage.qml" line="345"/>
         <source>Defect: stopping a video recording crashes the Android camera service — CamX dlopens libswregistrationalgo.so from /odm/lib64, which the Sailfish port does not ship (sonyxperiadev bug #761, known since 2022). Fix — extract the proprietary library from the device&apos;s own Android firmware, then one of two ways: (1) copy it straight into /odm/lib64 (remount rw; simple, but gone after a reflash of odm), or (2) keep it in /data and bind-mount it over /odm/lib64 via a boot unit (survives OS updates). Both are system-wide, every camera app benefits. Step-by-step details in the README (GitHub only):
 github.com/JimKnopfIoT/harbour-advanced-camera</source>
         <translation>Defekt: Das Stoppen einer Videoaufnahme lässt den Android-Kameradienst abstürzen — CamX lädt libswregistrationalgo.so per dlopen aus /odm/lib64, die der Sailfish-Port nicht mitliefert (sonyxperiadev Bug #761, bekannt seit 2022). Behebung — die proprietäre Bibliothek aus der Android-Firmware des eigenen Geräts extrahieren, dann einer von zwei Wegen: (1) direkt nach /odm/lib64 kopieren (remount rw; einfach, aber nach einem odm-Reflash weg) oder (2) in /data halten und per Boot-Unit über /odm/lib64 bind-mounten (überlebt OS-Updates). Beides wirkt systemweit, jede Kamera-App profitiert. Schritt-für-Schritt-Details im README (nur GitHub):
 github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="331"/>
+        <location filename="../qml/pages/HelpPage.qml" line="349"/>
         <source>Modem / SIM</source>
         <translation>Modem / SIM</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="333"/>
+        <location filename="../qml/pages/HelpPage.qml" line="351"/>
         <source>IMEI</source>
         <translation>IMEI</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="333"/>
+        <location filename="../qml/pages/HelpPage.qml" line="351"/>
         <source>International Mobile Equipment Identity — the modem&apos;s unique 15-digit hardware serial. Identifies the device on the network, independent of the SIM.</source>
         <translation>International Mobile Equipment Identity — die eindeutige 15-stellige Hardware-Seriennummer des Modems. Identifiziert das Gerät im Netz, unabhängig von der SIM.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="334"/>
+        <location filename="../qml/pages/HelpPage.qml" line="352"/>
         <source>IMSI</source>
         <translation>IMSI</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="334"/>
+        <location filename="../qml/pages/HelpPage.qml" line="352"/>
         <source>International Mobile Subscriber Identity — the subscriber ID stored on the SIM. Begins with the MCC+MNC of the home network.</source>
         <translation>International Mobile Subscriber Identity — die auf der SIM gespeicherte Teilnehmer-Kennung. Beginnt mit MCC+MNC des Heimnetzes.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="335"/>
+        <location filename="../qml/pages/HelpPage.qml" line="353"/>
         <source>ICCID</source>
         <translation>ICCID</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="335"/>
+        <location filename="../qml/pages/HelpPage.qml" line="353"/>
         <source>The SIM card&apos;s own serial number, printed on the card. Identifies the physical SIM, not the subscriber.</source>
         <translation>Die eigene Seriennummer der SIM-Karte, auf die Karte gedruckt. Identifiziert die physische SIM, nicht den Teilnehmer.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="336"/>
+        <location filename="../qml/pages/HelpPage.qml" line="354"/>
         <source>MCC / MNC</source>
         <translation>MCC / MNC</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="336"/>
+        <location filename="../qml/pages/HelpPage.qml" line="354"/>
         <source>Mobile Country Code + Mobile Network Code — together they name the operator (e.g. 262/01 = Germany, Telekom). Present both on the SIM (home) and from the network (serving).</source>
         <translation>Mobile Country Code + Mobile Network Code — zusammen benennen sie den Betreiber (z. B. 262/01 = Deutschland, Telekom). Vorhanden auf der SIM (Heimnetz) und vom Netz (Serving).</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="337"/>
+        <location filename="../qml/pages/HelpPage.qml" line="355"/>
         <source>APN</source>
         <translation>APN</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="337"/>
+        <location filename="../qml/pages/HelpPage.qml" line="355"/>
         <source>Access Point Name — the gateway name the modem uses to open a mobile-data (packet) connection to the operator.</source>
         <translation>Access Point Name — der Gateway-Name, mit dem das Modem eine Mobildaten-(Paket-)Verbindung zum Betreiber aufbaut.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="338"/>
+        <location filename="../qml/pages/HelpPage.qml" line="356"/>
         <source>Radio technology</source>
         <translation>Funktechnik</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="338"/>
+        <location filename="../qml/pages/HelpPage.qml" line="356"/>
         <source>The active air interface: GSM (2G), UMTS (3G), LTE (4G), NR (5G). Determines throughput and latency.</source>
         <translation>Die aktive Luftschnittstelle: GSM (2G), UMTS (3G), LTE (4G), NR (5G). Bestimmt Durchsatz und Latenz.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="339"/>
+        <location filename="../qml/pages/HelpPage.qml" line="357"/>
         <source>Cell ID / LAC / TAC</source>
         <translation>Cell ID / LAC / TAC</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="339"/>
+        <location filename="../qml/pages/HelpPage.qml" line="357"/>
         <source>The identifier of the serving base station cell, and the Location/Tracking Area it belongs to. Used for paging and, roughly, for locating the device.</source>
         <translation>Die Kennung der versorgenden Funkzelle sowie der Location/Tracking-Area, zu der sie gehört. Dient dem Paging und grob der Ortung des Geräts.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="340"/>
+        <location filename="../qml/pages/HelpPage.qml" line="358"/>
         <source>Signal strength</source>
         <translation>Signalstärke</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="340"/>
+        <location filename="../qml/pages/HelpPage.qml" line="358"/>
         <source>The received signal quality as a percentage from ofono. Underlying metric is RSRP/RSSI in dBm depending on technology.</source>
         <translation>Die empfangene Signalqualität als Prozentwert von ofono. Zugrunde liegt je nach Technik RSRP/RSSI in dBm.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="341"/>
+        <location filename="../qml/pages/HelpPage.qml" line="359"/>
         <source>PIN / PUK</source>
         <translation>PIN / PUK</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="341"/>
+        <location filename="../qml/pages/HelpPage.qml" line="359"/>
         <source>PIN locks the SIM at power-on; after three wrong PINs the SIM blocks and needs the longer PUK to unlock.</source>
         <translation>Die PIN sperrt die SIM beim Einschalten; nach drei falschen PINs blockiert die SIM und braucht den längeren PUK zum Entsperren.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="342"/>
+        <location filename="../qml/pages/HelpPage.qml" line="360"/>
         <source>ofono</source>
         <translation>ofono</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="342"/>
+        <location filename="../qml/pages/HelpPage.qml" line="360"/>
         <source>The telephony daemon on Sailfish OS. It talks to the modem over RIL and exposes modem, SIM, network and data state on D-Bus — the source of everything on this page.</source>
         <translation>Der Telefonie-Dienst von Sailfish OS. Er spricht über RIL mit dem Modem und stellt Modem-, SIM-, Netz- und Datenzustand auf D-Bus bereit — die Quelle für alles auf dieser Seite.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="346"/>
+        <location filename="../qml/pages/HelpPage.qml" line="364"/>
         <source>USB &amp; charging</source>
         <translation>USB &amp; Laden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="348"/>
+        <location filename="../qml/pages/HelpPage.qml" line="366"/>
         <source>USB-C / CC</source>
         <translation>USB-C / CC</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="348"/>
+        <location filename="../qml/pages/HelpPage.qml" line="366"/>
         <source>The Configuration Channel pins on a USB-C plug. They detect attach, cable orientation and the advertised current, and carry the Power Delivery messages.</source>
         <translation>Die Configuration-Channel-Pins am USB-C-Stecker. Sie erkennen Anstecken, Kabelorientierung und den angebotenen Strom und tragen die Power-Delivery-Nachrichten.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="349"/>
+        <location filename="../qml/pages/HelpPage.qml" line="367"/>
         <source>Type-C current advertisement</source>
         <translation>Type-C-Stromangebot</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="349"/>
+        <location filename="../qml/pages/HelpPage.qml" line="367"/>
         <source>Before any negotiation, a resistor (Rp) on CC signals how much the port offers: 500 mA (default USB), 1.5 A or 3.0 A. Purely analog — no protocol.</source>
         <translation>Noch vor jeder Aushandlung signalisiert ein Widerstand (Rp) auf CC, wie viel der Port anbietet: 500 mA (Standard-USB), 1,5 A oder 3,0 A. Rein analog — kein Protokoll.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="350"/>
+        <location filename="../qml/pages/HelpPage.qml" line="368"/>
         <source>A negotiation protocol over CC: source and sink agree on a voltage/current contract (5–48 V, up to 240 W in PD 3.1). Governs fast charging on modern devices.</source>
         <translation>Ein Aushandlungsprotokoll über CC: Quelle und Senke einigen sich auf einen Spannungs-/Stromvertrag (5–48 V, bis 240 W in PD 3.1). Regelt das Schnellladen moderner Geräte.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="351"/>
+        <location filename="../qml/pages/HelpPage.qml" line="369"/>
         <source>Explicit / implicit contract</source>
         <translation>Expliziter / impliziter Vertrag</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="351"/>
+        <location filename="../qml/pages/HelpPage.qml" line="369"/>
         <source>The specification&apos;s word for the agreed supply — shown here as &quot;Negotiated&quot;, because that is what it says. Implicit: not a single PD message has been exchanged, 5 V applies from the CC resistors alone. Explicit: the source offered its objects, the sink requested one, the source accepted. Both sides are bound from then on — the source to deliver that voltage, the sink not to draw more than it asked for.</source>
         <translation>Das Wort der Spezifikation für die vereinbarte Versorgung — hier steht „Ausgehandelt“, weil es das bedeutet. Implizit: es wurde keine einzige PD-Nachricht gewechselt, 5 V gelten allein aus den Widerständen auf der CC-Leitung. Explizit: die Quelle hat ihre Objekte angeboten, die Senke eines angefordert, die Quelle angenommen. Danach sind beide Seiten gebunden — die Quelle liefert diese Spannung, die Senke zieht nicht mehr als angefordert.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="352"/>
+        <location filename="../qml/pages/HelpPage.qml" line="370"/>
         <source>Quick Charge</source>
         <translation>Quick Charge</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="352"/>
+        <location filename="../qml/pages/HelpPage.qml" line="370"/>
         <source>Qualcomm&apos;s proprietary fast-charge scheme. Older versions signal on the D+/D− data lines; QC4+ rides on PD. Negotiated between charger and PMIC.</source>
         <translation>Qualcomms proprietäres Schnellladeverfahren. Ältere Versionen signalisieren über die D+/D−-Datenleitungen; QC4+ setzt auf PD auf. Zwischen Ladegerät und PMIC ausgehandelt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="353"/>
+        <location filename="../qml/pages/HelpPage.qml" line="371"/>
         <source>Data role (DFP/UFP/DRP)</source>
         <translation>Datenrolle (DFP/UFP/DRP)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="353"/>
+        <location filename="../qml/pages/HelpPage.qml" line="371"/>
         <source>DFP = host (downstream-facing), UFP = device (upstream-facing), DRP = dual-role that can be either. A phone is usually UFP to a PC and DFP to a stick.</source>
         <translation>DFP = Host (downstream-facing), UFP = Gerät (upstream-facing), DRP = Dual-Role, beides möglich. Ein Telefon ist meist UFP am PC und DFP am Stick.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="354"/>
+        <location filename="../qml/pages/HelpPage.qml" line="372"/>
         <source>VCONN</source>
         <translation>VCONN</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="354"/>
+        <location filename="../qml/pages/HelpPage.qml" line="372"/>
         <source>Power (on the unused CC2 pin) that feeds the active chip inside an electronically-marked cable, so it can answer identity queries.</source>
         <translation>Versorgung (auf dem ungenutzten CC2-Pin), die den aktiven Chip in einem elektronisch markierten Kabel speist, damit er Identitätsabfragen beantworten kann.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="355"/>
+        <location filename="../qml/pages/HelpPage.qml" line="373"/>
         <source>e-marker</source>
         <translation>e-Marker</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="355"/>
+        <location filename="../qml/pages/HelpPage.qml" line="373"/>
         <source>A chip built into higher-rated USB-C cables that declares the cable&apos;s current rating, data speed and a coarse length. Read over PD, not from the wires.</source>
         <translation>Ein Chip in höherwertigen USB-C-Kabeln, der Strombelastbarkeit, Datenrate und eine grobe Länge des Kabels angibt. Über PD gelesen, nicht aus den Adern.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="356"/>
+        <location filename="../qml/pages/HelpPage.qml" line="374"/>
         <source>SOP / SOP′ / SOP″</source>
         <translation>SOP / SOP′ / SOP″</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="356"/>
+        <location filename="../qml/pages/HelpPage.qml" line="374"/>
         <source>PD packet targets: SOP addresses the device at the far end, SOP′/SOP″ address the cable&apos;s plugs (the e-markers). Discover Identity on SOP′ reads the cable.</source>
         <translation>PD-Paketziele: SOP adressiert das Gerät am anderen Ende, SOP′/SOP″ die Kabelstecker (die e-Marker). Discover Identity auf SOP′ liest das Kabel.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="357"/>
+        <location filename="../qml/pages/HelpPage.qml" line="375"/>
         <source>TDR</source>
         <translation>TDR</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="357"/>
+        <location filename="../qml/pages/HelpPage.qml" line="375"/>
         <source>Time-Domain Reflectometry: send a fast edge and time its reflection to compute cable length and locate faults. Needs PHY support; phone USB PHYs expose none, so length is not measurable here.</source>
         <translation>Time-Domain-Reflektometrie: eine schnelle Flanke senden und ihre Reflexion messen, um Kabellänge zu berechnen und Fehler zu orten. Braucht PHY-Unterstützung; USB-PHYs im Telefon bieten keine, daher ist die Länge hier nicht messbar.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="358"/>
+        <location filename="../qml/pages/HelpPage.qml" line="376"/>
         <source>Cable data on this device</source>
         <translation>Kabeldaten auf diesem Gerät</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="359"/>
+        <location filename="../qml/pages/HelpPage.qml" line="377"/>
         <source>Open-ended cable</source>
         <translation>Offenes Kabel</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="359"/>
+        <location filename="../qml/pages/HelpPage.qml" line="377"/>
         <source>USB-C detects an attachment from the far end&apos;s CC resistors. A cable with nothing plugged into its other end is electrically invisible — the port reports no partner.</source>
         <translation>USB-C erkennt ein Anstecken an den CC-Widerständen der Gegenseite. Ein Kabel, dessen anderes Ende nirgends steckt, ist elektrisch unsichtbar — der Port meldet keinen Partner.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="360"/>
+        <location filename="../qml/pages/HelpPage.qml" line="378"/>
         <source>Readable PD/Type-C state</source>
         <translation>Lesbarer PD/Type-C-Zustand</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="360"/>
+        <location filename="../qml/pages/HelpPage.qml" line="378"/>
         <source>What this device does expose — the CC current advertisement, PD/Type-C revision and VCONN — appears under Battery → Charging when a charger is attached.</source>
         <translation>Was dieses Gerät offenlegt — CC-Stromangebot, PD-/Type-C-Revision und VCONN — erscheint unter Akku → Laden, wenn ein Ladegerät angeschlossen ist.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="364"/>
+        <location filename="../qml/pages/HelpPage.qml" line="382"/>
         <source>Storage</source>
         <translation>Speicher</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="366"/>
+        <location filename="../qml/pages/HelpPage.qml" line="384"/>
         <source>UFS</source>
         <translation>UFS</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="366"/>
+        <location filename="../qml/pages/HelpPage.qml" line="384"/>
         <source>Universal Flash Storage — the current phone storage standard. Full-duplex serial link, command queueing; faster than the older eMMC.</source>
         <translation>Universal Flash Storage — der aktuelle Speicherstandard für Telefone. Vollduplex-Seriellverbindung, Command-Queueing; schneller als das ältere eMMC.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="367"/>
+        <location filename="../qml/pages/HelpPage.qml" line="385"/>
         <source>SCSI / LUN</source>
         <translation>SCSI / LUN</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="367"/>
+        <location filename="../qml/pages/HelpPage.qml" line="385"/>
         <source>UFS speaks the SCSI command set. The chip presents several Logical Units (LUNs): one large user area plus small boot and RPMB units. The capacity shown is the user LUN.</source>
         <translation>UFS spricht den SCSI-Befehlssatz. Der Chip zeigt mehrere Logical Units (LUNs): einen großen Nutzbereich plus kleine Boot- und RPMB-Einheiten. Die angezeigte Kapazität ist die User-LUN.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="368"/>
+        <location filename="../qml/pages/HelpPage.qml" line="386"/>
         <source>Raw vs usable capacity</source>
         <translation>Roh- vs. Nutzkapazität</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="368"/>
+        <location filename="../qml/pages/HelpPage.qml" line="386"/>
         <source>Marketing capacity counts raw NAND in powers of ten (64 GB = 64·10⁹). The OS counts usable space in powers of two (GiB) after over-provisioning and metadata, so 64 GB shows as ~59.6 GiB.</source>
         <translation>Die Marketing-Kapazität zählt rohes NAND in Zehnerpotenzen (64 GB = 64·10⁹). Das OS zählt den nutzbaren Platz in Zweierpotenzen (GiB) nach Over-Provisioning und Metadaten, daher erscheinen 64 GB als ~59,6 GiB.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="369"/>
+        <location filename="../qml/pages/HelpPage.qml" line="387"/>
         <source>Over-provisioning</source>
         <translation>Over-Provisioning</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="369"/>
+        <location filename="../qml/pages/HelpPage.qml" line="387"/>
         <source>Spare NAND the controller keeps hidden for wear-levelling and bad-block replacement — part of why raw and usable differ.</source>
         <translation>Reserve-NAND, das der Controller für Wear-Levelling und Bad-Block-Ersatz versteckt hält — ein Grund, warum roh und nutzbar auseinandergehen.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="370"/>
+        <location filename="../qml/pages/HelpPage.qml" line="388"/>
         <source>Wear / lifetime</source>
         <translation>Verschleiß / Lebensdauer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="370"/>
+        <location filename="../qml/pages/HelpPage.qml" line="388"/>
         <source>UFS and eMMC report a health estimate (bDeviceLifeTimeEst) from the program/erase cycles used — not a percentage, but a step: 0x01 is 0–10 % used, 0x0A is 90–100 %, and 0x0B means the estimated lifetime is exceeded, with no upper figure attached. The percentage shown is the lower edge of the reported band; the exceeded step is named instead of converted.</source>
         <translation>UFS und eMMC melden eine Zustandsschätzung (bDeviceLifeTimeEst) aus den verbrauchten Schreib-/Löschzyklen — keine Prozentzahl, sondern eine Stufe: 0x01 heißt 0–10 % verbraucht, 0x0A heißt 90–100 %, und 0x0B heißt, die geschätzte Lebensdauer ist überschritten, ohne Angabe wie weit. Die angezeigte Prozentzahl ist die Untergrenze der gemeldeten Stufe; die Überlaufstufe wird benannt statt umgerechnet.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="371"/>
+        <location filename="../qml/pages/HelpPage.qml" line="389"/>
         <source>Spare blocks (pre-EOL)</source>
         <translation>Reserveblöcke (Pre-EOL)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="371"/>
+        <location filename="../qml/pages/HelpPage.qml" line="389"/>
         <source>A second, independent register: the controller keeps reserve blocks to replace worn ones, and reports whether under 80 %, 80 % or 90 % of them are consumed. It is the more telling of the two — if the lifetime estimate claims to be exhausted while the spare blocks still read normal, the chip contradicts itself and the estimate should not be trusted.</source>
         <translation>Ein zweites, unabhängiges Register: der Controller hält Reserveblöcke bereit, um verschlissene zu ersetzen, und meldet, ob unter 80 %, 80 % oder 90 % davon verbraucht sind. Es ist das aussagekräftigere der beiden — meldet die Lebensdauerschätzung, sie sei erschöpft, während die Reserveblöcke normal sind, widerspricht sich der Chip selbst, und der Schätzung ist nicht zu trauen.</translation>
     </message>
@@ -4676,152 +5009,157 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
         <translation>Es gibt einen Chip, auf jeweils eine Frequenz abgestimmt, für jedes Programm, das /dev/fm öffnet. Hält eine Radio-App ihn offen, startet der Test nicht, weil das Abschalten am Ende diese App abschneiden würde.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="324"/>
+        <location filename="../qml/pages/HelpPage.qml" line="295"/>
+        <source>Command-line tools for Bluetooth from Jolla&apos;s repositories, about 3.5 MB. The phone does not need them; they make a deeper look possible: bluetoothctl pairs, connects, trusts and removes devices and reads every property, btmon records the whole traffic to the Bluetooth chip (root), sdptool lists the services another device announces, l2ping checks whether a device answers, bluetooth-player controls playback on a connected device (AVRCP); hciconfig and hcitool are older adapter tools, deprecated in BlueZ.</source>
+        <translation>Kommandozeilenwerkzeuge für Bluetooth aus den Jolla-Repositorys, etwa 3,5 MB. Das Telefon braucht sie nicht; sie machen einen genaueren Blick möglich: bluetoothctl koppelt, verbindet, vertraut und entfernt Geräte und liest alle Eigenschaften, btmon zeichnet den gesamten Verkehr zum Bluetooth-Chip auf (root), sdptool listet die Dienste, die ein anderes Gerät ankündigt, l2ping prüft, ob ein Gerät antwortet, bluetooth-player steuert die Wiedergabe auf einem verbundenen Gerät (AVRCP); hciconfig und hcitool sind ältere Adapter-Werkzeuge, in BlueZ veraltet.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HelpPage.qml" line="342"/>
         <source>Qualcomm&apos;s camera subsystem in the kernel. It exposes control nodes (cam-req-mgr, cam_sync), not per-camera capture devices — capture runs through the userspace HAL (camx). Other chipsets name their nodes differently (MediaTek: camera-isp, camera-dip); the rule that the kernel shows control nodes and not cameras is the same.</source>
         <translation>Qualcomms Kamera-Subsystem im Kernel. Es stellt Steuerknoten bereit (cam-req-mgr, cam_sync), keine Aufnahmegeräte pro Kamera — die Aufnahme läuft über die HAL im Userspace (camx). Andere Chipsätze benennen ihre Knoten anders (MediaTek: camera-isp, camera-dip); die Regel, dass der Kernel Steuerknoten zeigt und keine Kameras, gilt genauso.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="358"/>
+        <location filename="../qml/pages/HelpPage.qml" line="376"/>
         <source>Where the charger stack exposes no cable node — the Qualcomm PMIC&apos;s qpnp-pdphy does not — an e-marker&apos;s rating, length and speed cannot be read, because Discover Identity/SOP′ is not surfaced. A kernel with the mainline tcpm driver has the typec class and shows what it knows; even there the cable directory is only present if the port driver populates it. For real cable data, a dedicated USB-C PD analyzer / cable tester reads the e-marker independently of the phone.</source>
         <translation>Wo der Ladestack keinen Kabelknoten bereitstellt — Qualcomms qpnp-pdphy im PMIC tut es nicht —, sind Belastbarkeit, Länge und Geschwindigkeit eines E-Markers nicht lesbar, weil Discover Identity/SOP′ nicht nach außen gereicht wird. Ein Kernel mit dem Mainline-tcpm-Treiber hat die typec-Klasse und zeigt, was er weiß; auch dort existiert das Kabelverzeichnis nur, wenn der Port-Treiber es füllt. Für echte Kabeldaten liest ein eigener USB-C-PD-Analysator den E-Marker unabhängig vom Telefon.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="372"/>
+        <location filename="../qml/pages/HelpPage.qml" line="390"/>
         <source>Assessment — our reading</source>
         <translation>Einschätzung — unsere Deutung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="372"/>
+        <location filename="../qml/pages/HelpPage.qml" line="390"/>
         <source>Not a value the chip reports but this app&apos;s summary of the two registers above. Urgent when the chip calls its lifetime exceeded or 90 % of the spare blocks consumed; warning at 80 % of spare blocks or from wear step 8 of 11, which is 70 % of the estimated endurance; good below that. The two registers are the better evidence — this line only saves reading them.</source>
         <translation>Kein Wert des Chips, sondern die Zusammenfassung der beiden Register darüber durch diese App. Dringend, wenn der Chip seine Lebensdauer als überschritten meldet oder 90 % der Reserveblöcke verbraucht sind; Warnung bei 80 % der Reserveblöcke oder ab Verschleißstufe 8 von 11, also 70 % der geschätzten Lebensdauer; darunter gut. Aussagekräftiger sind die beiden Register selbst — diese Zeile erspart nur das Nachschlagen.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="373"/>
+        <location filename="../qml/pages/HelpPage.qml" line="391"/>
         <source>Block / erase block</source>
         <translation>Block / Löschblock</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="373"/>
+        <location filename="../qml/pages/HelpPage.qml" line="391"/>
         <source>NAND is read/written in pages but erased in larger blocks. Logical blocks (sectors, usually 4 KiB) are the unit the filesystem addresses.</source>
         <translation>NAND wird in Pages gelesen/geschrieben, aber in größeren Blöcken gelöscht. Logische Blöcke (Sektoren, meist 4 KiB) sind die Einheit, die das Dateisystem adressiert.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="374"/>
+        <location filename="../qml/pages/HelpPage.qml" line="392"/>
         <source>RPMB</source>
         <translation>RPMB</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="374"/>
+        <location filename="../qml/pages/HelpPage.qml" line="392"/>
         <source>Replay-Protected Memory Block — a small authenticated LUN for anti-rollback and secure counters, not general storage.</source>
         <translation>Replay-Protected Memory Block — eine kleine authentifizierte LUN für Anti-Rollback und sichere Zähler, kein allgemeiner Speicher.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="375"/>
+        <location filename="../qml/pages/HelpPage.qml" line="393"/>
         <source>Data moved</source>
         <translation>Bewegte Daten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="375"/>
+        <location filename="../qml/pages/HelpPage.qml" line="393"/>
         <source>Bytes read from and written to a storage device, counted by the kernel from the moment it registered that device — not from the start of the phone. For built-in storage the two are seconds apart; a memory card counts from when it was inserted, and starts again if it is taken out and put back. Only requests that reached the device are counted: anything served from the cache never appears, so the figure is lower than what programs asked for.</source>
         <translation>Bytes, die von einem Speichergerät gelesen und auf es geschrieben wurden, gezählt vom Kernel ab dem Moment, in dem er dieses Gerät registriert hat — nicht ab dem Start des Telefons. Beim eingebauten Speicher liegen beide Zeitpunkte Sekunden auseinander; eine Speicherkarte zählt ab dem Einlegen und beginnt von vorn, wenn sie entnommen und wieder eingesetzt wird. Gezählt werden nur Anfragen, die das Gerät erreicht haben: Was der Cache beantwortet hat, taucht nie auf, weshalb der Wert niedriger liegt als das, was die Programme angefordert haben.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="376"/>
+        <location filename="../qml/pages/HelpPage.qml" line="394"/>
         <source>Backup</source>
         <translation>Backup</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="376"/>
+        <location filename="../qml/pages/HelpPage.qml" line="394"/>
         <source>Better to have it and not need it than to need it and not have it. A regular backup — a copy of your data on a second medium — protects you from losing what matters when storage fails, the phone goes missing or something is deleted by mistake. Flash gives no warning before it goes; the copy has to exist beforehand.</source>
         <translation>Etwas zu haben und nicht zu brauchen ist besser als etwas zu brauchen und nicht zu haben. Eine regelmäßige Datensicherung — eine Kopie der Daten auf einem zweiten Medium — schützt davor, Wichtiges zu verlieren, wenn der Speicher ausfällt, das Telefon abhandenkommt oder etwas versehentlich gelöscht wird. Flash kündigt seinen Ausfall nicht an; die Kopie muss vorher existieren.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="380"/>
+        <location filename="../qml/pages/HelpPage.qml" line="398"/>
         <source>Since boot</source>
         <translation>Seit dem Start</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="382"/>
+        <location filename="../qml/pages/HelpPage.qml" line="400"/>
         <source>Uptime</source>
         <translation>Laufzeit</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="382"/>
+        <location filename="../qml/pages/HelpPage.qml" line="400"/>
         <source>Time since the last start, deep sleep included — the phone counts it even while suspended.</source>
         <translation>Zeit seit dem letzten Start, Tiefschlaf eingerechnet — das Telefon zählt sie auch im Suspend weiter.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="383"/>
+        <location filename="../qml/pages/HelpPage.qml" line="401"/>
         <source>Awake</source>
         <translation>Wach</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="383"/>
+        <location filename="../qml/pages/HelpPage.qml" line="401"/>
         <source>The part of the uptime the system was really running. Two kernel clocks make it visible: one stops during suspend, the other keeps going, and the gap between them is sleep.</source>
         <translation>Der Teil der Laufzeit, in dem das System wirklich lief. Zwei Kernel-Uhren machen ihn sichtbar: die eine steht im Suspend still, die andere läuft weiter, und der Abstand zwischen beiden ist der Schlaf.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="384"/>
+        <location filename="../qml/pages/HelpPage.qml" line="402"/>
         <source>Deep sleep</source>
         <translation>Tiefschlaf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="385"/>
+        <location filename="../qml/pages/HelpPage.qml" line="403"/>
         <source>Screen-on time</source>
         <translation>Bildschirmzeit</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="385"/>
+        <location filename="../qml/pages/HelpPage.qml" line="403"/>
         <source>How long the display was up since the last start. MCE, the Sailfish power daemon, holds a wakelock for exactly that period and the kernel sums it — so the figure exists without anything recording it. It runs a few seconds over per switch-off, because the lock is released after the display is already dark.</source>
         <translation>Wie lange der Bildschirm seit dem letzten Start an war. MCE, der Energie-Dienst von Sailfish, hält genau für diese Dauer einen Wakelock, und der Kernel summiert ihn — der Wert existiert also, ohne dass etwas mitschreibt. Pro Abschaltvorgang läuft er einige Sekunden nach, weil der Wakelock erst losgelassen wird, wenn der Bildschirm schon dunkel ist.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="386"/>
+        <location filename="../qml/pages/HelpPage.qml" line="404"/>
         <source>Wakelock</source>
         <translation>Wakelock</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="386"/>
+        <location filename="../qml/pages/HelpPage.qml" line="404"/>
         <source>A request that keeps the system from suspending, held by a driver or a program for as long as it needs the phone awake. The kernel counts how often each one was taken and how long it was held.</source>
         <translation>Eine Anforderung, die das System am Einschlafen hindert, gehalten von einem Treiber oder einem Programm, solange es das Telefon wach braucht. Der Kernel zählt, wie oft jeder genommen und wie lange er gehalten wurde.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="387"/>
+        <location filename="../qml/pages/HelpPage.qml" line="405"/>
         <source>Wake source</source>
         <translation>Weckquelle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="387"/>
+        <location filename="../qml/pages/HelpPage.qml" line="405"/>
         <source>Hardware or a driver that can end deep sleep: an incoming packet, the modem, a timer, a key. The count says how often it did, not whether it was justified.</source>
         <translation>Hardware oder ein Treiber, die den Tiefschlaf beenden können: ein eintreffendes Paket, das Modem, ein Zeitgeber, eine Taste. Die Zahl sagt, wie oft das geschah, nicht ob es berechtigt war.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="388"/>
+        <location filename="../qml/pages/HelpPage.qml" line="406"/>
         <source>Suspend attempt</source>
         <translation>Einschlafversuch</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="388"/>
+        <location filename="../qml/pages/HelpPage.qml" line="406"/>
         <source>The kernel tries to go down whenever nothing holds it awake. Each try either succeeds or is abandoned — a wakeup arriving mid-attempt is enough to abort it, which is why failed attempts are ordinary and not a defect in themselves.</source>
         <translation>Der Kernel versucht einzuschlafen, sobald ihn nichts mehr wach hält. Jeder Versuch gelingt oder wird abgebrochen — ein Wecksignal mitten im Versuch genügt zum Abbruch, weshalb fehlgeschlagene Versuche gewöhnlich sind und für sich genommen kein Defekt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="389"/>
+        <location filename="../qml/pages/HelpPage.qml" line="407"/>
         <source>Freezing tasks</source>
         <translation>Einfrieren der Prozesse</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="389"/>
+        <location filename="../qml/pages/HelpPage.qml" line="407"/>
         <source>First step of a suspend: all processes are halted at a safe point. If one refuses or a driver is still busy, the attempt stops right there and the step is recorded.</source>
         <translation>Erster Schritt eines Suspends: alle Prozesse werden an einer sicheren Stelle angehalten. Weigert sich einer oder ist ein Treiber noch beschäftigt, endet der Versuch genau dort, und der Schritt wird vermerkt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="390"/>
+        <location filename="../qml/pages/HelpPage.qml" line="408"/>
         <source>EBUSY (-16)</source>
         <translation>EBUSY (-16)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="390"/>
+        <location filename="../qml/pages/HelpPage.qml" line="408"/>
         <source>The error a driver returns when it cannot be put to sleep at that moment because it is still working. It names the device that blocked the attempt.</source>
         <translation>Der Fehler, den ein Treiber zurückgibt, wenn er in diesem Moment nicht schlafen gelegt werden kann, weil er noch arbeitet. Er benennt das Gerät, das den Versuch blockiert hat.</translation>
     </message>
@@ -4861,17 +5199,17 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
         <translation>Strom mal Spannung aus der Akku-Elektronik, für das ganze Gerät. Während das Telefon lädt, ist das die Leistung in die Zelle und nicht der Verbrauch — die Zeile sagt das, indem sie ihre eigene Beschriftung wechselt. Einen Wert pro Prozess gibt es hier nicht: Watt einem Prozess zuzuschreiben hieße anzunehmen, ein Programm koste, was sein CPU-Anteil kostet, und das liegt für alles, was Bildschirm oder Funk beschäftigt, weit daneben.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="384"/>
+        <location filename="../qml/pages/HelpPage.qml" line="402"/>
         <source>The part of the uptime that passed with the system suspended. Which kind of suspend depends on the phone, and /sys/power/mem_sleep names it: with suspend-to-RAM (S3) the CPU is off and only a wakeup source brings it back; with suspend-to-idle (s2idle) the CPU stays powered in its deepest idle state while everything else is frozen. Both stop the clock this figure is measured with, the second saves less energy. Either way this is where a phone spends most of its day.</source>
         <translation>Der Teil der Laufzeit, der mit angehaltenem System verging. Welche Art von Suspend das ist, hängt vom Telefon ab, und /sys/power/mem_sleep benennt es: bei Suspend-to-RAM (S3) ist die CPU aus und nur eine Weckquelle holt sie zurück; bei Suspend-to-idle (s2idle) bleibt die CPU im tiefsten Ruhezustand bestromt, während alles andere eingefroren wird. Beide halten die Uhr an, mit der dieser Wert gemessen wird, das zweite spart weniger Energie. So oder so verbringt ein Telefon hier den größten Teil seines Tages.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="406"/>
+        <location filename="../qml/pages/HelpPage.qml" line="424"/>
         <source>Glossary</source>
         <translation>Glossar</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HelpPage.qml" line="414"/>
+        <location filename="../qml/pages/HelpPage.qml" line="432"/>
         <source>Every figure the app shows, explained. Tap a term to reveal its details.</source>
         <translation>Jede Zahl, die die App zeigt, erklärt. Tippe einen Begriff an, um die Details zu sehen.</translation>
     </message>
@@ -4886,7 +5224,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="270"/>
-        <location filename="../qml/pages/HwInfo.js" line="2399"/>
+        <location filename="../qml/pages/HwInfo.js" line="2429"/>
         <source>Product</source>
         <translation>Produkt</translation>
     </message>
@@ -4896,7 +5234,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
         <location filename="../qml/pages/HwInfo.js" line="847"/>
         <location filename="../qml/pages/HwInfo.js" line="888"/>
         <location filename="../qml/pages/HwInfo.js" line="1355"/>
-        <location filename="../qml/pages/HwInfo.js" line="2629"/>
+        <location filename="../qml/pages/HwInfo.js" line="2659"/>
         <source>Model</source>
         <translation>Modell</translation>
     </message>
@@ -4955,8 +5293,8 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="336"/>
         <location filename="../qml/pages/HwInfo.js" line="1127"/>
-        <location filename="../qml/pages/HwInfo.js" line="2096"/>
-        <location filename="../qml/pages/HwInfo.js" line="2097"/>
+        <location filename="../qml/pages/HwInfo.js" line="2126"/>
+        <location filename="../qml/pages/HwInfo.js" line="2127"/>
         <source>active</source>
         <translation>aktiv</translation>
     </message>
@@ -5020,7 +5358,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
         <location filename="../qml/pages/HwInfo.js" line="1013"/>
         <location filename="../qml/pages/HwInfo.js" line="1042"/>
         <location filename="../qml/pages/HwInfo.js" line="1059"/>
-        <location filename="../qml/pages/HwInfo.js" line="2410"/>
+        <location filename="../qml/pages/HwInfo.js" line="2440"/>
         <source>Driver</source>
         <translation>Treiber</translation>
     </message>
@@ -5051,7 +5389,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
         <location filename="../qml/pages/HwInfo.js" line="625"/>
         <location filename="../qml/pages/HwInfo.js" line="1008"/>
         <location filename="../qml/pages/HwInfo.js" line="1107"/>
-        <location filename="../qml/pages/HwInfo.js" line="2618"/>
+        <location filename="../qml/pages/HwInfo.js" line="2648"/>
         <source>Status</source>
         <translation>Status</translation>
     </message>
@@ -5103,7 +5441,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="845"/>
         <location filename="../qml/pages/HwInfo.js" line="886"/>
-        <location filename="../qml/pages/HwInfo.js" line="1951"/>
+        <location filename="../qml/pages/HwInfo.js" line="1981"/>
         <source>Bus</source>
         <translation>Bus</translation>
     </message>
@@ -5123,7 +5461,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
         <location filename="../qml/pages/HwInfo.js" line="849"/>
         <location filename="../qml/pages/HwInfo.js" line="890"/>
         <location filename="../qml/pages/HwInfo.js" line="1356"/>
-        <location filename="../qml/pages/HwInfo.js" line="2404"/>
+        <location filename="../qml/pages/HwInfo.js" line="2434"/>
         <source>Serial</source>
         <translation>Seriennummer</translation>
     </message>
@@ -5205,7 +5543,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="995"/>
-        <location filename="../qml/pages/HwInfo.js" line="2663"/>
+        <location filename="../qml/pages/HwInfo.js" line="2693"/>
         <source>Signal</source>
         <translation>Signal</translation>
     </message>
@@ -5307,13 +5645,13 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1091"/>
-        <location filename="../qml/pages/HwInfo.js" line="2656"/>
+        <location filename="../qml/pages/HwInfo.js" line="2686"/>
         <source>Network</source>
         <translation>Netzwerk</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1108"/>
-        <location filename="../qml/pages/HwInfo.js" line="2375"/>
+        <location filename="../qml/pages/HwInfo.js" line="2405"/>
         <source>Protocol</source>
         <translation>Protokoll</translation>
     </message>
@@ -5324,7 +5662,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1117"/>
-        <location filename="../qml/pages/HwInfo.js" line="2377"/>
+        <location filename="../qml/pages/HwInfo.js" line="2407"/>
         <source>Charging power</source>
         <translation>Ladeleistung</translation>
     </message>
@@ -5335,7 +5673,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1120"/>
-        <location filename="../qml/pages/HwInfo.js" line="2378"/>
+        <location filename="../qml/pages/HwInfo.js" line="2408"/>
         <source>Input</source>
         <translation>Eingang</translation>
     </message>
@@ -5346,7 +5684,7 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1144"/>
-        <location filename="../qml/pages/HwInfo.js" line="2380"/>
+        <location filename="../qml/pages/HwInfo.js" line="2410"/>
         <source>Type-C role</source>
         <translation>Type-C-Rolle</translation>
     </message>
@@ -5371,14 +5709,14 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
         <location filename="../qml/pages/HwInfo.js" line="1217"/>
         <location filename="../qml/pages/HwInfo.js" line="1218"/>
         <location filename="../qml/pages/HwInfo.js" line="1219"/>
-        <location filename="../qml/pages/HwInfo.js" line="1794"/>
-        <location filename="../qml/pages/HwInfo.js" line="1877"/>
-        <location filename="../qml/pages/HwInfo.js" line="1880"/>
-        <location filename="../qml/pages/HwInfo.js" line="1911"/>
-        <location filename="../qml/pages/HwInfo.js" line="1914"/>
-        <location filename="../qml/pages/HwInfo.js" line="2014"/>
-        <location filename="../qml/pages/HwInfo.js" line="2640"/>
-        <location filename="../qml/pages/HwInfo.js" line="2674"/>
+        <location filename="../qml/pages/HwInfo.js" line="1824"/>
+        <location filename="../qml/pages/HwInfo.js" line="1907"/>
+        <location filename="../qml/pages/HwInfo.js" line="1910"/>
+        <location filename="../qml/pages/HwInfo.js" line="1941"/>
+        <location filename="../qml/pages/HwInfo.js" line="1944"/>
+        <location filename="../qml/pages/HwInfo.js" line="2044"/>
+        <location filename="../qml/pages/HwInfo.js" line="2670"/>
+        <location filename="../qml/pages/HwInfo.js" line="2704"/>
         <source>yes</source>
         <translation>ja</translation>
     </message>
@@ -5389,15 +5727,15 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
         <location filename="../qml/pages/HwInfo.js" line="1217"/>
         <location filename="../qml/pages/HwInfo.js" line="1218"/>
         <location filename="../qml/pages/HwInfo.js" line="1219"/>
-        <location filename="../qml/pages/HwInfo.js" line="1794"/>
-        <location filename="../qml/pages/HwInfo.js" line="1877"/>
-        <location filename="../qml/pages/HwInfo.js" line="1880"/>
-        <location filename="../qml/pages/HwInfo.js" line="1911"/>
-        <location filename="../qml/pages/HwInfo.js" line="1914"/>
-        <location filename="../qml/pages/HwInfo.js" line="2015"/>
-        <location filename="../qml/pages/HwInfo.js" line="2300"/>
-        <location filename="../qml/pages/HwInfo.js" line="2640"/>
-        <location filename="../qml/pages/HwInfo.js" line="2674"/>
+        <location filename="../qml/pages/HwInfo.js" line="1824"/>
+        <location filename="../qml/pages/HwInfo.js" line="1907"/>
+        <location filename="../qml/pages/HwInfo.js" line="1910"/>
+        <location filename="../qml/pages/HwInfo.js" line="1941"/>
+        <location filename="../qml/pages/HwInfo.js" line="1944"/>
+        <location filename="../qml/pages/HwInfo.js" line="2045"/>
+        <location filename="../qml/pages/HwInfo.js" line="2330"/>
+        <location filename="../qml/pages/HwInfo.js" line="2670"/>
+        <location filename="../qml/pages/HwInfo.js" line="2704"/>
         <source>no</source>
         <translation>nein</translation>
     </message>
@@ -5569,15 +5907,15 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1061"/>
-        <location filename="../qml/pages/HwInfo.js" line="1667"/>
+        <location filename="../qml/pages/HwInfo.js" line="1697"/>
         <source>Device-tree node</source>
         <translation>Device-Tree-Knoten</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1062"/>
-        <location filename="../qml/pages/HwInfo.js" line="1668"/>
-        <location filename="../qml/pages/HwInfo.js" line="2062"/>
-        <location filename="../qml/pages/HwInfo.js" line="2362"/>
+        <location filename="../qml/pages/HwInfo.js" line="1698"/>
+        <location filename="../qml/pages/HwInfo.js" line="2092"/>
+        <location filename="../qml/pages/HwInfo.js" line="2392"/>
         <source>Compatible</source>
         <translation>Compatible</translation>
     </message>
@@ -6711,57 +7049,57 @@ github.com/JimKnopfIoT/harbour-advanced-camera</translation>
         <translation>aus, auch nach dem Einschalten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1669"/>
+        <location filename="../qml/pages/HwInfo.js" line="1699"/>
         <source>Adapters</source>
         <translation>Adapter</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1671"/>
+        <location filename="../qml/pages/HwInfo.js" line="1701"/>
         <source>Bluetooth chipset</source>
         <translation>Bluetooth-Chipsatz</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1672"/>
+        <location filename="../qml/pages/HwInfo.js" line="1702"/>
         <source>On most ports BT shares the WLAN combo chip; the device-tree node names it.</source>
         <translation>Auf den meisten Ports teilt sich BT den WLAN-Kombichip; der Device-Tree-Knoten benennt ihn.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1685"/>
+        <location filename="../qml/pages/HwInfo.js" line="1715"/>
         <source>Output</source>
         <translation>Ausgang</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1686"/>
+        <location filename="../qml/pages/HwInfo.js" line="1716"/>
         <source>Its volume</source>
         <translation>Seine Lautstärke</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1688"/>
+        <location filename="../qml/pages/HwInfo.js" line="1718"/>
         <source>Applied by</source>
         <translation>Angewandt von</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1689"/>
+        <location filename="../qml/pages/HwInfo.js" line="1719"/>
         <source>the headphones, over AVRCP</source>
         <translation>dem Kopfhörer, über AVRCP</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1690"/>
+        <location filename="../qml/pages/HwInfo.js" line="1720"/>
         <source>PulseAudio itself</source>
         <translation>PulseAudio selbst</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1702"/>
+        <location filename="../qml/pages/HwInfo.js" line="1732"/>
         <source>First use, %1</source>
         <translation>Erstbenutzung, %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1706"/>
+        <location filename="../qml/pages/HwInfo.js" line="1736"/>
         <source>How loud this headset is played</source>
         <translation>Wie laut dieses Headset gespielt wird</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1708"/>
+        <location filename="../qml/pages/HwInfo.js" line="1738"/>
         <source>The phone does not turn this output down itself: it hands the figure to the headphones over AVRCP and holds their own control wide open. Only the per-route volumes below it make anything quieter, and a route that has never played before starts from the platform&apos;s table rather than from anything measured for these headphones — calls ten decibels louder than music.
 
 What can be changed is the stored volume of the route, which lives in your own home directory and survives a system update. The volume keys write it while the headset is connected; this page only reads it.</source>
@@ -6770,1378 +7108,1463 @@ What can be changed is the stored volume of the route, which lives in your own h
 Ändern lässt sich die gespeicherte Lautstärke des Weges; sie liegt in deinem Benutzerverzeichnis und übersteht ein Systemupdate. Die Lautstärketasten schreiben sie, solange das Headset verbunden ist — diese Seite liest sie nur.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1709"/>
+        <location filename="../qml/pages/HwInfo.js" line="1739"/>
         <source>PulseAudio applies this output&apos;s volume itself, so the figure above is what the headphones receive.</source>
         <translation>PulseAudio wendet die Lautstärke dieses Ausgangs selbst an; die Zahl oben ist also das, was am Kopfhörer ankommt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1714"/>
+        <location filename="../qml/pages/HwInfo.js" line="1744"/>
         <source>Device tree — Bluetooth</source>
         <translation>Gerätebaum — Bluetooth</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1719"/>
+        <location filename="../qml/pages/HwInfo.js" line="1749"/>
         <source>Media</source>
         <translation>Medien</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1720"/>
-        <location filename="../qml/pages/HwInfo.js" line="2236"/>
+        <location filename="../qml/pages/HwInfo.js" line="1750"/>
+        <location filename="../qml/pages/HwInfo.js" line="2266"/>
         <source>Calls</source>
         <translation>Telefonie</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1721"/>
-        <location filename="../qml/pages/HwInfo.js" line="2236"/>
+        <location filename="../qml/pages/HwInfo.js" line="1751"/>
+        <location filename="../qml/pages/HwInfo.js" line="2266"/>
         <source>VoIP</source>
         <translation>VoIP</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1726"/>
+        <location filename="../qml/pages/HwInfo.js" line="1756"/>
         <source>Speaker</source>
         <translation>Lautsprecher</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1727"/>
+        <location filename="../qml/pages/HwInfo.js" line="1757"/>
         <source>Wired headphones</source>
         <translation>Kabelkopfhörer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1728"/>
+        <location filename="../qml/pages/HwInfo.js" line="1758"/>
         <source>Wired headset</source>
         <translation>Kabel-Headset</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1729"/>
+        <location filename="../qml/pages/HwInfo.js" line="1759"/>
         <source>Bluetooth, music</source>
         <translation>Bluetooth, Musik</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1730"/>
+        <location filename="../qml/pages/HwInfo.js" line="1760"/>
         <source>Line out</source>
         <translation>Line-Ausgang</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1731"/>
+        <location filename="../qml/pages/HwInfo.js" line="1761"/>
         <source>USB audio</source>
         <translation>USB-Audio</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1732"/>
+        <location filename="../qml/pages/HwInfo.js" line="1762"/>
         <source>Bluetooth, calls</source>
         <translation>Bluetooth, Telefonie</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1739"/>
+        <location filename="../qml/pages/HwInfo.js" line="1769"/>
         <source>stays — your own file, no package owns it</source>
         <translation>bleibt — deine eigene Datei, kein Paket besitzt sie</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1740"/>
+        <location filename="../qml/pages/HwInfo.js" line="1770"/>
         <source>stays — marked as configuration</source>
         <translation>bleibt — als Konfiguration gekennzeichnet</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1741"/>
+        <location filename="../qml/pages/HwInfo.js" line="1771"/>
         <source>replaced without notice</source>
         <translation>wird ohne Hinweis ersetzt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1742"/>
+        <location filename="../qml/pages/HwInfo.js" line="1772"/>
         <source>no package claims it</source>
         <translation>kein Paket beansprucht sie</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="28"/>
-        <location filename="../qml/pages/HwInfo.js" line="1743"/>
+        <location filename="../qml/pages/HwInfo.js" line="1773"/>
         <source>unknown</source>
         <translation>unbekannt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1765"/>
-        <location filename="../qml/pages/HwInfo.js" line="1875"/>
-        <location filename="../qml/pages/HwInfo.js" line="1909"/>
+        <location filename="../qml/pages/HwInfo.js" line="1795"/>
+        <location filename="../qml/pages/HwInfo.js" line="1905"/>
+        <location filename="../qml/pages/HwInfo.js" line="1939"/>
         <source>Schema version</source>
         <translation>Schemaversion</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1766"/>
-        <location filename="../qml/pages/HwInfo.js" line="1871"/>
-        <location filename="../qml/pages/HwInfo.js" line="1906"/>
+        <location filename="../qml/pages/HwInfo.js" line="1796"/>
+        <location filename="../qml/pages/HwInfo.js" line="1901"/>
+        <location filename="../qml/pages/HwInfo.js" line="1936"/>
         <source>Serial number</source>
         <translation>Seriennummer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1767"/>
+        <location filename="../qml/pages/HwInfo.js" line="1797"/>
         <source>Vendor name</source>
         <translation>Herstellername</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1768"/>
+        <location filename="../qml/pages/HwInfo.js" line="1798"/>
         <source>Product name</source>
         <translation>Produktname</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1769"/>
-        <location filename="../qml/pages/HwInfo.js" line="1882"/>
-        <location filename="../qml/pages/HwInfo.js" line="1916"/>
+        <location filename="../qml/pages/HwInfo.js" line="1799"/>
+        <location filename="../qml/pages/HwInfo.js" line="1912"/>
+        <location filename="../qml/pages/HwInfo.js" line="1946"/>
         <source>Vendor website</source>
         <translation>Website des Herstellers</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1770"/>
-        <location filename="../qml/pages/HwInfo.js" line="1883"/>
-        <location filename="../qml/pages/HwInfo.js" line="1917"/>
+        <location filename="../qml/pages/HwInfo.js" line="1800"/>
+        <location filename="../qml/pages/HwInfo.js" line="1913"/>
+        <location filename="../qml/pages/HwInfo.js" line="1947"/>
         <source>Product website</source>
         <translation>Website des Produkts</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1771"/>
+        <location filename="../qml/pages/HwInfo.js" line="1801"/>
         <source>Leave 5 V on after reading</source>
         <translation>5 V nach dem Lesen anlassen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1772"/>
+        <location filename="../qml/pages/HwInfo.js" line="1802"/>
         <source>Cover can charge the phone</source>
         <translation>Cover kann das Telefon laden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1773"/>
+        <location filename="../qml/pages/HwInfo.js" line="1803"/>
         <source>not in the published table</source>
         <translation>nicht in der veröffentlichten Tabelle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1790"/>
+        <location filename="../qml/pages/HwInfo.js" line="1820"/>
         <source>Interrupt line (INT)</source>
         <translation>Interrupt-Leitung (INT)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1791"/>
+        <location filename="../qml/pages/HwInfo.js" line="1821"/>
         <source>low</source>
         <translation>niedrig</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1791"/>
+        <location filename="../qml/pages/HwInfo.js" line="1821"/>
         <source>high</source>
         <translation>hoch</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1792"/>
+        <location filename="../qml/pages/HwInfo.js" line="1822"/>
         <source>pin 4</source>
         <translation>Pin 4</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1793"/>
+        <location filename="../qml/pages/HwInfo.js" line="1823"/>
         <source>A cover is attached</source>
         <translation>Ein Cover ist aufgesetzt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1795"/>
+        <location filename="../qml/pages/HwInfo.js" line="1825"/>
         <source>read from INT</source>
         <translation>aus INT gelesen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1796"/>
+        <location filename="../qml/pages/HwInfo.js" line="1826"/>
         <source>Identify contact (ID)</source>
         <translation>Erkennungskontakt (ID)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1797"/>
+        <location filename="../qml/pages/HwInfo.js" line="1827"/>
         <source>pin 3</source>
         <translation>Pin 3</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1799"/>
+        <location filename="../qml/pages/HwInfo.js" line="1829"/>
         <source>Resistor class (maker&apos;s window)</source>
         <translation>Widerstandsklasse (Fenster des Herstellers)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1800"/>
+        <location filename="../qml/pages/HwInfo.js" line="1830"/>
         <source>nominal %1 kΩ</source>
         <translation>nominal %1 kΩ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1801"/>
+        <location filename="../qml/pages/HwInfo.js" line="1831"/>
         <source>no resistor</source>
         <translation>kein Widerstand</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1802"/>
+        <location filename="../qml/pages/HwInfo.js" line="1832"/>
         <source>outside every window</source>
         <translation>außerhalb aller Fenster</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1806"/>
+        <location filename="../qml/pages/HwInfo.js" line="1836"/>
         <source>5 V output</source>
         <translation>5 V-Ausgang</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1807"/>
+        <location filename="../qml/pages/HwInfo.js" line="1837"/>
         <source>switched on</source>
         <translation>eingeschaltet</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1807"/>
+        <location filename="../qml/pages/HwInfo.js" line="1837"/>
         <source>switched off</source>
         <translation>ausgeschaltet</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1808"/>
+        <location filename="../qml/pages/HwInfo.js" line="1838"/>
         <source>pin 7</source>
         <translation>Pin 7</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1810"/>
+        <location filename="../qml/pages/HwInfo.js" line="1840"/>
         <source>Interrupts since boot</source>
         <translation>Interrupts seit dem Start</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1811"/>
+        <location filename="../qml/pages/HwInfo.js" line="1841"/>
         <source>IRQ %1</source>
         <translation>IRQ %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1812"/>
-        <location filename="../qml/pages/HwInfo.js" line="1816"/>
+        <location filename="../qml/pages/HwInfo.js" line="1842"/>
+        <location filename="../qml/pages/HwInfo.js" line="1846"/>
         <source>What the contacts report right now</source>
         <translation>Was die Kontakte gerade melden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1817"/>
+        <location filename="../qml/pages/HwInfo.js" line="1847"/>
         <source>This device has no pogo-pin controller — nothing here can be measured. The figures further down describe the connector of the Jolla Phone (2026) and were read from no device.</source>
         <translation>Dieses Gerät hat keinen Pogo-Pin-Controller — hier ist nichts zu messen. Die Angaben weiter unten beschreiben den Anschluss des Jolla Phone (2026) und wurden von keinem Gerät gelesen.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1850"/>
+        <location filename="../qml/pages/HwInfo.js" line="1880"/>
         <source>Only I²C is read on this board; I³C is not supported.</source>
         <translation>Auf dieser Platine wird nur I²C gelesen; I³C wird nicht unterstützt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1852"/>
+        <location filename="../qml/pages/HwInfo.js" line="1882"/>
         <source>This board supports I²C and I³C.</source>
         <translation>Diese Platine unterstützt I²C und I³C.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1853"/>
+        <location filename="../qml/pages/HwInfo.js" line="1883"/>
         <source>Board type as reported.</source>
         <translation>Platinentyp wie gemeldet.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1865"/>
+        <location filename="../qml/pages/HwInfo.js" line="1895"/>
         <source>On the contacts</source>
         <translation>Auf den Kontakten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1866"/>
+        <location filename="../qml/pages/HwInfo.js" line="1896"/>
         <source>a cover</source>
         <translation>ein Cover</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1866"/>
+        <location filename="../qml/pages/HwInfo.js" line="1896"/>
         <source>nothing</source>
         <translation>nichts</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1869"/>
-        <location filename="../qml/pages/HwInfo.js" line="1904"/>
+        <location filename="../qml/pages/HwInfo.js" line="1899"/>
+        <location filename="../qml/pages/HwInfo.js" line="1934"/>
         <source>Calls itself</source>
         <translation>Nennt sich</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1870"/>
-        <location filename="../qml/pages/HwInfo.js" line="1905"/>
+        <location filename="../qml/pages/HwInfo.js" line="1900"/>
+        <location filename="../qml/pages/HwInfo.js" line="1935"/>
         <source>Made by</source>
         <translation>Hergestellt von</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1872"/>
-        <location filename="../qml/pages/HwInfo.js" line="1907"/>
-        <location filename="../qml/pages/HwInfo.js" line="1999"/>
+        <location filename="../qml/pages/HwInfo.js" line="1902"/>
+        <location filename="../qml/pages/HwInfo.js" line="1937"/>
+        <location filename="../qml/pages/HwInfo.js" line="2029"/>
         <source>Vendor ID</source>
         <translation>Hersteller-ID</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1874"/>
-        <location filename="../qml/pages/HwInfo.js" line="1908"/>
-        <location filename="../qml/pages/HwInfo.js" line="2001"/>
+        <location filename="../qml/pages/HwInfo.js" line="1904"/>
+        <location filename="../qml/pages/HwInfo.js" line="1938"/>
+        <location filename="../qml/pages/HwInfo.js" line="2031"/>
         <source>Product ID</source>
         <translation>Produkt-ID</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1877"/>
-        <location filename="../qml/pages/HwInfo.js" line="1911"/>
+        <location filename="../qml/pages/HwInfo.js" line="1907"/>
+        <location filename="../qml/pages/HwInfo.js" line="1941"/>
         <source>Can charge the phone</source>
         <translation>Kann das Telefon laden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1880"/>
-        <location filename="../qml/pages/HwInfo.js" line="1914"/>
+        <location filename="../qml/pages/HwInfo.js" line="1910"/>
+        <location filename="../qml/pages/HwInfo.js" line="1944"/>
         <source>Keeps 5 V after being read</source>
         <translation>Behält 5 V nach dem Auslesen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1884"/>
-        <location filename="../qml/pages/HwInfo.js" line="1898"/>
+        <location filename="../qml/pages/HwInfo.js" line="1914"/>
+        <location filename="../qml/pages/HwInfo.js" line="1928"/>
         <source>Content</source>
         <translation>Inhalt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1885"/>
+        <location filename="../qml/pages/HwInfo.js" line="1915"/>
         <source>checksum matches</source>
         <translation>Prüfsumme stimmt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1885"/>
+        <location filename="../qml/pages/HwInfo.js" line="1915"/>
         <source>checksum differs</source>
         <translation>Prüfsumme weicht ab</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1890"/>
-        <location filename="../qml/pages/HwInfo.js" line="1895"/>
+        <location filename="../qml/pages/HwInfo.js" line="1920"/>
+        <location filename="../qml/pages/HwInfo.js" line="1925"/>
         <source>Against the published original</source>
         <translation>Gegen das veröffentlichte Original</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1891"/>
+        <location filename="../qml/pages/HwInfo.js" line="1921"/>
         <source>identical</source>
         <translation>identisch</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1892"/>
+        <location filename="../qml/pages/HwInfo.js" line="1922"/>
         <source>differs</source>
         <translation>weicht ab</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1896"/>
+        <location filename="../qml/pages/HwInfo.js" line="1926"/>
         <source>no published original for this ID</source>
         <translation>kein veröffentlichtes Original für diese ID</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1898"/>
+        <location filename="../qml/pages/HwInfo.js" line="1928"/>
         <source>read, but not readable as a cover</source>
         <translation>gelesen, aber nicht als Cover lesbar</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1936"/>
+        <location filename="../qml/pages/HwInfo.js" line="1966"/>
         <source>TOH</source>
         <translation>TOH</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1940"/>
+        <location filename="../qml/pages/HwInfo.js" line="1970"/>
         <source>What the cover says about itself. Every entry is optional, so a cover is as talkative as its maker wrote it — and the chip says nothing about what the cover actually does. A cover may carry far more than a memory chip: the bus, the interrupt line and both power contacts are there for it, and only the two flags above hint at any of that.</source>
         <translation>Was das Cover über sich selbst sagt. Jeder Eintrag ist optional, ein Cover ist also so gesprächig, wie sein Hersteller es geschrieben hat — und der Chip sagt nichts darüber, was das Cover tatsächlich tut. Ein Cover kann weit mehr tragen als einen Speicherchip: Der Bus, die Interrupt-Leitung und beide Stromkontakte sind dafür da, und nur die beiden Merkmale oben deuten davon etwas an.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1942"/>
+        <location filename="../qml/pages/HwInfo.js" line="1972"/>
         <source>No cover has named itself. The phone powers the contacts only while it detects one, the bus belongs to root alone, and a cover without electronics has nothing to say — all three look the same from here.</source>
         <translation>Kein Cover hat sich gemeldet. Das Telefon versorgt die Kontakte nur, solange es eines erkennt, der Bus gehört allein root, und ein Cover ohne Elektronik hat nichts zu sagen — von hier aus sehen alle drei gleich aus.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1943"/>
+        <location filename="../qml/pages/HwInfo.js" line="1973"/>
         <source>A cover for the Jolla Phone (2026) identifies itself over these contacts. This device has none of them.</source>
         <translation>Ein Cover für das Jolla Phone (2026) weist sich über diese Kontakte aus. Dieses Gerät hat sie nicht.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1949"/>
+        <location filename="../qml/pages/HwInfo.js" line="1979"/>
         <source>Memory chip</source>
         <translation>Speicherchip</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1949"/>
+        <location filename="../qml/pages/HwInfo.js" line="1979"/>
         <source>answers</source>
         <translation>antwortet</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1950"/>
+        <location filename="../qml/pages/HwInfo.js" line="1980"/>
         <source>Target address</source>
         <translation>Zieladresse</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1953"/>
+        <location filename="../qml/pages/HwInfo.js" line="1983"/>
         <source>Address width</source>
         <translation>Adressbreite</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1953"/>
+        <location filename="../qml/pages/HwInfo.js" line="1983"/>
         <source>%1 bit</source>
         <translation>%1 Bit</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1955"/>
+        <location filename="../qml/pages/HwInfo.js" line="1985"/>
         <source>Blocks answering</source>
         <translation>Antwortende Blöcke</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1957"/>
+        <location filename="../qml/pages/HwInfo.js" line="1987"/>
         <source>Chip holds</source>
         <translation>Chip fasst</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1959"/>
+        <location filename="../qml/pages/HwInfo.js" line="1989"/>
         <source>Bytes read</source>
         <translation>Gelesene Bytes</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1960"/>
+        <location filename="../qml/pages/HwInfo.js" line="1990"/>
         <source>Read through</source>
         <translation>Gelesen über</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1961"/>
+        <location filename="../qml/pages/HwInfo.js" line="1991"/>
         <source>the bus itself</source>
         <translation>den Bus selbst</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1962"/>
+        <location filename="../qml/pages/HwInfo.js" line="1992"/>
         <source>the root helper</source>
         <translation>den Root-Helfer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1963"/>
+        <location filename="../qml/pages/HwInfo.js" line="1993"/>
         <source>the system&apos;s own cover reader</source>
         <translation>den systemeigenen Cover-Leser</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1964"/>
-        <location filename="../qml/pages/HwInfo.js" line="2030"/>
+        <location filename="../qml/pages/HwInfo.js" line="1994"/>
+        <location filename="../qml/pages/HwInfo.js" line="2060"/>
         <source>I²C data</source>
         <translation>I²C-Daten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1965"/>
+        <location filename="../qml/pages/HwInfo.js" line="1995"/>
         <source>The chip carries no type number a bus can ask for, so its size is measured instead: an 8-bit addressed memory spreads over consecutive target addresses, and counting which of them answer gives the number of 256-byte blocks. Only reads happen here — the address byte a memory needs to answer at all is the one thing written.</source>
         <translation>Der Chip trägt keine Typennummer, nach der sich ein Bus erkundigen könnte; seine Größe wird deshalb gemessen: Ein 8-bit-adressierter Speicher verteilt sich über aufeinanderfolgende Zieladressen, und zu zählen, welche davon antworten, ergibt die Zahl der 256-Byte-Blöcke. Es wird hier nur gelesen — geschrieben wird einzig das Adressbyte, ohne das ein Speicher überhaupt nicht antwortet.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1986"/>
+        <location filename="../qml/pages/HwInfo.js" line="2016"/>
         <source>erased (ff)</source>
         <translation>gelöscht (ff)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1986"/>
+        <location filename="../qml/pages/HwInfo.js" line="2016"/>
         <source>further content of the cover</source>
         <translation>weiterer Inhalt des Covers</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1988"/>
+        <location filename="../qml/pages/HwInfo.js" line="2018"/>
         <source>Raw content of the memory chip</source>
         <translation>Rohinhalt des Speicherchips</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1989"/>
+        <location filename="../qml/pages/HwInfo.js" line="2019"/>
         <source>As it came off the chip, from the first byte to the end of the payload.</source>
         <translation>So, wie er vom Chip kam — vom ersten Byte bis zum Ende der Nutzdaten.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1993"/>
+        <location filename="../qml/pages/HwInfo.js" line="2023"/>
         <source>Magic</source>
         <translation>Magic</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1994"/>
+        <location filename="../qml/pages/HwInfo.js" line="2024"/>
         <source>as published</source>
         <translation>wie veröffentlicht</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1994"/>
+        <location filename="../qml/pages/HwInfo.js" line="2024"/>
         <source>wrong</source>
         <translation>falsch</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1996"/>
+        <location filename="../qml/pages/HwInfo.js" line="2026"/>
         <source>Checksum</source>
         <translation>Prüfsumme</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1997"/>
+        <location filename="../qml/pages/HwInfo.js" line="2027"/>
         <source>recomputed, matches</source>
         <translation>nachgerechnet, stimmt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1997"/>
+        <location filename="../qml/pages/HwInfo.js" line="2027"/>
         <source>recomputed, differs</source>
         <translation>nachgerechnet, weicht ab</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2002"/>
+        <location filename="../qml/pages/HwInfo.js" line="2032"/>
         <source>Reserved</source>
         <translation>Reserviert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2003"/>
+        <location filename="../qml/pages/HwInfo.js" line="2033"/>
         <source>zero, as it must be</source>
         <translation>null, wie vorgeschrieben</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2003"/>
+        <location filename="../qml/pages/HwInfo.js" line="2033"/>
         <source>not zero</source>
         <translation>nicht null</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2004"/>
+        <location filename="../qml/pages/HwInfo.js" line="2034"/>
         <source>Payload size</source>
         <translation>Größe der Nutzdaten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2004"/>
+        <location filename="../qml/pages/HwInfo.js" line="2034"/>
         <source>bytes</source>
         <translation>Bytes</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2005"/>
+        <location filename="../qml/pages/HwInfo.js" line="2035"/>
         <source>Payload</source>
         <translation>Nutzdaten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2006"/>
+        <location filename="../qml/pages/HwInfo.js" line="2036"/>
         <source>CBOR map, read in full</source>
         <translation>CBOR-Map, vollständig gelesen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2006"/>
+        <location filename="../qml/pages/HwInfo.js" line="2036"/>
         <source>CBOR, not readable</source>
         <translation>CBOR, nicht lesbar</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2020"/>
+        <location filename="../qml/pages/HwInfo.js" line="2050"/>
         <source>SHA-256 of the block</source>
         <translation>SHA-256 des Blocks</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2021"/>
+        <location filename="../qml/pages/HwInfo.js" line="2051"/>
         <source>%1 bytes</source>
         <translation>%1 Bytes</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2023"/>
+        <location filename="../qml/pages/HwInfo.js" line="2053"/>
         <source>SHA-256 published for %1</source>
         <translation>Für %1 veröffentlichter SHA-256</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2026"/>
+        <location filename="../qml/pages/HwInfo.js" line="2056"/>
         <source>What those bytes mean</source>
         <translation>Was diese Bytes bedeuten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2027"/>
+        <location filename="../qml/pages/HwInfo.js" line="2057"/>
         <source>The layout is the maker&apos;s. The checksum was recomputed here over everything from the vendor ID to the end of the payload and held against the one the chip carries; the indented lines are the CBOR keys of the payload. The fingerprint covers header and payload, not the erased rest of the chip. The maker publishes the sources of the official covers&apos; content, not the images — github.com/sailfishos/toh-content — so the image is rebuilt from those four values the way the layout prescribes, and the rebuilt Orange is byte for byte what an Orange cover answers with.</source>
         <translation>Der Aufbau stammt vom Hersteller. Die Prüfsumme wurde hier über alles von der Hersteller-ID bis zum Ende der Nutzdaten neu gerechnet und gegen die gehalten, die der Chip trägt; die eingerückten Zeilen sind die CBOR-Schlüssel der Nutzdaten. Der Fingerabdruck deckt Kopf und Nutzdaten ab, nicht den gelöschten Rest des Chips. Der Hersteller veröffentlicht die Quellen des Inhalts der offiziellen Cover, nicht die Abbilder — github.com/sailfishos/toh-content —, das Abbild wird also aus diesen vier Werten so nachgebaut, wie der Aufbau es vorschreibt; das nachgebaute Orange ist Byte für Byte das, womit ein Orange-Cover antwortet.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2035"/>
+        <location filename="../qml/pages/HwInfo.js" line="2065"/>
         <source>Nothing answered at 0x50 on any bus that has no driver of its own.</source>
         <translation>An 0x50 hat auf keinem Bus ohne eigenen Treiber etwas geantwortet.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2032"/>
+        <location filename="../qml/pages/HwInfo.js" line="2062"/>
         <source>Without the controller there is no bus to ask.</source>
         <translation>Ohne den Controller gibt es keinen Bus, den man fragen könnte.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1813"/>
+        <location filename="../qml/pages/HwInfo.js" line="1658"/>
+        <source>Receive files (OPP)</source>
+        <translation>Dateien empfangen (OPP)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1659"/>
+        <source>Phone book for a car (PBAP)</source>
+        <translation>Telefonbuch für ein Auto (PBAP)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1660"/>
+        <source>Phone book client (PBAP)</source>
+        <translation>Telefonbuch-Abruf (PBAP-Client)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1661"/>
+        <source>Messages for a car (MAP)</source>
+        <translation>Nachrichten für ein Auto (MAP)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1662"/>
+        <source>File access (FTP)</source>
+        <translation>Dateizugriff (FTP)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1663"/>
+        <source>Synchronisation (IrMC)</source>
+        <translation>Synchronisation (IrMC)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1664"/>
+        <source>Music to car or headphones (A2DP)</source>
+        <translation>Musik an Auto oder Kopfhörer (A2DP)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1665"/>
+        <source>Music from another device (A2DP sink)</source>
+        <translation>Musik von einem anderen Gerät (A2DP-Senke)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1666"/>
+        <source>Hands-free, phone side (HFP)</source>
+        <translation>Freisprechen, Telefonseite (HFP)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1667"/>
+        <source>Headset, phone side (HSP)</source>
+        <translation>Headset, Telefonseite (HSP)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1668"/>
+        <source>Remote control target (AVRCP)</source>
+        <translation>Fernbedienbar (AVRCP-Ziel)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1669"/>
+        <source>Remote control (AVRCP)</source>
+        <translation>Fernbedienung (AVRCP)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1670"/>
+        <source>Device identification (PnP)</source>
+        <translation>Geräteerkennung (PnP)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1672"/>
+        <source>Device information (BLE)</source>
+        <translation>Geräteinformation (BLE)</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1679"/>
+        <source>Other</source>
+        <translation>Sonstiges</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1681"/>
+        <source>Profiles offered</source>
+        <translation>Angebotene Profile</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1682"/>
+        <source>What this phone offers other devices, from the adapter&apos;s UUID list; the code on the right is the profile&apos;s short UUID. A profile missing here cannot be used by a car or headset, whatever they ask for.</source>
+        <translation>Was dieses Telefon anderen Geräten anbietet, aus der UUID-Liste des Adapters; der Code rechts ist die Kurz-UUID des Profils. Ein Profil, das hier fehlt, kann ein Auto oder Headset nicht nutzen, egal was es anfragt.</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/HwInfo.js" line="1843"/>
         <source>Measured by the phone&apos;s own pogo-pin controller. The maker&apos;s rule is that a cover ties INT to ground and releasing the line is how detaching is noticed, so “a cover is attached” is a reading of INT and not a contact of its own. The voltage at ID is not turned into ohms here — the pull-up inside the phone is not published. The resistor class is the maker&apos;s own: Symbiosis, the system&apos;s TOH service, sorts the voltage into fixed windows, and that sorting is shown as it stands, not as a measurement.</source>
         <translation>Gemessen vom Pogo-Pin-Controller des Telefons. Nach der Vorgabe des Herstellers legt ein Cover INT auf Masse, und das Loslassen der Leitung ist es, woran das Abnehmen erkannt wird — „Ein Cover ist aufgesetzt“ ist deshalb eine Lesart von INT und kein eigener Kontakt. Die Spannung an ID wird hier nicht in Ohm umgerechnet — der Pull-up im Telefon ist nicht veröffentlicht. Die Widerstandsklasse ist die des Herstellers: Symbiosis, der TOH-Dienst des Systems, sortiert die Spannung in feste Fenster ein, und diese Einteilung steht hier so, wie sie ist, nicht als Messung.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1829"/>
+        <location filename="../qml/pages/HwInfo.js" line="1859"/>
         <source>Bus on the contacts</source>
         <translation>Bus an den Kontakten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1830"/>
+        <location filename="../qml/pages/HwInfo.js" line="1860"/>
         <source>I²C only</source>
         <translation>nur I²C</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1831"/>
+        <location filename="../qml/pages/HwInfo.js" line="1861"/>
         <source>I²C and I³C</source>
         <translation>I²C und I³C</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1833"/>
+        <location filename="../qml/pages/HwInfo.js" line="1863"/>
         <source>first board generation</source>
         <translation>erste Platinengeneration</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1835"/>
+        <location filename="../qml/pages/HwInfo.js" line="1865"/>
         <source>Reported by</source>
         <translation>Gemeldet von</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1836"/>
+        <location filename="../qml/pages/HwInfo.js" line="1866"/>
         <source>the boot loader, via yft_sub_board</source>
         <translation>dem Bootloader, über yft_sub_board</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1837"/>
+        <location filename="../qml/pages/HwInfo.js" line="1867"/>
         <source>the boot loader</source>
         <translation>dem Bootloader</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1842"/>
+        <location filename="../qml/pages/HwInfo.js" line="1872"/>
         <source>Kernel I³C bus</source>
         <translation>I³C-Bus im Kernel</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1845"/>
+        <location filename="../qml/pages/HwInfo.js" line="1875"/>
         <source>I³C clock, configured</source>
         <translation>I³C-Takt, eingestellt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1847"/>
+        <location filename="../qml/pages/HwInfo.js" line="1877"/>
         <source>I²C clock, configured</source>
         <translation>I²C-Takt, eingestellt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1848"/>
+        <location filename="../qml/pages/HwInfo.js" line="1878"/>
         <source>Accessory bus</source>
         <translation>Zubehörbus</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1924"/>
+        <location filename="../qml/pages/HwInfo.js" line="1954"/>
         <source>phone&apos;s configuration</source>
         <translation>Konfiguration des Telefons</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1926"/>
+        <location filename="../qml/pages/HwInfo.js" line="1956"/>
         <source>Source</source>
         <translation>Quelle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1926"/>
+        <location filename="../qml/pages/HwInfo.js" line="1956"/>
         <source>the system&apos;s TOH service</source>
         <translation>der TOH-Dienst des Systems</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1930"/>
-        <location filename="../qml/pages/HwInfo.js" line="1933"/>
+        <location filename="../qml/pages/HwInfo.js" line="1960"/>
+        <location filename="../qml/pages/HwInfo.js" line="1963"/>
         <source>Configuration on this phone</source>
         <translation>Konfiguration auf diesem Telefon</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1933"/>
+        <location filename="../qml/pages/HwInfo.js" line="1963"/>
         <source>none for this ID</source>
         <translation>keine für diese Kennung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1938"/>
+        <location filename="../qml/pages/HwInfo.js" line="1968"/>
         <source>As the system&apos;s TOH service (Symbiosis) reports it, not as read from the chip. The service merges the configuration files listed above over the chip&apos;s content, so a name or website may be the phone&apos;s and not the cover&apos;s; keys the chip&apos;s table does not have are the phone&apos;s alone. The service cannot say “not stated”: an absent text comes empty and is left out, an absent flag comes as “no”.</source>
         <translation>So, wie der TOH-Dienst des Systems (Symbiosis) es meldet, nicht vom Chip gelesen. Der Dienst legt die oben genannten Konfigurationsdateien über den Inhalt des Chips, ein Name oder eine Website kann also die des Telefons sein und nicht die des Covers; Schlüssel, die die Tabelle des Chips nicht kennt, stammen allein vom Telefon. Der Dienst kann „nicht angegeben“ nicht ausdrücken: ein fehlender Text kommt leer an und wird weggelassen, ein fehlender Schalter kommt als „nein“.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2034"/>
+        <location filename="../qml/pages/HwInfo.js" line="2064"/>
         <source>Since Sailfish OS 5.2.0.18 the system&apos;s TOH service owns this bus. Its controller only answers for target addresses that were registered with it, 0x50 is not registered while this page looks, and the 5 V output is off. Reading the chip from here would mean registering the address or borrowing the bus from the service, which switches the 5 V on — both are acting on the hardware, so this page does neither. What the service read is shown under TOH.</source>
         <translation>Seit Sailfish OS 5.2.0.18 gehört dieser Bus dem TOH-Dienst des Systems. Sein Controller antwortet nur für Zieladressen, die bei ihm angemeldet sind; 0x50 ist nicht angemeldet, während diese Seite hinschaut, und der 5-V-Ausgang ist aus. Den Chip von hier zu lesen hieße, die Adresse anzumelden oder sich den Bus beim Dienst auszuleihen, was die 5 V einschaltet — beides greift in die Hardware ein, deshalb tut diese Seite keins von beiden. Was der Dienst gelesen hat, steht unter TOH.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2036"/>
+        <location filename="../qml/pages/HwInfo.js" line="2066"/>
         <source>Result</source>
         <translation>Ergebnis</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2039"/>
+        <location filename="../qml/pages/HwInfo.js" line="2069"/>
         <source>What each contact carries</source>
         <translation>Was die einzelnen Kontakte führen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2040"/>
+        <location filename="../qml/pages/HwInfo.js" line="2070"/>
         <source>Published by the maker for covers with electronics of their own. None of this was read from the device — it describes the connector, not the state of anything.</source>
         <translation>Vom Hersteller veröffentlicht, für Cover mit eigener Elektronik. Nichts davon stammt aus dem Gerät — es beschreibt den Anschluss, nicht den Zustand von irgendetwas.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2042"/>
+        <location filename="../qml/pages/HwInfo.js" line="2072"/>
         <source>Power in</source>
         <translation>Stromeingang</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2042"/>
+        <location filename="../qml/pages/HwInfo.js" line="2072"/>
         <source>5–9 V, up to 1 A — a cover can charge the phone</source>
         <translation>5–9 V, bis 1 A — ein Cover kann das Telefon laden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2043"/>
+        <location filename="../qml/pages/HwInfo.js" line="2073"/>
         <source>ground</source>
         <translation>Masse</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2044"/>
+        <location filename="../qml/pages/HwInfo.js" line="2074"/>
         <source>3,3 V — a resistor in the cover identifies it</source>
         <translation>3,3 V — ein Widerstand im Cover erkennt es</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2045"/>
+        <location filename="../qml/pages/HwInfo.js" line="2075"/>
         <source>up to 1,8 V — the cover interrupts the phone</source>
         <translation>bis 1,8 V — das Cover unterbricht das Telefon</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2046"/>
+        <location filename="../qml/pages/HwInfo.js" line="2076"/>
         <source>3,3 V — clock of the I²C/I3C bus</source>
         <translation>3,3 V — Takt des I²C/I3C-Busses</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2047"/>
+        <location filename="../qml/pages/HwInfo.js" line="2077"/>
         <source>3,3 V — data of the same bus</source>
         <translation>3,3 V — Daten desselben Busses</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2048"/>
+        <location filename="../qml/pages/HwInfo.js" line="2078"/>
         <source>Power out</source>
         <translation>Stromausgang</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2048"/>
+        <location filename="../qml/pages/HwInfo.js" line="2078"/>
         <source>5 V, up to 1 A — the phone powers the cover</source>
         <translation>5 V, bis 1 A — das Telefon versorgt das Cover</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2051"/>
+        <location filename="../qml/pages/HwInfo.js" line="2081"/>
         <source>Rules for a cover</source>
         <translation>Regeln für ein Cover</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2052"/>
+        <location filename="../qml/pages/HwInfo.js" line="2082"/>
         <source>The phone is the controller of that bus, so a cover must not put its own pull-ups on SCL and SDA. ID and INT belong on neither 3,3 V nor 5 V. Power out is supplied while the phone reads the cover&apos;s memory chip, and after that on request until the cover is detached.</source>
         <translation>Das Telefon ist der Controller dieses Busses, ein Cover darf also keine eigenen Pull-ups auf SCL und SDA legen. ID und INT gehören weder an 3,3 V noch an 5 V. Der Stromausgang liefert, während das Telefon den Speicherbaustein des Covers liest, und danach auf Anforderung, bis das Abziehen erkannt wird.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2054"/>
+        <location filename="../qml/pages/HwInfo.js" line="2084"/>
         <source>Pitch</source>
         <translation>Rastermaß</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2055"/>
+        <location filename="../qml/pages/HwInfo.js" line="2085"/>
         <source>Where</source>
         <translation>Wo</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2055"/>
+        <location filename="../qml/pages/HwInfo.js" line="2085"/>
         <source>lower right on the back</source>
         <translation>unten rechts auf der Rückseite</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2056"/>
+        <location filename="../qml/pages/HwInfo.js" line="2086"/>
         <source>Memory chip at</source>
         <translation>Speicherchip auf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2057"/>
+        <location filename="../qml/pages/HwInfo.js" line="2087"/>
         <source>Documentation</source>
         <translation>Dokumentation</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2072"/>
+        <location filename="../qml/pages/HwInfo.js" line="2102"/>
         <source>Pogo pins</source>
         <translation>Pogopins</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2140"/>
+        <location filename="../qml/pages/HwInfo.js" line="2170"/>
         <source>not present</source>
         <translation>nicht vorhanden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2141"/>
+        <location filename="../qml/pages/HwInfo.js" line="2171"/>
         <source>in use</source>
         <translation>in Benutzung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2142"/>
+        <location filename="../qml/pages/HwInfo.js" line="2172"/>
         <source>priority %1</source>
         <translation>Rang %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2153"/>
+        <location filename="../qml/pages/HwInfo.js" line="2183"/>
         <source>Microphones and other inputs</source>
         <translation>Mikrofone und andere Eingänge</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2159"/>
+        <location filename="../qml/pages/HwInfo.js" line="2189"/>
         <source>Speakers and other outputs</source>
         <translation>Lautsprecher und andere Ausgänge</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2160"/>
+        <location filename="../qml/pages/HwInfo.js" line="2190"/>
         <source>The same for playback: earpiece, loudspeaker and the sockets are ports behind one device.</source>
         <translation>Dasselbe für die Wiedergabe: Hörmuschel, Lautsprecher und die Buchsen sind Ports hinter einem Gerät.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2176"/>
+        <location filename="../qml/pages/HwInfo.js" line="2206"/>
         <source>Volume per output</source>
         <translation>Lautstärke je Ausgang</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2177"/>
+        <location filename="../qml/pages/HwInfo.js" line="2207"/>
         <source>Every output carries a volume of its own, per kind of sound, and the system restores it when the output changes. An entry appears the first time that output plays something. These are read from PulseAudio&apos;s own database in your home directory; the volume keys write the same values.</source>
         <translation>Jeder Ausgang trägt eine eigene Lautstärke, und zwar je Art von Ton; das System holt sie beim Wechsel des Ausgangs wieder hervor. Ein Eintrag entsteht, sobald über diesen Ausgang zum ersten Mal etwas läuft. Gelesen aus PulseAudios eigener Datenbank in deinem Benutzerverzeichnis; die Lautstärketasten schreiben dieselben Werte.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2191"/>
+        <location filename="../qml/pages/HwInfo.js" line="2221"/>
         <source>Alert and signal volumes</source>
         <translation>Signal- und Weckerlautstärken</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2192"/>
+        <location filename="../qml/pages/HwInfo.js" line="2222"/>
         <source>One entry per named volume the feedback daemon manages. Where a row names a setting on the right, that setting is what feeds it — and the scope matters: the ringtone follows the profile you are in, the alarm always reads the general one.</source>
         <translation>Ein Eintrag je benannter Lautstärke, die der Rückmeldedienst verwaltet. Wo rechts eine Einstellung steht, wird der Eintrag daraus gespeist — und der Geltungsbereich ist entscheidend: Der Klingelton folgt dem Profil, in dem du bist, der Wecker liest immer das allgemeine.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2199"/>
+        <location filename="../qml/pages/HwInfo.js" line="2229"/>
         <source>Volume entry</source>
         <translation>Lautstärke-Eintrag</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2200"/>
+        <location filename="../qml/pages/HwInfo.js" line="2230"/>
         <source>Stream role</source>
         <translation>Stream-Rolle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2201"/>
+        <location filename="../qml/pages/HwInfo.js" line="2231"/>
         <source>Fed from</source>
         <translation>Gespeist aus</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2202"/>
+        <location filename="../qml/pages/HwInfo.js" line="2232"/>
         <source>Which profile</source>
         <translation>Aus welchem Profil</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2203"/>
+        <location filename="../qml/pages/HwInfo.js" line="2233"/>
         <source>general — always, whichever profile is active</source>
         <translation>general — immer, gleich welches Profil aktiv ist</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2206"/>
+        <location filename="../qml/pages/HwInfo.js" line="2236"/>
         <source>Its value</source>
         <translation>Sein Wert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2206"/>
-        <location filename="../qml/pages/HwInfo.js" line="2207"/>
+        <location filename="../qml/pages/HwInfo.js" line="2236"/>
+        <location filename="../qml/pages/HwInfo.js" line="2237"/>
         <source>not readable</source>
         <translation>nicht lesbar</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2207"/>
+        <location filename="../qml/pages/HwInfo.js" line="2237"/>
         <source>Ringtone, for comparison</source>
         <translation>Klingelton, zum Vergleich</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2208"/>
+        <location filename="../qml/pages/HwInfo.js" line="2238"/>
         <source>Fade-in</source>
         <translation>Einblendung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2210"/>
+        <location filename="../qml/pages/HwInfo.js" line="2240"/>
         <source>Where the alarm volume comes from</source>
         <translation>Woher die Weckerlautstärke kommt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2211"/>
+        <location filename="../qml/pages/HwInfo.js" line="2241"/>
         <source>The alarm has a volume of its own and it is bound to the general profile, not to the one you are in — so switching to Silent leaves it untouched, which is deliberate. What follows from it is not: the ringtone slider does not reach it, the volume keys do not either, and the platform ships the setting at 100 with nothing in the interface to change it. The value is a stored setting like any other and can be set; this page only reads it.</source>
         <translation>Der Wecker hat eine eigene Lautstärke, und sie hängt am allgemeinen Profil statt an dem, in dem du gerade bist — „Lautlos“ lässt ihn deshalb unangetastet, und das ist gewollt. Was daraus folgt, ist es nicht: Der Klingeltonregler erreicht ihn nicht, die Lautstärketasten auch nicht, und die Plattform liefert die Einstellung mit 100 aus, ohne eine Stelle in der Oberfläche, sie zu ändern. Der Wert ist eine gespeicherte Einstellung wie jede andere und lässt sich setzen; diese Seite liest ihn nur.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2221"/>
+        <location filename="../qml/pages/HwInfo.js" line="2251"/>
         <source>What a new output starts at</source>
         <translation>Womit ein neuer Ausgang beginnt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2222"/>
+        <location filename="../qml/pages/HwInfo.js" line="2252"/>
         <source>An output that has never played before has no stored volume yet, so the system takes these figures instead. They are the platform&apos;s, not a measurement of the device attached — which is why a first connection can be far louder or quieter than expected.</source>
         <translation>Ein Ausgang, über den noch nie etwas lief, hat noch keine gespeicherte Lautstärke; dann nimmt das System diese Werte. Sie stammen von der Plattform und sind keine Messung des angeschlossenen Geräts — deshalb kann eine erste Verbindung deutlich lauter oder leiser ausfallen als erwartet.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2236"/>
+        <location filename="../qml/pages/HwInfo.js" line="2266"/>
         <source>Everything else</source>
         <translation>Alles Übrige</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2241"/>
+        <location filename="../qml/pages/HwInfo.js" line="2271"/>
         <source>%1 steps, down to %2 dB, biggest jump %3 dB</source>
         <translation>%1 Stufen, hinunter bis %2 dB, größter Sprung %3 dB</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2245"/>
+        <location filename="../qml/pages/HwInfo.js" line="2275"/>
         <source>Loudness warning above step</source>
         <translation>Lautstärkewarnung ab Stufe</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2247"/>
+        <location filename="../qml/pages/HwInfo.js" line="2277"/>
         <source>Used by</source>
         <translation>Benutzt von</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2252"/>
+        <location filename="../qml/pages/HwInfo.js" line="2282"/>
         <source>Volume steps per output</source>
         <translation>Lautstärkestufen je Ausgang</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2253"/>
+        <location filename="../qml/pages/HwInfo.js" line="2283"/>
         <source>The volume keys do not move a percentage, they walk a list of fixed levels, and each output has lists of its own. A short list means coarse steps; the biggest jump is the widest gap between two neighbouring levels, which is what one press costs at its worst point. These tables belong to a package and an update replaces them.</source>
         <translation>Die Lautstärketasten verschieben keinen Prozentwert, sie laufen durch eine Liste fester Pegel, und jeder Ausgang hat eigene Listen. Eine kurze Liste heißt grobe Schritte; der größte Sprung ist der weiteste Abstand zwischen zwei benachbarten Pegeln, also das, was ein Tastendruck an seiner gröbsten Stelle kostet. Diese Tabellen gehören einem Paket, ein Update ersetzt sie.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2262"/>
+        <location filename="../qml/pages/HwInfo.js" line="2292"/>
         <source>Files behind these figures</source>
         <translation>Dateien hinter diesen Zahlen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2263"/>
+        <location filename="../qml/pages/HwInfo.js" line="2293"/>
         <source>Every file the figures above were read from, with the package that owns it and what a system update does to it. A value in your own home directory is kept; a package file marked as configuration is kept with the update&apos;s version beside it; a package file that is not so marked is overwritten without a backup and without a notice.</source>
         <translation>Jede Datei, aus der die Zahlen oben gelesen wurden, mit dem Paket, dem sie gehört, und dem, was ein Systemupdate mit ihr macht. Ein Wert im eigenen Benutzerverzeichnis bleibt stehen; eine Paketdatei mit Konfigurations-Kennzeichnung bleibt erhalten und bekommt die Fassung des Updates daneben; eine Paketdatei ohne diese Kennzeichnung wird ohne Sicherung und ohne Hinweis überschrieben.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2267"/>
+        <location filename="../qml/pages/HwInfo.js" line="2297"/>
         <source>Device tree — audio</source>
         <translation>Gerätebaum — Audio</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2282"/>
+        <location filename="../qml/pages/HwInfo.js" line="2312"/>
         <source>Camera %1</source>
         <translation>Kamera %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2286"/>
+        <location filename="../qml/pages/HwInfo.js" line="2316"/>
         <source>Read from the driver&apos;s own procfs node, which names each sensor and the frame it grabs in capture mode. That size is what the driver configures, not the sensor&apos;s full pixel count — a sensor sold as 50 MP commonly grabs a quarter of that, four pixels combined into one. Which camera is which is not in there: the numbering is the driver&apos;s order, not front and back.</source>
         <translation>Aus dem procfs-Knoten des Treibers gelesen, der jeden Sensor benennt und das Bild angibt, das er im Aufnahmemodus abgreift. Diese Größe ist das, was der Treiber einstellt, nicht die volle Pixelzahl des Sensors — ein als 50 MP verkaufter Sensor greift üblicherweise ein Viertel davon ab, vier Pixel zu einem zusammengefasst. Welche Kamera welche ist, steht dort nicht: die Nummerierung ist die Reihenfolge des Treibers, nicht vorn und hinten.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2287"/>
+        <location filename="../qml/pages/HwInfo.js" line="2317"/>
         <source>Recovered from the vendor camera modules (sensormodule/*.bin) — the actual sensor part numbers behind the HAL.</source>
         <translation>Aus den Vendor-Kameramodulen gewonnen (sensormodule/*.bin) — die tatsächlichen Sensor-Teilenummern hinter dem HAL.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2291"/>
+        <location filename="../qml/pages/HwInfo.js" line="2321"/>
         <source>Camera subsystem (imgsensor)</source>
         <translation>Kamera-Subsystem (imgsensor)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2292"/>
+        <location filename="../qml/pages/HwInfo.js" line="2322"/>
         <source>Camera subsystem (CAMSS)</source>
         <translation>Kamera-Subsystem (CAMSS)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2294"/>
+        <location filename="../qml/pages/HwInfo.js" line="2324"/>
         <source>The cameras run behind the Android camera HAL. The kernel exposes the imgsensor infrastructure and its processing nodes — these counts are real, and they count what the kernel registered, not what a lens cover hides.</source>
         <translation>Die Kameras laufen hinter der Android-Kamera-HAL. Der Kernel legt die imgsensor-Infrastruktur und ihre Verarbeitungsknoten offen — diese Zählungen sind echt, und sie zählen, was der Kernel registriert hat, nicht was eine Abdeckung verbirgt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2295"/>
+        <location filename="../qml/pages/HwInfo.js" line="2325"/>
         <source>The cameras run behind the Android camera HAL (camx). The kernel exposes only the CAMSS infrastructure — these counts are real.</source>
         <translation>Die Kameras laufen hinter dem Android-Kamera-HAL (camx). Der Kernel legt nur die CAMSS-Infrastruktur offen — diese Zählungen sind echt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2301"/>
+        <location filename="../qml/pages/HwInfo.js" line="2331"/>
         <source>Processing engines</source>
         <translation>Verarbeitungsstufen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2309"/>
+        <location filename="../qml/pages/HwInfo.js" line="2339"/>
         <source>Sensor characteristics</source>
         <translation>Sensor-Eigenschaften</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2310"/>
+        <location filename="../qml/pages/HwInfo.js" line="2340"/>
         <source>Mobile image sensors of this class use a Bayer colour-filter array — three primaries (RGB), one colour per pixel, demosaiced in the ISP. Raw output is typically 10-bit per channel.</source>
         <translation>Mobile Bildsensoren dieser Klasse nutzen eine Bayer-Farbfilter-Matrix — drei Grundfarben (RGB), eine Farbe pro Pixel, im ISP demosaict. Die Rohausgabe ist typisch 10 Bit je Kanal.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2312"/>
+        <location filename="../qml/pages/HwInfo.js" line="2342"/>
         <source>Colour filter</source>
         <translation>Farbfilter</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2312"/>
+        <location filename="../qml/pages/HwInfo.js" line="2342"/>
         <source>Bayer RGGB (3 primaries)</source>
         <translation>Bayer RGGB (3 Grundfarben)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2313"/>
+        <location filename="../qml/pages/HwInfo.js" line="2343"/>
         <source>Optical format / pixel pitch</source>
         <translation>Optisches Format / Pixelabstand</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2313"/>
+        <location filename="../qml/pages/HwInfo.js" line="2343"/>
         <source>datasheet spec of the model above — not queryable on-device</source>
         <translation>Datenblatt-Angabe des obigen Modells — nicht auf dem Gerät abfragbar</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2316"/>
+        <location filename="../qml/pages/HwInfo.js" line="2346"/>
         <source>Only available live</source>
         <translation>Nur live verfügbar</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2319"/>
+        <location filename="../qml/pages/HwInfo.js" line="2349"/>
         <source>Resolutions / capture modes</source>
         <translation>Auflösungen / Aufnahmemodi</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2319"/>
+        <location filename="../qml/pages/HwInfo.js" line="2349"/>
         <source>Defined in the HAL, not in V4L2. Enumerable only by starting the camera (QtMultimedia / Camera2 supportedResolutions).</source>
         <translation>Im HAL definiert, nicht in V4L2. Nur durch Starten der Kamera aufzählbar (QtMultimedia / Camera2 supportedResolutions).</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2320"/>
+        <location filename="../qml/pages/HwInfo.js" line="2350"/>
         <source>Pixel format (YUV/RAW)</source>
         <translation>Pixelformat (YUV/RAW)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2320"/>
+        <location filename="../qml/pages/HwInfo.js" line="2350"/>
         <source>Negotiated per session with the HAL — read it from a running Camera via viewfinder/imageCapture formats.</source>
         <translation>Pro Sitzung mit dem HAL ausgehandelt — an einer laufenden Kamera über die viewfinder/imageCapture-Formate ablesbar.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2321"/>
+        <location filename="../qml/pages/HwInfo.js" line="2351"/>
         <source>Camera2 SENSOR_INFO_SENSITIVITY_RANGE — only on a live session, not from sysfs.</source>
         <translation>Camera2 SENSOR_INFO_SENSITIVITY_RANGE — nur an einer laufenden Sitzung, nicht aus sysfs.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2322"/>
+        <location filename="../qml/pages/HwInfo.js" line="2352"/>
         <source>The role tags above (wide/tele/front/uwide) come from the module names; the V4L2 nodes themselves are CAMSS control interfaces and carry no position.</source>
         <translation>Die Rollen-Tags oben (wide/tele/front/uwide) stammen aus den Modulnamen; die V4L2-Knoten selbst sind CAMSS-Steuerschnittstellen und tragen keine Position.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2330"/>
+        <location filename="../qml/pages/HwInfo.js" line="2360"/>
         <source>Kernel video nodes</source>
         <translation>Kernel-Videoknoten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2331"/>
+        <location filename="../qml/pages/HwInfo.js" line="2361"/>
         <source>Kernel V4L2 interfaces — control, JPEG and video-codec blocks, not user-facing cameras.</source>
         <translation>Kernel-V4L2-Schnittstellen — Steuer-, JPEG- und Video-Codec-Blöcke, keine nutzbaren Kameras.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2336"/>
+        <location filename="../qml/pages/HwInfo.js" line="2366"/>
         <source>This is a MediaTek imgsensor/mtkcam stack. The image sensors are driven through the camera HAL, not exposed as V4L2 sensor sub-devices — so their models are not enumerable from sysfs. The video nodes above are the JPEG and video codecs.</source>
         <translation>Dies ist ein MediaTek-imgsensor/mtkcam-Stack. Die Bildsensoren laufen über das Kamera-HAL, nicht als V4L2-Sensor-Subdevices — ihre Modelle sind daher nicht aus sysfs aufzählbar. Die Videoknoten oben sind die JPEG- und Video-Codecs.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2337"/>
+        <location filename="../qml/pages/HwInfo.js" line="2367"/>
         <source>Sensor models</source>
         <translation>Sensor-Modelle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2337"/>
+        <location filename="../qml/pages/HwInfo.js" line="2367"/>
         <source>not exposed by the MediaTek kernel</source>
         <translation>vom MediaTek-Kernel nicht offengelegt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2340"/>
+        <location filename="../qml/pages/HwInfo.js" line="2370"/>
         <source>Device tree — camera</source>
         <translation>Gerätebaum — Kamera</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2345"/>
+        <location filename="../qml/pages/HwInfo.js" line="2375"/>
         <source>Ultra-wide</source>
         <translation>Ultraweitwinkel</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2346"/>
+        <location filename="../qml/pages/HwInfo.js" line="2376"/>
         <source>Wide (main)</source>
         <translation>Weitwinkel (Haupt)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2347"/>
+        <location filename="../qml/pages/HwInfo.js" line="2377"/>
         <source>Telephoto</source>
         <translation>Tele</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2348"/>
+        <location filename="../qml/pages/HwInfo.js" line="2378"/>
         <source>Front</source>
         <translation>Front</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2349"/>
+        <location filename="../qml/pages/HwInfo.js" line="2379"/>
         <source>Macro</source>
         <translation>Makro</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2350"/>
+        <location filename="../qml/pages/HwInfo.js" line="2380"/>
         <source>Depth</source>
         <translation>Tiefe</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2363"/>
+        <location filename="../qml/pages/HwInfo.js" line="2393"/>
         <source>Maximum speed</source>
         <translation>Maximalgeschwindigkeit</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2364"/>
+        <location filename="../qml/pages/HwInfo.js" line="2394"/>
         <source>Current speed</source>
         <translation>Aktuelle Geschwindigkeit</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2365"/>
+        <location filename="../qml/pages/HwInfo.js" line="2395"/>
         <source>Power role</source>
         <translation>Power-Rolle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2366"/>
+        <location filename="../qml/pages/HwInfo.js" line="2396"/>
         <source>Data role</source>
         <translation>Daten-Rolle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2367"/>
+        <location filename="../qml/pages/HwInfo.js" line="2397"/>
         <source>USB controller</source>
         <translation>USB-Controller</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2368"/>
+        <location filename="../qml/pages/HwInfo.js" line="2398"/>
         <source>The SoC&apos;s USB IP core (dwc3 = Synopsys DesignWare USB3, musb = Mentor, mtu3 = MediaTek). Roles show the active side in [brackets].</source>
         <translation>Der USB-IP-Kern des SoC (dwc3 = Synopsys DesignWare USB3, musb = Mentor, mtu3 = MediaTek). Bei den Rollen steht die aktive Seite in [Klammern].</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2433"/>
+        <location filename="../qml/pages/HwInfo.js" line="2463"/>
         <source>What the bus enumerated, one entry per device — a hub counts as one of them, and so does every function a composite device registers.</source>
         <translation>Was der Bus aufgezählt hat, ein Eintrag je Gerät — ein Hub zählt als eines davon, und jede Funktion, die ein zusammengesetztes Gerät anmeldet, ebenso.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2435"/>
+        <location filename="../qml/pages/HwInfo.js" line="2465"/>
         <source>Device tree — USB</source>
         <translation>Gerätebaum — USB</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2443"/>
-        <location filename="../qml/pages/HwInfo.js" line="2468"/>
+        <location filename="../qml/pages/HwInfo.js" line="2473"/>
+        <location filename="../qml/pages/HwInfo.js" line="2498"/>
         <source>Cable disconnected (Type-C removed)</source>
         <translation>Kabel getrennt (Type-C entfernt)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2445"/>
-        <location filename="../qml/pages/HwInfo.js" line="2470"/>
+        <location filename="../qml/pages/HwInfo.js" line="2475"/>
+        <location filename="../qml/pages/HwInfo.js" line="2500"/>
         <source>Cable attached (Type-C)</source>
         <translation>Kabel angesteckt (Type-C)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2447"/>
+        <location filename="../qml/pages/HwInfo.js" line="2477"/>
         <source>Input voltage collapsed — charger current limit reached</source>
         <translation>Eingangsspannung eingebrochen — Ladegerät-Stromgrenze erreicht</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2449"/>
+        <location filename="../qml/pages/HwInfo.js" line="2479"/>
         <source>Input-current detection finished (AICL)</source>
         <translation>Eingangsstrom-Erkennung abgeschlossen (AICL)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2452"/>
+        <location filename="../qml/pages/HwInfo.js" line="2482"/>
         <source>Input current limit set to %1 A</source>
         <translation>Eingangsstrom-Limit auf %1 A gesetzt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2454"/>
+        <location filename="../qml/pages/HwInfo.js" line="2484"/>
         <source>Adjusting input current limit (AICL)</source>
         <translation>Eingangsstrom-Limit wird angepasst (AICL)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2456"/>
+        <location filename="../qml/pages/HwInfo.js" line="2486"/>
         <source>Charger type detected</source>
         <translation>Ladegerätetyp erkannt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2458"/>
+        <location filename="../qml/pages/HwInfo.js" line="2488"/>
         <source>Quick Charge negotiation</source>
         <translation>Quick-Charge-Aushandlung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2460"/>
+        <location filename="../qml/pages/HwInfo.js" line="2490"/>
         <source>USB-PD hard reset</source>
         <translation>USB-PD Hard-Reset</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2473"/>
+        <location filename="../qml/pages/HwInfo.js" line="2503"/>
         <source>Charger type detected: %1</source>
         <translation>Ladegerät-Typ erkannt: %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2475"/>
+        <location filename="../qml/pages/HwInfo.js" line="2505"/>
         <source>Sink policy engine started</source>
         <translation>Sink-Policy-Engine gestartet</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2477"/>
+        <location filename="../qml/pages/HwInfo.js" line="2507"/>
         <source>Waiting for the source to send its capabilities</source>
         <translation>Wartet auf die Fähigkeiten der Quelle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2479"/>
+        <location filename="../qml/pages/HwInfo.js" line="2509"/>
         <source>Source sent its capabilities, sink evaluating them</source>
         <translation>Quelle hat ihre Fähigkeiten geschickt, Sink prüft sie</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2481"/>
+        <location filename="../qml/pages/HwInfo.js" line="2511"/>
         <source>One object requested from the source</source>
         <translation>Ein Objekt bei der Quelle angefordert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2483"/>
+        <location filename="../qml/pages/HwInfo.js" line="2513"/>
         <source>Source accepted the request</source>
         <translation>Quelle hat die Anforderung angenommen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2485"/>
+        <location filename="../qml/pages/HwInfo.js" line="2515"/>
         <source>Source switching over to the agreed supply</source>
         <translation>Quelle schaltet auf die vereinbarte Versorgung um</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2487"/>
+        <location filename="../qml/pages/HwInfo.js" line="2517"/>
         <source>Supply ready — the contract is in force</source>
         <translation>Versorgung steht — der Vertrag gilt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2489"/>
+        <location filename="../qml/pages/HwInfo.js" line="2519"/>
         <source>PPS status read from the source</source>
         <translation>PPS-Status bei der Quelle gelesen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2491"/>
+        <location filename="../qml/pages/HwInfo.js" line="2521"/>
         <source>Extended capabilities read from the source</source>
         <translation>Erweiterte Fähigkeiten bei der Quelle gelesen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2493"/>
+        <location filename="../qml/pages/HwInfo.js" line="2523"/>
         <source>Source answered: message not supported</source>
         <translation>Quelle antwortet: Nachricht nicht unterstützt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2497"/>
+        <location filename="../qml/pages/HwInfo.js" line="2527"/>
         <source>Source listed its objects</source>
         <translation>Quelle listet ihre Objekte auf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2500"/>
+        <location filename="../qml/pages/HwInfo.js" line="2530"/>
         <source>Object %1 selected</source>
         <translation>Objekt %1 ausgewählt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2502"/>
+        <location filename="../qml/pages/HwInfo.js" line="2532"/>
         <source>Request sent to the source</source>
         <translation>Anforderung an die Quelle geschickt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2507"/>
+        <location filename="../qml/pages/HwInfo.js" line="2537"/>
         <source>PPS setpoint: %1 V / %2 A</source>
         <translation>PPS-Sollwert: %1 V / %2 A</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2508"/>
+        <location filename="../qml/pages/HwInfo.js" line="2538"/>
         <source>Requested: %1 V / %2 A</source>
         <translation>Angefordert: %1 V / %2 A</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2512"/>
+        <location filename="../qml/pages/HwInfo.js" line="2542"/>
         <source>Charging path handed to the PD adapter driver</source>
         <translation>Ladepfad an den PD-Adaptertreiber übergeben</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2514"/>
+        <location filename="../qml/pages/HwInfo.js" line="2544"/>
         <source>Charger plugged in</source>
         <translation>Ladegerät angesteckt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2516"/>
+        <location filename="../qml/pages/HwInfo.js" line="2546"/>
         <source>Charger unplugged</source>
         <translation>Ladegerät abgezogen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2519"/>
+        <location filename="../qml/pages/HwInfo.js" line="2549"/>
         <source>Port reports the contract: %1 V / %2 A  ·  %3 W</source>
         <translation>Port meldet den Vertrag: %1 V / %2 A  ·  %3 W</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2529"/>
+        <location filename="../qml/pages/HwInfo.js" line="2559"/>
         <source>Direct-charge input limit: %1 mA of %2 mA offered</source>
         <translation>Eingangslimit der Direktladung: %1 mA von %2 mA angeboten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2532"/>
+        <location filename="../qml/pages/HwInfo.js" line="2562"/>
         <source>Source has no object matching the request</source>
         <translation>Quelle hat kein Objekt, das zur Anfrage passt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2534"/>
+        <location filename="../qml/pages/HwInfo.js" line="2564"/>
         <source>Direct charging could not be started</source>
         <translation>Direktladen konnte nicht gestartet werden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2536"/>
+        <location filename="../qml/pages/HwInfo.js" line="2566"/>
         <source>Direct-charge algorithm gave up and reset the source</source>
         <translation>Direktlade-Algorithmus gibt auf und setzt die Quelle zurück</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2539"/>
+        <location filename="../qml/pages/HwInfo.js" line="2569"/>
         <source>Bus voltage collapsed to 0 V</source>
         <translation>Busspannung auf 0 V zusammengebrochen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2541"/>
+        <location filename="../qml/pages/HwInfo.js" line="2571"/>
         <source>Bus voltage is back</source>
         <translation>Busspannung ist zurück</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2544"/>
+        <location filename="../qml/pages/HwInfo.js" line="2574"/>
         <source>Direct-charge algorithm: %1</source>
         <translation>Direktlade-Algorithmus: %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2547"/>
+        <location filename="../qml/pages/HwInfo.js" line="2577"/>
         <source>USB Power Delivery negotiation</source>
         <translation>USB-Power-Delivery-Aushandlung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2588"/>
+        <location filename="../qml/pages/HwInfo.js" line="2618"/>
         <source>Source listed %1 objects</source>
         <translation>Quelle listet %1 Objekte auf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2590"/>
+        <location filename="../qml/pages/HwInfo.js" line="2620"/>
         <source>(%1×, last %2)</source>
         <translation>(%1×, zuletzt %2)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2597"/>
+        <location filename="../qml/pages/HwInfo.js" line="2627"/>
         <source>%1 further events</source>
         <translation>%1 weitere Ereignisse</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2616"/>
-        <location filename="../qml/pages/HwInfo.js" line="2626"/>
+        <location filename="../qml/pages/HwInfo.js" line="2646"/>
+        <location filename="../qml/pages/HwInfo.js" line="2656"/>
         <source>Modem</source>
         <translation>Modem</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2617"/>
+        <location filename="../qml/pages/HwInfo.js" line="2647"/>
         <source>No ofono modem is registered. Flight mode, or ofono is not running.</source>
         <translation>Kein ofono-Modem registriert. Flugmodus, oder ofono läuft nicht.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2618"/>
+        <location filename="../qml/pages/HwInfo.js" line="2648"/>
         <source>unavailable</source>
         <translation>nicht verfügbar</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2619"/>
-        <location filename="../qml/pages/HwInfo.js" line="2680"/>
+        <location filename="../qml/pages/HwInfo.js" line="2649"/>
+        <location filename="../qml/pages/HwInfo.js" line="2710"/>
         <source>Modem / SIM</source>
         <translation>Modem / SIM</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2619"/>
-        <location filename="../qml/pages/HwInfo.js" line="2680"/>
+        <location filename="../qml/pages/HwInfo.js" line="2649"/>
+        <location filename="../qml/pages/HwInfo.js" line="2710"/>
         <source>Device tree — modem</source>
         <translation>Gerätebaum — Modem</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2624"/>
+        <location filename="../qml/pages/HwInfo.js" line="2654"/>
         <source>Modem %1</source>
         <translation>Modem %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2630"/>
+        <location filename="../qml/pages/HwInfo.js" line="2660"/>
         <source>Firmware</source>
         <translation>Firmware</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1312"/>
-        <location filename="../qml/pages/HwInfo.js" line="2632"/>
+        <location filename="../qml/pages/HwInfo.js" line="2662"/>
         <source>online</source>
         <translation>online</translation>
     </message>
@@ -8156,37 +8579,37 @@ What can be changed is the stored volume of the route, which lives in your own h
         <translation>Die für dieses Funkmodul mitgelieferten Firmware-Abbilder, mit Namen und Verzeichnis. Die Namen tragen meist eine Chipfamilie, wobei ein Hersteller üblicherweise die ganze Familie mitliefert und nur eine davon zum Chip in diesem Telefon gehört. Dass eine Datei vorhanden ist, heißt, sie liegt zum Laden bereit — nicht, dass dieses System sie geladen hat.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2063"/>
+        <location filename="../qml/pages/HwInfo.js" line="2093"/>
         <source>INT on GPIO</source>
         <translation>INT auf GPIO</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2064"/>
+        <location filename="../qml/pages/HwInfo.js" line="2094"/>
         <source>5 V output on GPIO</source>
         <translation>5 V-Ausgang auf GPIO</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2065"/>
+        <location filename="../qml/pages/HwInfo.js" line="2095"/>
         <source>ID on ADC channel</source>
         <translation>ID auf ADC-Kanal</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2066"/>
+        <location filename="../qml/pages/HwInfo.js" line="2096"/>
         <source>Interrupt</source>
         <translation>Interrupt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2067"/>
+        <location filename="../qml/pages/HwInfo.js" line="2097"/>
         <source>The controller in the device tree</source>
         <translation>Der Controller im Gerätebaum</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2068"/>
+        <location filename="../qml/pages/HwInfo.js" line="2098"/>
         <source>Where the three measured values come from: the node the kernel binds for these contacts, and the lines it names.</source>
         <translation>Woher die drei Messwerte kommen: der Knoten, den der Kernel für diese Kontakte bindet, und die Leitungen, die er benennt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2154"/>
+        <location filename="../qml/pages/HwInfo.js" line="2184"/>
         <source>What sits behind the capture device. Each entry is a port the card can switch to, not a device of its own — which is why two microphones show up here and only one device above. &quot;Present&quot; means the hardware is there, not that it is recording.
 
 Exactly one port can be the one in use, because that is what the audio policy selected. That is not the same as &quot;the others are idle&quot;: noise suppression happens a layer below, where the vendor&apos;s audio driver opens several microphones itself and passes one finished channel upwards. A second microphone working on that channel never appears as the one in use, however busy it is.</source>
@@ -8195,250 +8618,250 @@ Exactly one port can be the one in use, because that is what the audio policy se
 In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio-Policy ausgewählt hat. Das heißt nicht, dass die anderen stillstehen: Die Störgeräuschunterdrückung läuft eine Ebene tiefer, wo der Audiotreiber des Herstellers selbst mehrere Mikrofone öffnet und einen fertigen Kanal nach oben reicht. Ein zweites Mikrofon, das an diesem Kanal mitarbeitet, erscheint nie als das benutzte — so fleißig es auch sein mag.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2632"/>
+        <location filename="../qml/pages/HwInfo.js" line="2662"/>
         <source>powered, offline</source>
         <translation>eingeschaltet, offline</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2638"/>
+        <location filename="../qml/pages/HwInfo.js" line="2668"/>
         <source>SIM</source>
         <translation>SIM</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2640"/>
+        <location filename="../qml/pages/HwInfo.js" line="2670"/>
         <source>Present</source>
         <translation>Vorhanden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2642"/>
+        <location filename="../qml/pages/HwInfo.js" line="2672"/>
         <source>Provider</source>
         <translation>Anbieter</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2643"/>
+        <location filename="../qml/pages/HwInfo.js" line="2673"/>
         <source>Phone number</source>
         <translation>Rufnummer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2646"/>
-        <location filename="../qml/pages/HwInfo.js" line="2666"/>
+        <location filename="../qml/pages/HwInfo.js" line="2676"/>
+        <location filename="../qml/pages/HwInfo.js" line="2696"/>
         <source>MCC / MNC</source>
         <translation>MCC / MNC</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2647"/>
+        <location filename="../qml/pages/HwInfo.js" line="2677"/>
         <source>PIN lock</source>
         <translation>PIN-Sperre</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2653"/>
+        <location filename="../qml/pages/HwInfo.js" line="2683"/>
         <source>registered</source>
         <translation>registriert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2654"/>
+        <location filename="../qml/pages/HwInfo.js" line="2684"/>
         <source>searching</source>
         <translation>suchend</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2655"/>
+        <location filename="../qml/pages/HwInfo.js" line="2685"/>
         <source>denied</source>
         <translation>abgewiesen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2658"/>
+        <location filename="../qml/pages/HwInfo.js" line="2688"/>
         <source>Operator</source>
         <translation>Betreiber</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2659"/>
+        <location filename="../qml/pages/HwInfo.js" line="2689"/>
         <source>Registration</source>
         <translation>Registrierung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2662"/>
+        <location filename="../qml/pages/HwInfo.js" line="2692"/>
         <source>Selection</source>
         <translation>Auswahl</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2662"/>
+        <location filename="../qml/pages/HwInfo.js" line="2692"/>
         <source>automatic</source>
         <translation>automatisch</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2664"/>
+        <location filename="../qml/pages/HwInfo.js" line="2694"/>
         <source>Cell ID</source>
         <translation>Cell ID</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2665"/>
+        <location filename="../qml/pages/HwInfo.js" line="2695"/>
         <source>Area code (LAC/TAC)</source>
         <translation>Bereichscode (LAC/TAC)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2672"/>
+        <location filename="../qml/pages/HwInfo.js" line="2702"/>
         <source>Mobile data</source>
         <translation>Mobile Daten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2674"/>
+        <location filename="../qml/pages/HwInfo.js" line="2704"/>
         <source>Attached</source>
         <translation>Verbunden (Attach)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2675"/>
+        <location filename="../qml/pages/HwInfo.js" line="2705"/>
         <source>APN</source>
         <translation>APN</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2676"/>
+        <location filename="../qml/pages/HwInfo.js" line="2706"/>
         <source>Roaming</source>
         <translation>Roaming</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2676"/>
+        <location filename="../qml/pages/HwInfo.js" line="2706"/>
         <source>allowed</source>
         <translation>erlaubt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2676"/>
+        <location filename="../qml/pages/HwInfo.js" line="2706"/>
         <source>blocked</source>
         <translation>gesperrt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2697"/>
+        <location filename="../qml/pages/HwInfo.js" line="2727"/>
         <source>Uptime</source>
         <translation>Laufzeit</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2699"/>
+        <location filename="../qml/pages/HwInfo.js" line="2729"/>
         <source>Awake</source>
         <translation>Wach</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2700"/>
+        <location filename="../qml/pages/HwInfo.js" line="2730"/>
         <source>Deep sleep</source>
         <translation>Tiefschlaf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2703"/>
+        <location filename="../qml/pages/HwInfo.js" line="2733"/>
         <source>Screen on</source>
         <translation>Bildschirm an</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2704"/>
+        <location filename="../qml/pages/HwInfo.js" line="2734"/>
         <source>Times switched on</source>
         <translation>Einschaltvorgänge</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2705"/>
+        <location filename="../qml/pages/HwInfo.js" line="2735"/>
         <source>Longest session</source>
         <translation>Längste Sitzung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2709"/>
+        <location filename="../qml/pages/HwInfo.js" line="2739"/>
         <source>Awake, screen off</source>
         <translation>Wach, Bildschirm aus</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2711"/>
+        <location filename="../qml/pages/HwInfo.js" line="2741"/>
         <source>Times</source>
         <translation>Zeiten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2714"/>
+        <location filename="../qml/pages/HwInfo.js" line="2744"/>
         <source>Screen-on time is MCE&apos;s own tally, good to about 1 %: the counter is released a few seconds after the display goes dark, so every switch-off adds a little surplus. Time on the charger is counted in and cannot be separated out — the kernel keeps no cumulative charging time, and two totals never yield their overlap. Read it as usage, not as battery drain.</source>
         <translation>Die Bildschirmzeit ist MCEs eigene Buchführung, auf etwa 1 % genau: der Zähler wird erst einige Sekunden nach dem Verdunkeln losgelassen, jeder Abschaltvorgang legt also ein wenig drauf. Zeit am Ladegerät ist mitgezählt und lässt sich nicht herausrechnen — der Kernel führt keine kumulierte Ladezeit, und zwei Summen ergeben nie ihre Schnittmenge. Zu lesen als Nutzung, nicht als Akkuverbrauch.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2726"/>
+        <location filename="../qml/pages/HwInfo.js" line="2756"/>
         <source>Time asleep</source>
         <translation>Zeit im Sleep Mode</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2728"/>
+        <location filename="../qml/pages/HwInfo.js" line="2758"/>
         <source>% of uptime</source>
         <translation>% der Laufzeit</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2738"/>
+        <location filename="../qml/pages/HwInfo.js" line="2768"/>
         <source>~%1 / hour</source>
         <translation>~%1 / Stunde</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2739"/>
+        <location filename="../qml/pages/HwInfo.js" line="2769"/>
         <source>Attempts interrupted</source>
         <translation>Unterbrochene Versuche</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2741"/>
+        <location filename="../qml/pages/HwInfo.js" line="2771"/>
         <source>blocked while freezing tasks</source>
         <translation>beim Einfrieren der Prozesse blockiert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2742"/>
+        <location filename="../qml/pages/HwInfo.js" line="2772"/>
         <source>blocked while preparing</source>
         <translation>beim Vorbereiten blockiert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2743"/>
+        <location filename="../qml/pages/HwInfo.js" line="2773"/>
         <source>blocked by a driver</source>
         <translation>von einem Treiber blockiert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2744"/>
+        <location filename="../qml/pages/HwInfo.js" line="2774"/>
         <source>blocked late in suspend</source>
         <translation>spät im Einschlafen blockiert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2745"/>
+        <location filename="../qml/pages/HwInfo.js" line="2775"/>
         <source>blocked with interrupts off</source>
         <translation>bei abgeschalteten Interrupts blockiert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2746"/>
+        <location filename="../qml/pages/HwInfo.js" line="2776"/>
         <source>failed on the way back up</source>
         <translation>beim Aufwachen fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2751"/>
+        <location filename="../qml/pages/HwInfo.js" line="2781"/>
         <source>Last blocked by</source>
         <translation>Zuletzt blockiert von</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2752"/>
+        <location filename="../qml/pages/HwInfo.js" line="2782"/>
         <source>Stopped at step</source>
         <translation>Abgebrochen bei Schritt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2755"/>
+        <location filename="../qml/pages/HwInfo.js" line="2785"/>
         <source>device busy</source>
         <translation>Gerät beschäftigt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2755"/>
+        <location filename="../qml/pages/HwInfo.js" line="2785"/>
         <source>try again</source>
         <translation>erneut versuchen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2756"/>
+        <location filename="../qml/pages/HwInfo.js" line="2786"/>
         <source>Error code</source>
         <translation>Fehlercode</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2733"/>
-        <location filename="../qml/pages/HwInfo.js" line="2739"/>
-        <location filename="../qml/pages/HwInfo.js" line="2770"/>
+        <location filename="../qml/pages/HwInfo.js" line="2763"/>
+        <location filename="../qml/pages/HwInfo.js" line="2769"/>
+        <location filename="../qml/pages/HwInfo.js" line="2800"/>
         <source>%1 ×</source>
         <translation>%1 ×</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2773"/>
+        <location filename="../qml/pages/HwInfo.js" line="2803"/>
         <source>What wakes the phone</source>
         <translation>Was das Telefon weckt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2774"/>
+        <location filename="../qml/pages/HwInfo.js" line="2804"/>
         <source>How often each source signalled a wakeup, and how long it held the system awake in total. A high count is not automatically bad — the clock ticking and the modem receiving are what a phone does. It becomes interesting when a single source dominates and deep sleep is short.</source>
         <translation>Wie oft jede Quelle ein Wecksignal gegeben hat und wie lange sie das System insgesamt wach hielt. Eine hohe Zahl ist nicht automatisch schlecht — die Uhr, die tickt, und das Modem, das empfängt, sind das, was ein Telefon tut. Interessant wird es, wenn eine einzelne Quelle heraussticht und der Tiefschlaf kurz ist.</translation>
     </message>
@@ -8523,32 +8946,32 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
         <translation>Summen seit dem letzten Start, keine Momentaufnahme: der Kernel zählt sie hoch, und nur ein Neustart setzt sie zurück. Swap-Verkehr und große Seitenfehler sind der Preis eines vollen Arbeitsspeichers — das System musste Seiten aus dem Massenspeicher zurückholen. Langsames Wachsen ist normal; ein Beenden wegen Speichermangel heißt, dass ein Prozess abgebrochen wurde, damit das System weiterlaufen konnte.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2732"/>
+        <location filename="../qml/pages/HwInfo.js" line="2762"/>
         <source>~%1 s at a time</source>
         <translation>~%1 s am Stück</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2733"/>
+        <location filename="../qml/pages/HwInfo.js" line="2763"/>
         <source>Sleep mode entered</source>
         <translation>Sleep-Mode aktiviert</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2758"/>
+        <location filename="../qml/pages/HwInfo.js" line="2788"/>
         <source>Sleep mode</source>
         <translation>Sleep Mode</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2759"/>
+        <location filename="../qml/pages/HwInfo.js" line="2789"/>
         <source>Nothing is broken when attempts are interrupted — that is how the phone works. Whenever nothing holds it awake it halts, freezes the processes and asks every driver for permission; anything arriving in between interrupts the attempt, and the next one follows seconds later. Hundreds an hour are the rhythm of that loop, and the kernel files them under &quot;failed&quot;, which is its word and not a verdict. What is worth reading is the time asleep at the top, how long it stays down each time, and the device and step named below — that is who was still busy at the last attempt. The per-step figures need not add up to the total exactly; some aborts belong to no single step. Note that the average is an average: long spells at night and second-long ones during the day both feed it.</source>
         <translation>Es ist nichts kaputt, wenn Versuche unterbrochen werden — so arbeitet das Telefon. Sobald es nichts mehr wach hält, hält es an, friert die Prozesse ein und fragt jeden Treiber um Erlaubnis; was dazwischenkommt, unterbricht den Versuch, und Sekunden später folgt der nächste. Hunderte je Stunde sind der Takt dieser Schleife, und der Kernel verbucht sie als „fehlgeschlagen“ — das ist sein Wort und kein Urteil. Zu lesen lohnen die Zeit im Sleep Mode ganz oben, wie lange er jedes Mal unten bleibt, sowie das unten genannte Gerät und der Schritt: das war, wer beim letzten Versuch noch beschäftigt war. Die Zahlen je Schritt müssen sich nicht genau zur Summe addieren; einige Abbrüche gehören zu keinem einzelnen Schritt. Und der Mittelwert ist ein Mittelwert: lange Phasen in der Nacht und sekundenkurze am Tag fließen gleichermaßen ein.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2779"/>
+        <location filename="../qml/pages/HwInfo.js" line="2809"/>
         <source>This kernel exposes none of the accumulated counters.</source>
         <translation>Dieser Kernel gibt keinen der akkumulierten Zähler preis.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2781"/>
+        <location filename="../qml/pages/HwInfo.js" line="2811"/>
         <source>Since boot</source>
         <translation>Seit dem Start</translation>
     </message>
@@ -8563,27 +8986,27 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
         <translation>Akku</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2298"/>
+        <location filename="../qml/pages/HwInfo.js" line="2328"/>
         <source>Calibration EEPROMs</source>
         <translation>Kalibrierungs-EEPROMs</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2302"/>
+        <location filename="../qml/pages/HwInfo.js" line="2332"/>
         <source>CAMSS sub-devices</source>
         <translation>CAMSS-Sub-Geräte</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2322"/>
+        <location filename="../qml/pages/HwInfo.js" line="2352"/>
         <source>Front / back mapping</source>
         <translation>Front-/Rück-Zuordnung</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2321"/>
+        <location filename="../qml/pages/HwInfo.js" line="2351"/>
         <source>ISO / exposure range</source>
         <translation>ISO / Belichtungsbereich</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2328"/>
+        <location filename="../qml/pages/HwInfo.js" line="2358"/>
         <source>(unnamed)</source>
         <translation>(unbenannt)</translation>
     </message>
@@ -8600,14 +9023,14 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
     <message>
         <location filename="../qml/pages/HwInfo.js" line="755"/>
         <location filename="../qml/pages/HwInfo.js" line="1354"/>
-        <location filename="../qml/pages/HwInfo.js" line="2400"/>
-        <location filename="../qml/pages/HwInfo.js" line="2628"/>
+        <location filename="../qml/pages/HwInfo.js" line="2430"/>
+        <location filename="../qml/pages/HwInfo.js" line="2658"/>
         <source>Manufacturer</source>
         <translation>Hersteller</translation>
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1357"/>
-        <location filename="../qml/pages/HwInfo.js" line="2661"/>
+        <location filename="../qml/pages/HwInfo.js" line="2691"/>
         <source>Technology</source>
         <translation>Technologie</translation>
     </message>
@@ -8658,7 +9081,7 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1445"/>
-        <location filename="../qml/pages/HwInfo.js" line="2632"/>
+        <location filename="../qml/pages/HwInfo.js" line="2662"/>
         <source>Power</source>
         <translation>Leistung</translation>
     </message>
@@ -8669,8 +9092,8 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1630"/>
-        <location filename="../qml/pages/HwInfo.js" line="1840"/>
-        <location filename="../qml/pages/HwInfo.js" line="2361"/>
+        <location filename="../qml/pages/HwInfo.js" line="1870"/>
+        <location filename="../qml/pages/HwInfo.js" line="2391"/>
         <source>Controller</source>
         <translation>Controller</translation>
     </message>
@@ -8691,7 +9114,7 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1635"/>
-        <location filename="../qml/pages/HwInfo.js" line="2405"/>
+        <location filename="../qml/pages/HwInfo.js" line="2435"/>
         <source>Class</source>
         <translation>Klasse</translation>
     </message>
@@ -8718,7 +9141,7 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
         <location filename="../qml/pages/HwInfo.js" line="1645"/>
         <location filename="../qml/pages/HwInfo.js" line="1650"/>
         <location filename="../qml/pages/HwInfo.js" line="1653"/>
-        <location filename="../qml/pages/HwInfo.js" line="2632"/>
+        <location filename="../qml/pages/HwInfo.js" line="2662"/>
         <source>off</source>
         <translation>aus</translation>
     </message>
@@ -8739,40 +9162,40 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="26"/>
-        <location filename="../qml/pages/HwInfo.js" line="1659"/>
+        <location filename="../qml/pages/HwInfo.js" line="1689"/>
         <source>connected</source>
         <translation>verbunden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1659"/>
+        <location filename="../qml/pages/HwInfo.js" line="1689"/>
         <source>paired</source>
         <translation>gekoppelt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1662"/>
-        <location filename="../qml/pages/HwInfo.js" line="2392"/>
+        <location filename="../qml/pages/HwInfo.js" line="1692"/>
+        <location filename="../qml/pages/HwInfo.js" line="2422"/>
         <source>Devices</source>
         <translation>Geräte</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="1714"/>
+        <location filename="../qml/pages/HwInfo.js" line="1744"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2080"/>
+        <location filename="../qml/pages/HwInfo.js" line="2110"/>
         <source>Card %1</source>
         <translation>Karte %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2081"/>
+        <location filename="../qml/pages/HwInfo.js" line="2111"/>
         <source>Cards</source>
         <translation>Karten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2081"/>
-        <location filename="../qml/pages/HwInfo.js" line="2388"/>
-        <location filename="../qml/pages/HwInfo.js" line="2647"/>
+        <location filename="../qml/pages/HwInfo.js" line="2111"/>
+        <location filename="../qml/pages/HwInfo.js" line="2418"/>
+        <location filename="../qml/pages/HwInfo.js" line="2677"/>
         <source>none</source>
         <translation>keine</translation>
     </message>
@@ -8847,7 +9270,7 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
     </message>
     <message>
         <location filename="../qml/pages/HwInfo.js" line="1108"/>
-        <location filename="../qml/pages/HwInfo.js" line="2375"/>
+        <location filename="../qml/pages/HwInfo.js" line="2405"/>
         <source>no input supply claims this charge</source>
         <translation>kein Eingang meldet diesen Ladevorgang</translation>
     </message>
@@ -9002,263 +9425,263 @@ In Benutzung kann immer nur genau ein Port sein, denn das ist der, den die Audio
         <translation>Eine mit ⚠ markierte Zone liegt weit unter jedem anderen Fühler dieses Telefons. Einer echten Zone kann das nicht passieren: Die Platine hat eine Umgebungstemperatur, und die Teile darauf liegen immer darüber. Die übliche Erklärung ist ein Knoten, der Millivolt oder Milliampere trägt und trotzdem im Thermal-Rahmenwerk angemeldet wurde, wo das Rahmenwerk ihn dann mit °C beschriftet. Vergleichen Sie die Rohzahl rechts mit ihren Nachbarn — 4400 zwischen Messwerten von 33000 ist eine Spannung.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2082"/>
+        <location filename="../qml/pages/HwInfo.js" line="2112"/>
         <source>Sound cards</source>
         <translation>Soundkarten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2085"/>
+        <location filename="../qml/pages/HwInfo.js" line="2115"/>
         <source>Codec</source>
         <translation>Codec</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2087"/>
+        <location filename="../qml/pages/HwInfo.js" line="2117"/>
         <source>Codec chip</source>
         <translation>Codec-Chip</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2090"/>
+        <location filename="../qml/pages/HwInfo.js" line="2120"/>
         <source>headphones plugged</source>
         <translation>Kopfhörer eingesteckt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2090"/>
+        <location filename="../qml/pages/HwInfo.js" line="2120"/>
         <source>headset plugged</source>
         <translation>Headset eingesteckt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2091"/>
+        <location filename="../qml/pages/HwInfo.js" line="2121"/>
         <source>nothing plugged</source>
         <translation>nichts eingesteckt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2091"/>
+        <location filename="../qml/pages/HwInfo.js" line="2121"/>
         <source>not reported</source>
         <translation>nicht gemeldet</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2092"/>
+        <location filename="../qml/pages/HwInfo.js" line="2122"/>
         <source>Connectors &amp; status</source>
         <translation>Anschlüsse &amp; Status</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2093"/>
+        <location filename="../qml/pages/HwInfo.js" line="2123"/>
         <source>The kernel does not report hardware faults; shown are jack state and stream activity.</source>
         <translation>Der Kernel meldet keine Hardware-Störungen; gezeigt werden Klinken-Status und Stream-Aktivität.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2095"/>
+        <location filename="../qml/pages/HwInfo.js" line="2125"/>
         <source>Headphone jack</source>
         <translation>Kopfhörerbuchse</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2096"/>
+        <location filename="../qml/pages/HwInfo.js" line="2126"/>
         <source>Playback</source>
         <translation>Wiedergabe</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2096"/>
-        <location filename="../qml/pages/HwInfo.js" line="2097"/>
+        <location filename="../qml/pages/HwInfo.js" line="2126"/>
+        <location filename="../qml/pages/HwInfo.js" line="2127"/>
         <source>idle</source>
         <translation>inaktiv</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2097"/>
+        <location filename="../qml/pages/HwInfo.js" line="2127"/>
         <source>Capture</source>
         <translation>Aufnahme</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2107"/>
-        <location filename="../qml/pages/HwInfo.js" line="2121"/>
+        <location filename="../qml/pages/HwInfo.js" line="2137"/>
+        <location filename="../qml/pages/HwInfo.js" line="2151"/>
         <source>muted</source>
         <translation>stumm</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2111"/>
+        <location filename="../qml/pages/HwInfo.js" line="2141"/>
         <source>Outputs (sinks)</source>
         <translation>Ausgänge (Sinks)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2112"/>
+        <location filename="../qml/pages/HwInfo.js" line="2142"/>
         <source>PulseAudio playback devices, with volume and state.</source>
         <translation>PulseAudio-Wiedergabegeräte, mit Lautstärke und Zustand.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2125"/>
+        <location filename="../qml/pages/HwInfo.js" line="2155"/>
         <source>Inputs (sources)</source>
         <translation>Eingänge (Sources)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2126"/>
+        <location filename="../qml/pages/HwInfo.js" line="2156"/>
         <source>PulseAudio capture devices. The microphone gain is the primary input&apos;s volume — reflects the harbour-mic-gain fix.</source>
         <translation>PulseAudio-Aufnahmegeräte. Die Mikrofonverstärkung ist die Lautstärke des primären Eingangs — spiegelt den harbour-mic-gain-Fix wider.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2267"/>
+        <location filename="../qml/pages/HwInfo.js" line="2297"/>
         <source>Audio</source>
         <translation>Audio</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2284"/>
-        <location filename="../qml/pages/HwInfo.js" line="2297"/>
-        <location filename="../qml/pages/HwInfo.js" line="2335"/>
+        <location filename="../qml/pages/HwInfo.js" line="2314"/>
+        <location filename="../qml/pages/HwInfo.js" line="2327"/>
+        <location filename="../qml/pages/HwInfo.js" line="2365"/>
         <source>Image sensors</source>
         <translation>Bildsensoren</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2299"/>
+        <location filename="../qml/pages/HwInfo.js" line="2329"/>
         <source>Flash units</source>
         <translation>Blitz-Einheiten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2300"/>
+        <location filename="../qml/pages/HwInfo.js" line="2330"/>
         <source>ISP</source>
         <translation>ISP</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2140"/>
-        <location filename="../qml/pages/HwInfo.js" line="2300"/>
+        <location filename="../qml/pages/HwInfo.js" line="2170"/>
+        <location filename="../qml/pages/HwInfo.js" line="2330"/>
         <source>present</source>
         <translation>vorhanden</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2317"/>
+        <location filename="../qml/pages/HwInfo.js" line="2347"/>
         <source>The static paths are exhausted — the rest requires opening the camera through the HAL.</source>
         <translation>Die statischen Wege sind ausgeschöpft — der Rest erfordert das Öffnen der Kamera über das HAL.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2340"/>
+        <location filename="../qml/pages/HwInfo.js" line="2370"/>
         <source>Camera</source>
         <translation>Kamera</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2372"/>
+        <location filename="../qml/pages/HwInfo.js" line="2402"/>
         <source>Charging (USB-C input)</source>
         <translation>Laden (USB-C-Eingang)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2373"/>
+        <location filename="../qml/pages/HwInfo.js" line="2403"/>
         <source>A charger is not a USB data device, so it is shown here as the power input. Full details are under Battery.</source>
         <translation>Ein Ladegerät ist kein USB-Datengerät und wird hier als Stromeingang gezeigt. Vollständige Details unter Akku.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2385"/>
+        <location filename="../qml/pages/HwInfo.js" line="2415"/>
         <source>Host controller</source>
         <translation>Host-Controller</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2386"/>
+        <location filename="../qml/pages/HwInfo.js" line="2416"/>
         <source>USB host controllers</source>
         <translation>USB-Host-Controller</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2387"/>
+        <location filename="../qml/pages/HwInfo.js" line="2417"/>
         <source>The SoC&apos;s integrated USB (dwc3/xHCI); root hubs are shown here.</source>
         <translation>Der ins SoC integrierte USB (dwc3/xHCI); Root-Hubs werden hier gezeigt.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2388"/>
+        <location filename="../qml/pages/HwInfo.js" line="2418"/>
         <source>Controllers</source>
         <translation>Controller</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2392"/>
-        <location filename="../qml/pages/HwInfo.js" line="2432"/>
+        <location filename="../qml/pages/HwInfo.js" line="2422"/>
+        <location filename="../qml/pages/HwInfo.js" line="2462"/>
         <source>Connected devices</source>
         <translation>Angeschlossene Geräte</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2392"/>
+        <location filename="../qml/pages/HwInfo.js" line="2422"/>
         <source>none connected</source>
         <translation>keins angeschlossen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2401"/>
+        <location filename="../qml/pages/HwInfo.js" line="2431"/>
         <source>Vendor (USB-ID DB)</source>
         <translation>Hersteller (USB-ID-DB)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2402"/>
+        <location filename="../qml/pages/HwInfo.js" line="2432"/>
         <source>Product (USB-ID DB)</source>
         <translation>Produkt (USB-ID-DB)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2403"/>
+        <location filename="../qml/pages/HwInfo.js" line="2433"/>
         <source>USB ID</source>
         <translation>USB-ID</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2406"/>
+        <location filename="../qml/pages/HwInfo.js" line="2436"/>
         <source>Speed</source>
         <translation>Geschwindigkeit</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2407"/>
+        <location filename="../qml/pages/HwInfo.js" line="2437"/>
         <source>Max power</source>
         <translation>Max. Strom</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2408"/>
+        <location filename="../qml/pages/HwInfo.js" line="2438"/>
         <source>USB version</source>
         <translation>USB-Version</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2409"/>
+        <location filename="../qml/pages/HwInfo.js" line="2439"/>
         <source>Bus / device</source>
         <translation>Bus / Gerät</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2416"/>
+        <location filename="../qml/pages/HwInfo.js" line="2446"/>
         <source>Serial port</source>
         <translation>Serielle Schnittstelle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2418"/>
+        <location filename="../qml/pages/HwInfo.js" line="2448"/>
         <source>Storage node</source>
         <translation>Speicherknoten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2418"/>
+        <location filename="../qml/pages/HwInfo.js" line="2448"/>
         <source>mounted at %1</source>
         <translation>gemountet auf %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2418"/>
+        <location filename="../qml/pages/HwInfo.js" line="2448"/>
         <source>not mounted</source>
         <translation>nicht gemountet</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2420"/>
+        <location filename="../qml/pages/HwInfo.js" line="2450"/>
         <source>Network interface</source>
         <translation>Netzwerk-Schnittstelle</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2422"/>
+        <location filename="../qml/pages/HwInfo.js" line="2452"/>
         <source>Video node</source>
         <translation>Video-Knoten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2424"/>
+        <location filename="../qml/pages/HwInfo.js" line="2454"/>
         <source>HID node</source>
         <translation>HID-Knoten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2426"/>
+        <location filename="../qml/pages/HwInfo.js" line="2456"/>
         <source>Input node</source>
         <translation>Eingabe-Knoten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2429"/>
+        <location filename="../qml/pages/HwInfo.js" line="2459"/>
         <source>Device nodes</source>
         <translation>Geräteknoten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2429"/>
+        <location filename="../qml/pages/HwInfo.js" line="2459"/>
         <source>none exposed</source>
         <translation>keine bereitgestellt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HwInfo.js" line="2435"/>
+        <location filename="../qml/pages/HwInfo.js" line="2465"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>

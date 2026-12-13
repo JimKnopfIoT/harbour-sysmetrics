@@ -35,7 +35,12 @@ recognise documented device issues and explain their fixes.
   architecture; green = kernel mitigation active), cpufreq governor health
   and tuning assessment, per-touch CPU boost, GPU idle floor,
   frequency-residency energy headroom, D-state-inflated load average,
-  MediaTek core-hotplug health, duplicate-BT-adapter/rfkill artifacts, WLAN
+  MediaTek core-hotplug health, duplicate-BT-adapter/rfkill artifacts,
+  Bluetooth object exchange (obexd running, restarts, logind session and
+  active console — a session logind does not count as active stops file
+  receiving and the car's phone book), the OBEX services offered vs. switched
+  off by the system, where Bluetooth audio goes (A2DP profile of connected
+  devices, output of each running stream, null output flagged), WLAN
   regulatory domain and firmware-crash counters, the Xperia 10 III
   camera-provider crash (missing HAL library, detected incl. installed
   fix) and the too-quiet-recordings camcorder gain. Verdict up front,
